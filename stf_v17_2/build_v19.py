@@ -48,10 +48,10 @@ print('novoA', round(LA, 3), 'delta', round(dA, 3), '| novoB', round(LB, 3), 'de
 
 # áudio
 sh = (f"ffmpeg -y -loglevel error -i {D}/a/voz_analu.mp3 -i {D}/v19/novoA_raw.mp3 -i {D}/v19/novoB_raw.mp3 -filter_complex \""
-      f"[0]atrim=0:{A0},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=mono[s0];"
-      f"[1]atrim={cutA[0]}:{cutA[1]},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=mono[na];"
+      f"[0]atrim=0:23.56,asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=mono[s0];"
+      f"[1]atrim={cutA[0]}:{cutA[1]},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=mono,afade=t=in:d=0.012,areverse,afade=t=in:d=0.03,areverse,asetpts=N/SR/TB,adelay=166,asetpts=N/SR/TB[na];"
       f"[0]atrim={A1}:{B0},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=mono[s1];"
-      f"[2]atrim={cutB[0]}:{cutB[1]},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=mono[nb];"
+      f"[2]atrim={cutB[0]}:{cutB[1]},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=mono,afade=t=in:d=0.012,areverse,afade=t=in:d=0.03,areverse,asetpts=N/SR/TB[nb];"
       f"[0]atrim={B1},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=mono[s2];"
       f"[s0][na][s1][nb][s2]concat=n=5:v=0:a=1[o]\" -map [o] -c:a libmp3lame -b:a 128k {D}/a/voz_v19.mp3")
 subprocess.run(sh, shell=True, check=True)
