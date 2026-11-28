@@ -2149,7 +2149,7 @@ function desenhar(t){const s=M.scenes.find(x=>t>=x.start&&t<x.end)||M.scenes[M.s
  P.innerHTML=h}
 const fim=M.scenes[M.scenes.length-1].end;const sk=document.getElementById('seek');const tp=document.getElementById('tempo');
 const mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
-let BASE=1;const VEL=(window.__M16&&window.__M16.vel)||{messias_fim:0,opiniao:1e9,cta:1e9};const boost=t=>t<VEL.messias_fim?0.05:(t>=VEL.cta?0.15:(t>=VEL.opiniao?0.10:0));
+let BASE=1;const VEL=(window.__M16&&window.__M16.vel)||{messias_fim:0,opiniao:1e9,cta:1e9};const boost=t=>t<VEL.messias_fim?0.10:(t>=VEL.cta?0.20:(t>=VEL.opiniao?0.15:0.05));
 function loop(){{const r=+(BASE+boost(a.currentTime)).toFixed(3);if(Math.abs(a.playbackRate-r)>1e-3)a.playbackRate=r;}desenhar(a.currentTime);sk.value=Math.round(1000*a.currentTime/fim);tp.textContent=mm(a.currentTime)+' / '+mm(fim);requestAnimationFrame(loop)}loop();
 document.getElementById('play').onclick=e=>{if(a.paused){if(a.ended||a.currentTime>=fim-0.15)a.currentTime=0;a.play();e.target.textContent='❚❚ Pausa'}else{a.pause();e.target.textContent='▶ Play'}};
 sk.oninput=()=>{a.currentTime=fim*sk.value/1000};
@@ -2158,7 +2158,7 @@ a.addEventListener('ended',()=>{document.getElementById('play').textContent='▶
 document.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{a.currentTime=Math.max(0,Math.min(fim,a.currentTime+ +b.dataset.j))});
 const V=document.getElementById('vel');[1,1.05,1.1,1.2,1.5,2,3].forEach(v=>{const b=document.createElement('button');b.textContent=String(v).replace('.',',')+'x';if(v===1)b.className='on';
  b.onclick=()=>{BASE=v;a.playbackRate=v;V.querySelectorAll('button').forEach(x=>x.className='');b.className='on'};V.appendChild(b)});
-{const nt=document.createElement('div');nt.style.cssText='font:12px/1.3 JetBrains Mono,monospace;opacity:.7;margin-top:6px;width:100%';nt.textContent='Velocidades fixas por trecho (somam à escolhida): início até o Messias +0,05 · da pergunta "E você, quem acha..." +0,10 · CTA final +0,15';V.after(nt);}
+{const nt=document.createElement('div');nt.style.cssText='font:12px/1.3 JetBrains Mono,monospace;opacity:.7;margin-top:6px;width:100%';nt.textContent='Velocidades fixas por trecho (somam à escolhida): início até o Messias +0,10 · cotadas até a tabela das negras +0,05 · da pergunta "E você, quem acha..." +0,15 · CTA final +0,20';V.after(nt);}
 const cab=`${M.title} · ${M.id} · v${M.version} · ${location.href}\n\n`;
 document.getElementById('copiar').onclick=()=>navigator.clipboard.writeText(cab+document.getElementById('notas').value);
 document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(document.getElementById(b.dataset.c).innerText));

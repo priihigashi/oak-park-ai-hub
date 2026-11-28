@@ -49,3 +49,4 @@ Legenda, 1º comentário, collabs e texto do ManyChat estão na NOTA de 28/11 do
 - Velocidades na prévia: até fim do Messias +0,05; de "E você, quem acha" (126,81 s) +0,10; CTA "Pra ajudar..." (137,78 s) +0,15. Som do protesto agora começa em 67,996 s.
 - FALTA: aprovação dela; render só do que mudou (cotadas 23,726-61,578 e movimentos 69,081-99,985, resto = quadros/trechos do v17.2 deslocados) com as velocidades novas.
 - Sugestões do ChatGPT não aplicadas (mudam fala de outros cards): frase "Tempo em tribunal superior não é tempo de carreira" no card "Não precisa ter sido juiz"; encurtar repetição Adriana/Flávia na tabela das negras.
+- 28/11 17h05 UTC: ela pediu +0,05 em TODOS os trechos (inclusive os que já tinham aumento). Agora: início até fim do Messias 1,10x; cotadas até tabela das negras 1,05x; "E você, quem acha" 1,15x; CTA final 1,20x. Duração ≈ 2:17. Render deve usar essas velocidades.
