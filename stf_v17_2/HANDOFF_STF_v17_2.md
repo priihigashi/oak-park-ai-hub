@@ -40,3 +40,12 @@ Fonte de trabalho (HTML com todas as edições + card novo pcolagem): GitHub pri
 
 ## Pacote de postagem (já entregue antes, no ROTEIRO doc)
 Legenda, 1º comentário, collabs e texto do ManyChat estão na NOTA de 28/11 do ROTEIRO doc.
+
+## NOTE 28/11 (16h45 UTC) · v19 na prévia (mesmo link)
+- Página extra "O peso da carreira" SAIU (v18b guardada em v18b.html no artefato).
+- Cotadas (amarelo): cada número ganhou 2ª linha rosa (Estela: Secretaria de Direitos Digitais; Edilene: advoga 20+; Elizabeth: 1ª a presidir STM; Verônica: 2ª mulher no STM; Regina: presidiu seção do STJ · fora da lista 27/11).
+- Movimentos: card ROSA (#FF53AB, letra preta, destaque amarelo, glow + círculos), Edilene primeiro com selo "Já citada · nos dois grupos", Lívia "(2020)" na tela (parecer ChatGPT). Faixa do protesto toca 13 s em tempo real e some.
+- Voz: Ana Lu 1 take cada (flow 0vJgVbWZwCFAFzzMP9HG; gerações eU8wEcy3WEhat5dv4OOd e ZOhqdgz4rPG7I1aeD3ZX), emendadas em voz_analu.mp3 -> a/voz_v19.mp3 (146,6 s). Script: build_v19.py.
+- Velocidades na prévia: até fim do Messias +0,05; de "E você, quem acha" (126,81 s) +0,10; CTA "Pra ajudar..." (137,78 s) +0,15. Som do protesto agora começa em 67,996 s.
+- FALTA: aprovação dela; render só do que mudou (cotadas 23,726-61,578 e movimentos 69,081-99,985, resto = quadros/trechos do v17.2 deslocados) com as velocidades novas.
+- Sugestões do ChatGPT não aplicadas (mudam fala de outros cards): frase "Tempo em tribunal superior não é tempo de carreira" no card "Não precisa ter sido juiz"; encurtar repetição Adriana/Flávia na tabela das negras.
