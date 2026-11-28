@@ -11,12 +11,12 @@
 [  28.0-  30.0] Mas depois que a gente elegeu Lula,
 [  30.0-  32.0] ele tem que entender que a principal disputa política no país hoje
 [  32.0-  34.0] é contra o mercado financeiro.
-[  34.0-  38.0] O mercado, os bancos, ações, estão desde o dia seguinte do segundo turno
+[  34.0-  38.0] O mercado, os bancos, açoianistas estão desde o dia seguinte do segundo turno
 [  38.0-  40.0] pressionando Lula para que siga o seu caminho.
-[  40.0-  44.0] Juros altos, cortes e gastos, redução de políticas sociais.
-[  44.0-  46.0] Hoje, esse mercado já controla o Banco Central
+[  40.0-  44.0] Juros altos, cortes de gastos, redução de políticas sociais.
+[  44.0-  46.0] Hoje, esse mercado já controla o Banco Central,
 [  46.0-  48.0] que manteia o Brasil com a maior taxa de juros do mundo.
-[  48.0-  51.0] Mas a política que foi escolhida pelo povo brasileiro era outra.
+[  48.0-  51.0] Mas a política que foi escolhida pelo povo brasileiro é a outra.
 [  51.0-  56.0] 64 milhões de pessoas votaram no Lula para ampliar os serviços e os investimentos públicos.
 [  56.0-  59.0] E todo mundo que elegeu Lula tem o direito de participar desse debate.
 [  59.0-  62.0] Afinal, a gente votou nele justamente para não vir numa ditadura.
