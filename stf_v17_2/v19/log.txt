@@ -1,0 +1,23 @@
+http 200
+http 200
+total 1132
+drwxr-xr-x 2 runner runner   4096 Nov 28 16:41 .
+drwxr-xr-x 3 runner runner   4096 Nov 28 16:41 ..
+-rw-r--r-- 1 runner runner     18 Nov 28 16:41 log.txt
+-rw-r--r-- 1 runner runner 627389 Nov 28 16:41 novoA_raw.mp3
+-rw-r--r-- 1 runner runner 514958 Nov 28 16:41 novoB_raw.mp3
+stf_v17_2/v19/log.txt:       ASCII text
+stf_v17_2/v19/novoA_raw.mp3: Audio file with ID3 version 2.4.0, contains: MPEG ADTS, layer III, v1, 128 kbps, 44.1 kHz, Monaural
+stf_v17_2/v19/novoB_raw.mp3: Audio file with ID3 version 2.4.0, contains: MPEG ADTS, layer III, v1, 128 kbps, 44.1 kHz, Monaural
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "/home/runner/.local/lib/python3.14/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+  File "/home/runner/.local/lib/python3.14/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/core.py", line 479, in av.container.core.open
+    def open(
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
+fim
