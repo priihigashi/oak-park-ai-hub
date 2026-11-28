@@ -1,0 +1,36 @@
+name: tmp-stf-v19-voz
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_stf_v19_voz.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: baixar e alinhar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q faster-whisper
+          mkdir -p stf_v17_2/v19
+          curl -sfL -o stf_v17_2/v19/novoA_raw.mp3 "https://elevenlabsusercontent.com/database/workspace/cfd0c30d08bb461c800962f2f06538b3/content_generation/V1R1QnPFNeHHcQ21Qpgu/eU8wEcy3WEhat5dv4OOd/content.mp3?Expires=1795892400&KeyName=assets-cdn-key-1&Signature=2r_8iYuQAmUxvOuea7V50fKsEaQ="
+          curl -sfL -o stf_v17_2/v19/novoB_raw.mp3 "https://elevenlabsusercontent.com/database/workspace/cfd0c30d08bb461c800962f2f06538b3/content_generation/LLqNVPWbbQfQqs5aS0Q0/ZOhqdgz4rPG7I1aeD3ZX/content.mp3?Expires=1795892400&KeyName=assets-cdn-key-1&Signature=PTKfUyymExdnrbelO7iPqTxKzIA="
+          python3 - <<'PY'
+          import json
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small", compute_type="int8")
+          for t in ["A", "B"]:
+              segs, _ = m.transcribe(f"stf_v17_2/v19/novo{t}_raw.mp3", language="pt", word_timestamps=True)
+              ws = [{"text": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)} for s in segs for w in s.words]
+              json.dump(ws, open(f"stf_v17_2/v19/novo{t}_words.json", "w"), ensure_ascii=False)
+          PY
+      - name: gravar
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add stf_v17_2/v19
+          git commit -m "v19 vozes Ana Lu + palavras"
+          git push
