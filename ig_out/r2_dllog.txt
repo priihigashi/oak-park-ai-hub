@@ -1,0 +1,15 @@
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/Df8Er8ivyEh/
+[Instagram] Df8Er8ivyEh: Checking post accessibility
+[Instagram] Df8Er8ivyEh: Downloading webpage
+[info] Df8Er8ivyEh: Downloading 1 format(s): dash-1730804428760639v+dash-1730803848760697a
+[info] Writing video metadata as JSON to: ig_out/r2.info.json
+[download] Destination: ig_out/r2.fdash-1730804428760639v.mp4
+[download]   0.0% of   14.02MiB at  138.25KiB/s ETA 01:43[download]   0.0% of   14.02MiB at  389.37KiB/s ETA 00:36[download]   0.0% of   14.02MiB at  866.59KiB/s ETA 00:16[download]   0.1% of   14.02MiB at    1.75MiB/s ETA 00:08[download]   0.2% of   14.02MiB at    3.23MiB/s ETA 00:04[download]   0.4% of   14.02MiB at    5.99MiB/s ETA 00:02[download]   0.9% of   14.02MiB at   10.49MiB/s ETA 00:01[download]   1.8% of   14.02MiB at   14.64MiB/s ETA 00:00[download]   3.6% of   14.02MiB at    1.82MiB/s ETA 00:07[download]   7.1% of   14.02MiB at    3.60MiB/s ETA 00:03[download]  14.3% of   14.02MiB at    6.98MiB/s ETA 00:01[download]  28.5% of   14.02MiB at   13.19MiB/s ETA 00:00[download]  57.0% of   14.02MiB at   24.18MiB/s ETA 00:00[download]  85.6% of   14.02MiB at   32.81MiB/s ETA 00:00[download] 100.0% of   14.02MiB at   37.11MiB/s ETA 00:00[download] 100% of   14.02MiB in 00:00:00 at 28.28MiB/s  
+[download] Destination: ig_out/r2.fdash-1730803848760697a.m4a
+[download]   0.1% of  696.12KiB at    6.20KiB/s ETA 01:52[download]   0.4% of  696.12KiB at   18.56KiB/s ETA 00:37[download]   1.0% of  696.12KiB at   43.24KiB/s ETA 00:15[download]   2.2% of  696.12KiB at   92.40KiB/s ETA 00:07[download]   4.5% of  696.12KiB at  189.11KiB/s ETA 00:03[download]   9.1% of  696.12KiB at  377.20KiB/s ETA 00:01[download]  18.2% of  696.12KiB at  751.16KiB/s ETA 00:00[download]  36.6% of  696.12KiB at    1.45MiB/s ETA 00:00[download]  73.4% of  696.12KiB at    2.85MiB/s ETA 00:00[download] 100.0% of  696.12KiB at    3.85MiB/s ETA 00:00[download] 100% of  696.12KiB in 00:00:00 at 2.60MiB/s   
+[Merger] Merging formats into "ig_out/r2.mp4"
+Deleting original file ig_out/r2.fdash-1730804428760639v.mp4 (pass -k to keep)
+Deleting original file ig_out/r2.fdash-1730803848760697a.m4a (pass -k to keep)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+dur 101.8209375

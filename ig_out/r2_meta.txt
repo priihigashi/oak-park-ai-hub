@@ -1,0 +1,12 @@
+uploader: UmPretoQuePensa
+channel: umpretoquepensa
+uploader_id: 32642324245
+upload_date: 20261119
+timestamp: 1795125140
+duration: None
+like_count: 2639
+comment_count: 139
+title: Video by umpretoquepensa
+
+LEGENDA:
+Siga -> @umpretoquepensa
