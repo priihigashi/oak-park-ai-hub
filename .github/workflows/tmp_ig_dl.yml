@@ -1,0 +1,67 @@
+name: tmp_ig_dl
+on:
+  push:
+    branches: ['tmp/reel-graficos-dgurii']
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    env:
+      URL: 'https://www.instagram.com/reel/DgUrII_BDkn/'
+      N: 'r1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -U yt-dlp faster-whisper numpy
+      - name: download
+        continue-on-error: true
+        run: |
+          mkdir -p ig_out
+          yt-dlp --write-info-json -o "ig_out/$N.%(ext)s" "$URL" > ig_out/${N}_dllog.txt 2>&1 || true
+      - name: meta
+        continue-on-error: true
+        run: |
+          python - <<'EOF'
+          import json,glob,os
+          n=os.environ['N']
+          j=json.load(open(glob.glob(f'ig_out/{n}*.info.json')[0]))
+          with open(f'ig_out/{n}_meta.txt','w') as f:
+              for k in ['uploader','channel','uploader_id','upload_date','timestamp','duration','like_count','comment_count','title']:
+                  f.write(f'{k}: {j.get(k)}\n')
+              f.write('\nLEGENDA:\n'+str(j.get('description'))+'\n')
+          EOF
+      - name: transcribe_frames
+        continue-on-error: true
+        run: |
+          python - <<'EOF' >> ig_out/${N}_dllog.txt 2>&1
+          import glob, os, subprocess, numpy as np
+          from faster_whisper import WhisperModel
+          n=os.environ['N']
+          v=[f for f in glob.glob(f'ig_out/{n}.*') if not f.endswith(('.json','.txt'))][0]
+          subprocess.run(['ffmpeg','-y','-i',v,'-vf','scale=-2:720','-c:v','libx264','-crf','30','-preset','veryfast','-c:a','aac','-b:a','64k',f'ig_out/{n}_video.mp4'],capture_output=True)
+          raw=subprocess.run(['ffmpeg','-i',v,'-f','s16le','-ac','1','-ar','16000','-'],capture_output=True).stdout
+          audio=np.frombuffer(raw,np.int16).astype(np.float32)/32768.0
+          m=WhisperModel('small',compute_type='int8')
+          segs,info=m.transcribe(audio,language=None)
+          with open(f'ig_out/{n}_tx.txt','w') as f:
+              f.write(f'# lang={info.language}\n')
+              for s in segs:
+                  f.write(f'[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n')
+          dur=len(audio)/16000
+          os.makedirs(f'ig_out/{n}_frames',exist_ok=True)
+          k=24
+          for i in range(k):
+              t=dur*(i+0.5)/k
+              subprocess.run(['ffmpeg','-y','-ss',str(t),'-i',v,'-frames:v','1','-vf','scale=300:-1',f'ig_out/{n}_frames/f{i:02d}_{t:05.1f}s.jpg'],check=False,capture_output=True)
+          print('dur',dur)
+          EOF
+      - name: commit
+        if: always()
+        run: |
+          mv ig_out/${N}_video.mp4 ig_out/keep_${N}_video.mp4 2>/dev/null || true
+          rm -f ig_out/*.json ig_out/${N}.mp4 ig_out/*.webm ig_out/*.m4a ig_out/*.mkv
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add ig_out && git commit -m 'ig_out r1' || exit 0
+          git push || (git pull --rebase && git push)
