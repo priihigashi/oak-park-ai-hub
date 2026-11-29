@@ -1,0 +1,62 @@
+name: tmp_tts
+on:
+  push:
+    branches: ['tmp/reel-graficos-dgurii']
+    paths: ['.github/workflows/tmp_tts.yml', 'tts_in/roteiro.json']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    env:
+      VOICE: 'pt-BR-ThalitaMultilingualNeural'
+      RATE: '+6%'
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -U edge-tts faster-whisper numpy
+      - name: voice
+        run: |
+          mkdir -p tts_out
+          python - <<'EOF'
+          import json, subprocess, os
+          sc = json.load(open('tts_in/roteiro.json'))
+          files = []
+          for s in sc:
+              out = f"tts_out/{s['id']}.mp3"
+              subprocess.run(['edge-tts','--voice',os.environ['VOICE'],'--rate',os.environ['RATE'],'--text',s['text'],'--write-media',out],check=True)
+              files.append(out)
+          # 0.35 s gap between scenes
+          subprocess.run(['ffmpeg','-y','-f','lavfi','-i','anullsrc=r=24000:cl=mono','-t','0.35','tts_out/gap.mp3'],check=True,capture_output=True)
+          with open('tts_out/list.txt','w') as f:
+              for i,x in enumerate(files):
+                  f.write(f"file '{os.path.basename(x)}'\n")
+                  if i < len(files)-1: f.write("file 'gap.mp3'\n")
+          subprocess.run(['ffmpeg','-y','-f','concat','-safe','0','-i','tts_out/list.txt','-ar','24000','-ac','1','-b:a','64k','tts_out/voz.mp3'],check=True,capture_output=True)
+          # scene start times
+          t=0; starts=[]
+          for i,x in enumerate(files):
+              d=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',x],capture_output=True,text=True).stdout)
+              starts.append({'id':sc[i]['id'],'start':round(t,3),'dur':round(d,3)})
+              t+=d+0.35
+          json.dump(starts,open('tts_out/cenas.json','w'),indent=1)
+          EOF
+      - name: words
+        run: |
+          python - <<'EOF'
+          import json
+          from faster_whisper import WhisperModel
+          m=WhisperModel('small',compute_type='int8')
+          segs,_=m.transcribe('tts_out/voz.mp3',language='pt',word_timestamps=True)
+          w=[]
+          for s in segs:
+              for x in s.words:
+                  w.append({'w':x.word.strip(),'s':round(x.start,3),'e':round(x.end,3)})
+          json.dump(w,open('tts_out/palavras.json','w'),ensure_ascii=False)
+          EOF
+      - name: commit
+        run: |
+          rm -f tts_out/s*.mp3 tts_out/gap.mp3 tts_out/list.txt
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add tts_out && git commit -m 'tts_out' || exit 0
+          git push || (git pull --rebase && git push)
