@@ -9,8 +9,8 @@ jobs:
   dl:
     runs-on: ubuntu-latest
     env:
-      URL: 'https://www.instagram.com/reel/DgFUHNQvqz0/'
-      N: 'r1'
+      URL: 'https://www.instagram.com/reel/Df8Er8ivyEh/'
+      N: 'r2'
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
@@ -63,5 +63,5 @@ jobs:
           mv ig_out/${N}_video.mp4 ig_out/keep_${N}_video.mp4 2>/dev/null || true
           rm -f ig_out/*.json ig_out/${N}.mp4 ig_out/*.webm ig_out/*.m4a ig_out/*.mkv
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add ig_out && git commit -m 'ig_out r1' || exit 0
+          git add ig_out && git commit -m 'ig_out r2' || exit 0
           git push || (git pull --rebase && git push)
