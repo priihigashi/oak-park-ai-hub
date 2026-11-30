@@ -2,24 +2,25 @@ name: tmp-tts
 on:
   push:
     branches: ['tmp/**']
-    paths: ['.github/workflows/tmp_tts.yml', 'tmp_tts/narr.json']
+    paths: ['.github/workflows/tmp_tts.yml', 'tmp_tts/**']
 permissions:
   contents: write
 jobs:
   tts:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - name: deps
-        run: pip install -q -U edge-tts
+        run: pip install -q -U edge-tts faster-whisper
       - name: tts
-        run: python3 tmp_tts/tts.py
+        run: timeout 900 python3 tmp_tts/tts.py
       - name: gravar
+        if: always()
         run: |
           git config user.name github-actions
           git config user.email actions@github.com
-          git add tts_out
-          git commit -m "tts out"
+          git add tts_out || true
+          git commit -m "tts out" || true
           git pull --rebase || true
           git push
