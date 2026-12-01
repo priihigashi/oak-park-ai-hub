@@ -1,0 +1,190 @@
+name: Private News review preview
+on:
+  push:
+    branches: ['tmp/news-preview-v4-20261130']
+    paths: ['.github/workflows/news_preview_v4.yml']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Install free tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip -q install edge-tts yt-dlp pillow google-auth google-api-python-client
+      - name: Build and save privately
+        env:
+          SHEETS_TOKEN: ${{ secrets.SHEETS_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/news-review
+          cd /tmp/news-review
+          cat > render.py <<'PY'
+          import asyncio, json, os, re, math, glob, subprocess, unicodedata, textwrap, random
+          from pathlib import Path
+          from difflib import SequenceMatcher
+          from google.oauth2.credentials import Credentials
+          from google.auth.transport.requests import Request
+          from googleapiclient.discovery import build
+          from googleapiclient.http import MediaFileUpload
+          import edge_tts
+          from PIL import Image, ImageDraw, ImageFont
+          def call(*args):
+              subprocess.run([str(a) for a in args],check=True,stdout=subprocess.DEVNULL)
+          def ff(*args): call('ffmpeg','-hide_banner','-loglevel','error','-y',*args)
+          def dur(p): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',str(p)]))
+          creds=Credentials.from_authorized_user_info(json.loads(os.environ['SHEETS_TOKEN']))
+          if not creds.valid: creds.refresh(Request())
+          drive=build('drive','v3',credentials=creds,cache_discovery=False)
+          title='MANIFESTO DE PRODUÇÃO V4 | NEWS-20261130-CARNE-VERMELHA'
+          files=drive.files().list(q="trashed=false and name='"+title+"'",fields='files(id,parents,mimeType)',supportsAllDrives=True,includeItemsFromAllDrives=True).execute()['files']
+          if len(files)!=1: raise RuntimeError('Private manifest not uniquely available')
+          folder=files[0]['parents'][0]
+          data=json.loads(drive.files().export(fileId=files[0]['id'],mimeType='text/plain').execute().decode('utf-8-sig').strip())
+          scenes=data['scenes']; rate=float(data['narration_rate']); cliprate=float(data['clip_rate'])
+          def upload(p,name,mime):
+              out=drive.files().create(body={'name':name,'parents':[folder]},media_body=MediaFileUpload(str(p),mimetype=mime,resumable=True),fields='id,parents',supportsAllDrives=True).execute()
+              if folder not in out.get('parents',[]): raise RuntimeError('Unexpected upload destination')
+          print('Private manifest read; scene count:',len(scenes),flush=True)
+          narrated=[(i,s) for i,s in enumerate(scenes) if s[3]!='clip']
+          text='\n\n'.join(s[2] for _,s in narrated)
+          async def voice():
+              events=[]
+              with open('narration.mp3','wb') as f:
+                  async for chunk in edge_tts.Communicate(text,data['voice'],boundary='WordBoundary').stream():
+                      if chunk['type']=='audio': f.write(chunk['data'])
+                      elif chunk['type']=='WordBoundary': events.append((chunk['offset']/1e7,chunk['duration']/1e7,chunk['text']))
+              return events
+          words=asyncio.run(voice())
+          if len(words)<100: raise RuntimeError('Word timing incomplete')
+          print('Microsoft narration generated; word timing count:',len(words),flush=True)
+          def norm(s):
+              s=unicodedata.normalize('NFKD',s.lower())
+              return re.sub(r'[^a-z0-9 ]','',s).strip()
+          starts=[]
+          pos=0
+          for i,s in narrated:
+              first=norm(s[2]).split()[:4]
+              target=' '.join(first)
+              best=None
+              for j in range(pos,len(words)):
+                  phrase=' '.join(norm(w[2]) for w in words[j:j+len(first)])
+                  score=SequenceMatcher(None,target,phrase).ratio()
+                  if score>.91:
+                      best=j;break
+              if best is None: raise RuntimeError('Narration word alignment failed at scene '+str(i+1))
+              starts.append(best); pos=best+len(first)
+          endvoice=dur('narration.mp3')
+          timings={}
+          for n,(i,s) in enumerate(narrated):
+              a=0 if n==0 else max(0,words[starts[n]][0]-.07)
+              b=endvoice if n==len(narrated)-1 else max(a+.2,words[starts[n+1]][0]-.07)
+              timings[i]=(a,b,words[starts[n]:starts[n+1] if n+1<len(starts) else len(words)])
+          ff('-i','narration.mp3','-af','atempo='+str(rate),'-c:a','libmp3lame','-q:a','3','voz-thalita-v4.mp3')
+          upload('voz-thalita-v4.mp3','VOZ V4 — Thalita 1,05x.mp3','audio/mpeg')
+          print('Narration saved privately',flush=True)
+          W,H=540,960
+          regular='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+          bold='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+          def font(sz,b=True): return ImageFont.truetype(bold if b else regular,sz)
+          def wrap(draw,txt,f,maxw):
+              lines=[]
+              for para in txt.split('\n'):
+                  line=''
+                  for word in para.split():
+                      t=(line+' '+word).strip()
+                      if line and draw.textlength(t,font=f)>maxw:
+                          lines.append(line);line=word
+                      else:line=t
+                  if line:lines.append(line)
+              return lines
+          def box(d,xy,fill,outline=None,r=12): d.rounded_rectangle(xy,radius=r,fill=fill,outline=outline,width=2)
+          def center(d,x,y,t,f,c):d.text((x,y),t,font=f,fill=c,anchor='mm')
+          def star(d,x,y,r,fill):
+              pts=[(x+math.cos(-math.pi/2+j*math.pi/5)*r*(1 if j%2==0 else .45),y+math.sin(-math.pi/2+j*math.pi/5)*r*(1 if j%2==0 else .45)) for j in range(10)]
+              d.polygon(pts,fill=fill)
+          def scene_png(i,s):
+              k,h,_,style=s[:4]; bg='#eadcc4' if style not in ('cover','comment') else ('#f0c440' if style=='cover' else '#b34e35')
+              fg='#201e1b' if style!='comment' else '#fff4df'
+              im=Image.new('RGB',(W,H),bg);d=ImageDraw.Draw(im); rng=random.Random(i)
+              for _ in range(9000):
+                  x=rng.randrange(W);y=rng.randrange(H);d.point((x,y),fill='#d8c8af' if style not in ('cover','comment') else ('#e3b641' if style=='cover' else '#a74833'))
+              star(d,470,90,110,'#d29835' if style!='cover' else '#ad422f')
+              d.text((35,60),'TENTANDO CHEGAR ATÉ VOCÊ',font=font(13),fill=fg)
+              d.text((35,115),k,font=font(17),fill=fg)
+              size=44
+              while size>28:
+                  f=font(size);lines=wrap(d,h,f,470)
+                  if len(lines)<=4:break
+                  size-=2
+              y=174
+              for line in lines:
+                  d.text((35,y),line,font=f,fill=fg);y+=size+6
+              y=max(y+25,365)
+              if style=='bars':
+                  d.text((35,y),'500 g • limite semanal',font=font(20),fill=fg)
+                  box(d,(35,y+38,35+int(450/14),y+70),'#388653')
+                  d.text((35,y+95),'7.000 g • relato semanal',font=font(20),fill=fg)
+                  box(d,(35,y+133,485,y+165),'#aa4937')
+                  d.text((35,y+185),'14× quantidade, não risco',font=font(22),fill=fg)
+              elif style in ('digest','dna'):
+                  cy=y+80
+                  if style=='digest':
+                      for n,label in enumerate(['FERRO HEME','COMPOSTOS','DNA']):
+                          xx=35+n*157;box(d,(xx,cy-35,xx+144,cy+35),'#fff4df', '#9d4c37')
+                          center(d,xx+72,cy,label,font(14), '#30261d')
+                          if n<2:center(d,xx+150,cy,'→',font(18),fg)
+                  else:
+                      for n in range(12):
+                          x=45+n*37;a=cy+math.sin(n*.65)*50;b=cy-math.sin(n*.65)*50
+                          d.line((x,a,x,b),fill='#706352',width=3)
+                          d.ellipse((x-7,a-7,x+7,a+7),fill='#ab4b39')
+                          d.ellipse((x-7,b-7,x+7,b+7),fill='#c99d44')
+                      star(d,280,cy,23,'#e8b638')
+              elif style=='tax':
+                  for n,(a,b) in enumerate([('JAN 2025','LEI TRIBUTÁRIA'),('MAR 2026','PLANO CLIMA')]):
+                      xx=35+n*235;box(d,(xx,y,xx+210,y+112),'#fff4df','#6e5540');center(d,xx+105,y+36,a,font(21),'#30261d');center(d,xx+105,y+75,b,font(15),'#30261d')
+              else:
+                  labels={'foods':['FEIJÃO','OVOS','PEIXE','AVES'],'nutrients':['PROTEÍNA','FERRO','ZINCO','B12'],'risk':['EVIDÊNCIA','NÃO É DESTINO'],'steak':['ATÉ 3 PORÇÕES','PESO COZIDO'],'compare':['SAÚDE','CLIMA'],'paper':['ESTUDO','TRANSPARÊNCIA'],'comment':['★','USUÁRIO OCULTADO'],'cover':['INFORMAÇÃO, NÃO PÂNICO']}.get(style,[])
+                  for n,label in enumerate(labels):
+                      xx=35+(n%2)*235;yy=y+(n//2)*65
+                      box(d,(xx,yy,xx+215,yy+52),'#fff4df','#755341');center(d,xx+107,yy+26,label,font(16),'#30261d')
+              d.text((35,884),str(i+1).zfill(2)+' / '+str(len(scenes)),font=font(14),fill=fg)
+              im.save(f's{i:02}.png')
+          def asstime(t):
+              t=max(0,t);return f'{int(t//3600)}:{int(t//60)%60:02}:{t%60:05.2f}'
+          def assfile(i,events,a,b,rate):
+              header='[Script Info]\nScriptType: v4.00+\nPlayResX: 540\nPlayResY: 960\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: Default,DejaVu Sans,25,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,3,5,0,2,32,40,130,1\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
+              lines=[]
+              for j in range(0,len(events),7):
+                  g=events[j:j+7]; start=max(0,(g[0][0]-a)/rate); end=min((b-a)/rate,(events[j+7][0]-a)/rate if j+7<len(events) else (b-a)/rate)
+                  if end<=start:continue
+                  t=' '.join(w[2] for w in g).replace('{','').replace('}','')
+                  t='\\N'.join(textwrap.wrap(t,width=29)[:2])
+                  lines.append(f'Dialogue: 0,{asstime(start)},{asstime(end)},Default,,0,0,0,,{t}')
+              Path(f's{i:02}.ass').write_text(header+'\n'.join(lines),encoding='utf-8')
+          segments=[]
+          for i,s in enumerate(scenes):
+              out=f'part{i:02}.webm'
+              if s[3]=='clip':
+                  tag,ss,ee=s[4:7]; url='https://www.instagram.com/reel/'+tag+'/'
+                  call('yt-dlp','--no-playlist','--no-progress','-o',tag+'.%(ext)s',url)
+                  vid=next(p for p in glob.glob(tag+'.*') if p.endswith(('.mp4','.webm','.mkv')))
+                  upload(vid,'ORIGINAL — '+tag+Path(vid).suffix,'video/mp4' if vid.endswith('.mp4') else 'video/webm')
+                  length=(ee-ss)/cliprate
+                  ff('-ss',ss,'-t',ee-ss,'-i',vid,'-vf',f'setpts=PTS/{cliprate},scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:color=black,setsar=1,fps=24','-af',f'atempo={cliprate},aresample=48000','-t',length,'-c:v','libvpx','-deadline','realtime','-cpu-used','6','-b:v','900k','-c:a','libvorbis','-ar','48000','-ac','2',out)
+                  os.remove(vid)
+              else:
+                  a,b,events=timings[i]; length=(b-a)/rate
+                  scene_png(i,s);assfile(i,events,a,b,rate)
+                  ff('-loop','1','-framerate','24','-i',f's{i:02}.png','-ss',a,'-t',b-a,'-i','narration.mp3','-vf',f'ass=s{i:02}.ass,format=yuv420p','-af',f'atempo={rate},aresample=48000','-t',length,'-c:v','libvpx','-deadline','realtime','-cpu-used','6','-b:v','750k','-c:a','libvorbis','-ar','48000','-ac','2',out)
+              segments.append(out);print('Scene assembled:',i+1,flush=True)
+          Path('concat.txt').write_text('\n'.join("file '"+p+"'" for p in segments))
+          ff('-f','concat','-safe','0','-i','concat.txt','-c','copy','preview.webm')
+          upload('preview.webm','PREVIA V4 — carne vermelha — revisão privada.webm','video/webm')
+          print('PRIVATE_PREVIEW_SAVED; duration seconds:',round(dur('preview.webm'),1),flush=True)
+          PY
+          python render.py
