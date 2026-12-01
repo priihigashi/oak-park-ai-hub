@@ -1,0 +1,47 @@
+[   0.0-   4.5] Turma, vamos falar enquanto a gente caminha aqui na fazenda sobre esse rolê de trocar carne
+[   4.5-   5.5] por inseto?
+[   5.5-  10.1] Pois é, viralizou uma notícia de que o governo gostaria de trocar carne por inseto.
+[  10.1-  14.0] Deu fui ler os documentos de onde isso saiu e a história é diferente da manchete, tá?
+[  14.0-  16.3] Mas também não é tão inocente quanto o governo gostaria.
+[  16.3-  18.2] Então, vamos por partes.
+[  18.2-  22.5] Os trechos estão no plano clima, o plano que o governo lançou em março para guiar
+[  22.5-  26.1] a meta do Brasil no Acordo de Paris até 2035.
+[  26.1-  30.8] São dezenas de documentos sobre energia, transporte, cidades e, é claro, agro.
+[  30.8-  35.5] A polêmica voltou nos últimos dias porque uma reportagem juntou dois trechos, um sobre
+[  35.5-  37.3] carne e o outro sobre insetos.
+[  37.3-  38.7] Vamos começar pelo inseto.
+[  38.7-  41.3] Ele aparece numa ação voltada para a agricultura familiar.
+[  41.3-  47.2] A ideia é incentivar pequenos produtores a produzir outras fontes de proteína, leguminosas
+[  47.2-  52.2] como feijão, cogumelos, peixe, galinha e, nessa lista, também insetos comestíveis.
+[  57.1-  62.8] É incentivo para quem produz e a ação ainda nem saiu do papel, está como proposição.
+[  62.8-  67.7] Não existe nenhuma regra dizendo que você vai ter que trocar o churrasco por insetos
+[  67.7-  72.6] assados, então calma, fiquem tranquilos porque nessa parte a manchete exagerou.
+[  72.6-  76.4] Agora vem a parte que merece atenção de verdade.
+[  76.4-  81.6] Em outro documento do plano está escrito com todas as letras, o brasileiro consome
+[  81.6-  83.4] carne vermelha em excesso.
+[  83.4-  85.2] E sabe qual é a base disso?
+[  85.2-  91.7] Uma pesquisa do IBGE de 2017, nela, o brasileiro comia em média umas 50 gramas de carne vermelha
+[  91.7-  92.7] por dia.
+[  92.7-  97.6] O plano disse que o limite deveria ser 28 gramas por dia, traduzindo, somando tudo
+[  97.6- 103.5] da mais 200 gramas por semana, o que daria um bife, um bife por semana.
+[ 103.5- 112.0] Só que, de 2017 para cá, muita coisa mudou, só esse ano a carne subiu mais de 9%.
+[ 112.0- 114.4] É mais que o dobro da inflação.
+[ 114.4- 121.0] E a Konab calcula que em 2027 cada brasileiro vai ter quase 3 quilos de carne bovina a menos
+[ 121.0- 122.0] por ano.
+[ 122.0- 123.0] E tem mais.
+[ 123.0- 126.6] O próprio plano mostra que quem ganha menos já come menos carne, ou seja, o preço
+[ 126.6- 131.2] alto já está tirando a carne do prato, não precisa de plano de clima para isso.
+[ 131.2- 133.9] E aqui tem uma parte que é mérito do pecuarista, não do plano.
+[ 133.9- 139.5] O plano quer mais carne por animal, sair de 38 para 55 quilos de carcaça por cabeça
+[ 139.5- 142.4] do rebanho por ano até 35.
+[ 142.4- 145.0] Mas o pecuarista já está nesse caminho há décadas.
+[ 145.0- 151.9] De 1990 a 2025 o Brasil passou a produzir mais de três vezes mais carne usando 17% menos
+[ 151.9- 152.9] pasto.
+[ 152.9- 153.9] Só fico alerta.
+[ 153.9- 158.0] O mesmo trecho fala em viabilizar a redução de rebanho.
+[ 158.0- 162.6] O clima se resolve produzindo melhor, não produzindo menos.
+[ 162.6- 165.4] Então o governo quer trocar a tua carne por inseto?
+[ 165.4- 166.4] Não.
+[ 166.4- 169.6] É um dado de 2017 para dizer que tu come carne demais.
+[ 169.6- 175.5] E essa conversa sobre o que vai no teu prato não cabe num plano de clima.
+[ 175.5- 177.5] Ainda mais aqui no Brasil.
