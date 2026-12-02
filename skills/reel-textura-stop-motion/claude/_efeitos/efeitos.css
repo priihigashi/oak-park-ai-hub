@@ -1,0 +1,41 @@
+/* Efeitos com textura (stop motion + papel + fita). Base dos cards 179+ do Painel. */
+@font-face{font-family:Serifa;src:url(fontes/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:Marcador;src:url(fontes/permanent-marker-latin-400-normal.woff2)}
+@font-face{font-family:Mao;src:url(fontes/caveat-latin-700-normal.woff2)}
+@font-face{font-family:Mono;src:url(fontes/jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:Rubik;src:url(fontes/rubik-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:Maquina;src:url(fontes/special-elite-latin-400-normal.woff2)}
+:root{--ac:#FF5FA8;--amarelo:#FFE45C;--papel:#F4EFE4;--tinta:#16130F;--fita:rgba(236,222,190,.82)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;background:#0B0B0C;overflow:hidden}
+#palco{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;overflow:hidden;background:#d9d4c8}
+.abs{position:absolute}
+/* grão de papel por cima de tudo */
+.grao{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.5;z-index:90;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.papel{background:var(--papel);box-shadow:0 10px 22px rgba(0,0,0,.28),0 2px 4px rgba(0,0,0,.2)}
+.papel::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .5 0 0 0 0 .42 0 0 0 .28 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+.amassado{background:
+ linear-gradient(118deg,transparent 30%,rgba(0,0,0,.07) 31%,transparent 36%),
+ linear-gradient(62deg,transparent 52%,rgba(255,255,255,.6) 53%,rgba(0,0,0,.08) 56%,transparent 60%),
+ linear-gradient(172deg,transparent 40%,rgba(0,0,0,.06) 41%,transparent 47%),
+ radial-gradient(circle at 30% 40%,#fff 0,#ecebe6 60%,#d8d6cf 100%)}
+.fita{background:var(--fita);box-shadow:0 1px 2px rgba(0,0,0,.15);
+ clip-path:polygon(0 8%,4% 0,9% 10%,14% 1%,100% 0,97% 14%,100% 30%,96% 52%,100% 74%,97% 90%,100% 100%,0 100%,3% 86%,0 64%,4% 44%,0 26%)}
+.etiqueta{font-family:Mono;font-size:38px;padding:14px 26px;background:var(--amarelo);color:var(--tinta);box-shadow:0 6px 12px rgba(0,0,0,.25);white-space:nowrap}
+.estrela{display:grid;place-items:center;font-family:Mao;color:var(--tinta);
+ clip-path:polygon(50% 0,61% 14%,79% 7%,79% 26%,97% 31%,87% 47%,100% 62%,81% 69%,83% 88%,64% 84%,50% 100%,37% 85%,17% 89%,19% 69%,0 62%,13% 47%,3% 31%,21% 26%,21% 7%,39% 14%)}
+.marcador{font-family:Marcador;color:var(--tinta);line-height:.9;filter:url(#tremido)}
+.mao{font-family:Mao;line-height:.9}
+.serifa{font-family:Serifa;line-height:.9}
+/* vídeo da pessoa (troca com ?video=URL) */
+.pessoa{overflow:hidden;background:linear-gradient(180deg,#c9d2cd,#9aa69f)}
+.pessoa::before{content:"";position:absolute;left:50%;top:22%;width:30%;aspect-ratio:1;border-radius:50%;transform:translateX(-50%);background:#7d8a83}
+.pessoa::after{content:"";position:absolute;left:50%;top:58%;width:62%;height:60%;border-radius:45% 45% 0 0;transform:translateX(-50%);background:#7d8a83}
+.pessoa>span{position:absolute;left:0;right:0;bottom:6%;text-align:center;font-family:Mono;font-size:30px;letter-spacing:.12em;color:#f4efe4;z-index:2;text-transform:uppercase}
+.pessoa video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:3}
+/* legenda falada: 2 linhas, palavra atual em amarelo, baixa e inteira na tela */
+.leg1{position:absolute;left:108px;right:108px;top:1560px;text-align:center;font-family:Rubik;font-weight:800;font-size:60px;line-height:1.18;color:#fff;text-shadow:0 3px 10px rgba(0,0,0,.55);z-index:80;text-wrap:balance}
+.leg1 b{font-weight:800}.leg1 b.agora{color:var(--amarelo)}
+[data-ed][contenteditable]{outline:2px dashed var(--ac);outline-offset:6px}

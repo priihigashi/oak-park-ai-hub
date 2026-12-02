@@ -1,0 +1,26 @@
+<!doctype html><html lang="pt-br"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>218 · Papel amassado + palavra de marcador</title>
+<link rel="stylesheet" href="_efeitos/efeitos.css">
+<body><div id="palco">
+ <div class="abs pessoa" style="inset:0"><span>seu vídeo aqui</span></div>
+ <div id="papel" class="abs papel amassado" style="left:220px;top:330px;width:640px;height:400px">
+  <div id="palavra" class="abs marcador" data-ed style="left:0;right:0;top:110px;text-align:center;font-size:170px">textura</div>
+ </div>
+ <div id="f1" class="abs fita" style="left:190px;top:315px;width:150px;height:52px;transform:rotate(-32deg)"></div>
+ <div id="f2" class="abs fita" style="left:760px;top:318px;width:150px;height:52px;transform:rotate(28deg)"></div>
+ <div id="eti" class="abs etiqueta" data-ed style="left:300px;top:770px;font-size:44px">Claude + código</div>
+ <svg id="seta" class="abs" style="left:720px;top:700px;overflow:visible" width="200" height="120"><path d="M10 80 C 70 110, 140 90, 160 20 M140 34 L160 18 L172 42" fill="none" stroke="#FF5FA8" stroke-width="9" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+ <div id="leg" class="leg1"></div>
+</div>
+<script src="_efeitos/efeitos.js"></script><script>
+window.DUR=5.6;
+const $=id=>document.getElementById(id);
+window.FALA=[[0.00,'o'],[0.33,'segredo'],[0.66,'pra'],[0.99,'não'],[1.31,'parecer'],[1.64,'feito'],[1.97,'por'],[2.30,'robô'],[2.63,'é'],[2.96,'a'],[3.29,'textura'],[3.61,'feita'],[3.94,'à'],[4.27,'mão']];
+window.CENA=t=>{const E=EF,sai=t>4.9?[-60,-400,-1400][Math.min(Math.floor((t-4.9)*E.FPS),2)]:0;
+ const y=E.cai(t,.25,700);const vis=y!==null;
+ E.set($('papel'),{y:(y||0)+sai,r:-3,o:vis?1:0,seed:1,t});
+ E.set($('f1'),{y:(y||0)+sai,r:-32,o:t>.75?1:0,seed:2,t});E.set($('f2'),{y:(y||0)+sai,r:28,o:t>.85?1:0,seed:3,t});
+ E.escreve($('palavra'),t,.7,12);
+ const s=E.pop(t,1.8);E.set($('eti'),{r:2.5,s:s||1,o:s?1:0,y:sai*.6,seed:4,t});
+ $('seta').querySelector('path').style.strokeDashoffset=1-E.st(E.p(t,2.3,2.8));$('seta').style.transform=`translateY(${sai*.6}px)`;
+};
+</script></body></html>

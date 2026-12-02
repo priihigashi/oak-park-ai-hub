@@ -1,0 +1,33 @@
+<!doctype html><html lang="pt-br"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>220 · Cortiça + bloco amarelo com passos</title>
+<link rel="stylesheet" href="_efeitos/efeitos.css">
+<style>
+#palco{background:#B98552;background-image:radial-gradient(#8a5a2e 1.5px,transparent 2px),radial-gradient(#d7a774 1.5px,transparent 2px),radial-gradient(#6f4522 1px,transparent 1.5px);background-size:23px 19px,31px 27px,13px 17px;background-position:0 0,7px 11px,3px 5px}
+#bloco{background:#FFF27A;background-image:linear-gradient(90deg,transparent 108px,#E25A5A 108px,#E25A5A 111px,transparent 111px),repeating-linear-gradient(180deg,transparent 0 69px,#9fb9d6 69px 71px);box-shadow:0 18px 30px rgba(0,0,0,.35)}
+#bloco::before{content:"";position:absolute;left:0;right:0;top:-18px;height:22px;background:#FFF27A;clip-path:polygon(0 100%,3% 30%,6% 90%,10% 20%,14% 80%,18% 10%,23% 70%,28% 25%,33% 85%,38% 15%,44% 75%,50% 20%,56% 90%,62% 30%,68% 80%,74% 10%,80% 70%,86% 25%,92% 85%,97% 30%,100% 100%)}
+.item{position:absolute;left:150px;width:540px;font-family:Mono;font-size:34px;line-height:1.25;color:#2a2a8a}
+.num{position:absolute;left:-96px;top:-14px;width:96px;height:96px;font-size:56px;background:#b7c2e6}
+.ok{position:absolute;right:-60px;top:-12px;font-family:Marcador;font-size:64px;color:#E0337E}
+#pino{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff8a8a,#c21818);box-shadow:0 6px 8px rgba(0,0,0,.4)}
+#cir{border-radius:50%;border:12px solid #F4EFE4;box-shadow:0 14px 26px rgba(0,0,0,.4)}
+#tag{font-family:Rubik;font-weight:800;font-size:44px;color:#fff;background:var(--ac);padding:16px 30px;clip-path:polygon(0 0,40% 0,44% -10%,56% -10%,60% 0,100% 0,100% 100%,0 100%)}
+</style>
+<body><div id="palco">
+ <div id="bloco" class="abs" style="left:170px;top:300px;width:760px;height:1000px"></div>
+ <div id="pino" class="abs" style="left:520px;top:290px"></div>
+ <div id="itens" class="abs" style="left:170px;top:300px;width:760px;height:1000px"></div>
+ <div id="cir" class="abs pessoa" style="left:640px;top:1215px;width:340px;height:340px"><span style="font-size:22px">seu vídeo</span></div>
+ <div id="tag" class="abs" data-ed style="left:110px;top:1340px">o processo</div>
+ <div id="leg" class="leg1" style="top:1600px"></div>
+</div>
+<script src="_efeitos/efeitos.js"></script><script>
+window.DUR=7;const $=id=>document.getElementById(id);const E=EF;
+const PASSOS=['link do vídeo bruto + roteiro','Claude lê o guia e o glossário','ideias do meu catálogo','eu dirijo com notas na cena','efeito novo vai pro glossário'];
+PASSOS.forEach((p,i)=>$('itens').insertAdjacentHTML('beforeend',`<div class="item" style="top:${110+i*175}px"><div class="num estrela">${i+1}</div><span data-ed data-txt="${p}">${p}</span><div class="ok">✓</div></div>`));
+window.FALA=[[0.00,'meu'],[0.48,'processo'],[0.95,'em'],[1.43,'cinco'],[1.91,'passos'],[2.38,'e'],[2.86,'cada'],[3.34,'efeito'],[3.82,'novo'],[4.29,'vira'],[4.77,'regra'],[5.25,'no'],[5.72,'glossário']];
+window.CENA=t=>{const sai=t>6.4?E.p(t,6.4,6.7):0;const yb=E.cai(t,0,900);
+ E.set($('bloco'),{y:(yb??-2000)-sai*1600,r:-1.5,seed:1,t,amt:.6});E.set($('itens'),{y:(yb??-2000)-sai*1600,r:-1.5,seed:1,t,amt:.6});
+ E.set($('pino'),{y:-sai*1600,s:E.pop(t,.4)||1,o:t>.4?1:0,seed:2,t});
+ [...$('itens').children].forEach((it,i)=>{const a=.6+i*.85;it.style.opacity=t>a?1:0;E.escreve(it.querySelector('span'),t,a+.1,40);const n=it.querySelector('.num');const s=E.pop(t,a);n.style.transform=`scale(${s||1}) rotate(${-8+i*5}deg) `+E.tremor(t,20+i,1.2);it.querySelector('.ok').style.opacity=t>a+.7?1:0;it.querySelector('.ok').style.transform=E.tremor(t,30+i,1.5)});
+ const sc=E.pop(t,.25);E.set($('cir'),{s:sc||1,o:sc&&!sai?1:0,x:sai*600,seed:5,t,amt:.5});
+ const st=E.pop(t,1);E.set($('tag'),{r:-6,s:st||1,o:st?1:0,x:-sai*700,seed:6,t,amt:1.3});};
+</script></body></html>
