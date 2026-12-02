@@ -1,0 +1,14 @@
+[   0.0-   6.0] Hey, my name is Julia, I've grown this concept 30k in 120 days and if I had a dollar for every
+[   6.0-  10.1] time someone asked how do you edit your videos, I'd bridge by now.
+[  10.1-  14.5] So I made a series sharing my editing tricks in my favorite cup cut PC.
+[  14.5-  16.3] Part 1 was about grabbing attention.
+[  16.3-  19.7] Now, part 2 is about holding it with this pop-out effect.
+[  19.7-  23.2] First, drop your clip on the timeline and duplicate it on the layer above.
+[  23.2-  26.5] Put the objects you want popping out in between those two layers and make them
+[  26.5-  27.5] slide up.
+[  27.5-  32.1] Select the top clip, coat to mask, and choose split, rectangle or circle right along the edge
+[  32.1-  33.1] of your object.
+[  33.1-  37.7] And the cool thing is, this isn't limited to boxes, it was on a fridge, a printer or
+[  37.7-  38.7] a drawer.
+[  38.7-  39.7] That's it.
+[  39.7-  42.1] Tap the link in my bio to try cup cut PC and follow for part 3.
