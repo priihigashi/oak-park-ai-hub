@@ -1,0 +1,56 @@
+name: tmp_ig_dl
+on:
+  push:
+    branches: [tmp/ig-efeitos-1201]
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    env:
+      URL: "https://www.instagram.com/reel/De6n0jRA9_o/"
+      TAG: "r1"
+      LANG_TX: ""
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -U yt-dlp faster-whisper
+      - name: download
+        run: |
+          mkdir -p ig_out
+          yt-dlp --write-info-json -o "ig_out/${TAG}.%(ext)s" "$URL"
+          ls -la ig_out
+      - name: process
+        run: |
+          python - <<'PY'
+          import os, json, glob, subprocess
+          tag=os.environ['TAG']; lang=os.environ.get('LANG_TX') or None
+          vid=[f for f in glob.glob(f'ig_out/{tag}.*') if not f.endswith('.json')][0]
+          info=json.load(open(f'ig_out/{tag}.info.json'))
+          dur=float(info.get('duration') or 60)
+          with open(f'ig_out/{tag}_meta.txt','w') as m:
+              for k in ['uploader','uploader_id','channel','upload_date','timestamp','duration','width','height','like_count','comment_count','description']:
+                  m.write(f"{k}: {info.get(k)}\n")
+          os.remove(f'ig_out/{tag}.info.json')
+          from faster_whisper import WhisperModel
+          model=WhisperModel('small',compute_type='int8')
+          segs,inf=model.transcribe(vid,language=lang,word_timestamps=False)
+          with open(f'ig_out/{tag}_tx.txt','w') as t:
+              t.write(f"lang={inf.language}\n")
+              for s in segs: t.write(f"[{s.start:6.2f}-{s.end:6.2f}] {s.text.strip()}\n")
+          os.makedirs(f'ig_out/{tag}_frames',exist_ok=True)
+          n=24
+          for i in range(n):
+              ts=dur*(i+0.5)/n
+              subprocess.run(['ffmpeg','-loglevel','error','-ss',f'{ts:.2f}','-i',vid,'-frames:v','1','-vf','scale=300:-2',f'ig_out/{tag}_frames/f{i:02d}_{ts:05.1f}.jpg'])
+          subprocess.run(['ffmpeg','-loglevel','error','-i',vid,'-vf','scale=-2:720','-c:v','libx264','-crf','28','-preset','veryfast','-c:a','aac','-b:a','96k',f'ig_out/{tag}_video.mp4'])
+          os.remove(vid)
+          PY
+          ls -la ig_out
+      - name: commit
+        run: |
+          git config user.name "ig-bot"; git config user.email "ig-bot@users.noreply.github.com"
+          git add ig_out
+          git commit -m "ig_out ${TAG}"
+          git push || (git pull --rebase && git push)
