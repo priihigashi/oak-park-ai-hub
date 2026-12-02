@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jeep Wagon · UGC V3</title>
+<style>
+@font-face{font-family:Rubik;src:url(/templates/fonts/rubik-latin-800-normal.woff2)}@font-face{font-family:Mono;src:url(/templates/fonts/jetbrains-mono-latin-400-normal.woff2)}*{box-sizing:border-box}body{margin:0;background:#0b0b0c;color:#f7f0df;font:15px system-ui;color-scheme:dark}main{width:min(100% - 28px,810px);margin:18px auto 36px;display:grid;gap:14px}h1{font:800 clamp(24px,4vw,36px) Rubik,system-ui;margin:0}p{margin:0}header p,.status,output{font:12px Mono,monospace;color:#c8c5b8}header{display:grid;gap:6px}.demo{display:grid;justify-items:center;gap:8px}.stage{width:min(100%,370px);aspect-ratio:9/16;overflow:hidden;isolation:isolate;position:relative;background:#273326;border-radius:14px;container-type:inline-size;perspective:490px}.photo{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;will-change:transform}.shade{position:absolute;inset:0;background:linear-gradient(#10180cbb,transparent 45%,transparent 64%,#10180caa);pointer-events:none}.title{position:absolute;top:15%;left:14%;right:14%;text-align:center;line-height:.95;font:800 10cqw/.94 Rubik,system-ui;text-shadow:0 2px 12px #142012}.title em{display:block;font:italic 11cqw/1 Georgia;color:#f9eab4}.ring{position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none}.feature{position:absolute;left:50%;top:68%;width:54cqw;min-height:18cqw;padding:3cqw;border:1px solid #f7ecd79c;border-radius:3cqw;background:#202d23ed;color:#f7f0df;box-shadow:0 5px 23px #0b130f66;backface-visibility:hidden;text-align:center}.feature strong{font:800 5cqw/1.04 Rubik,system-ui;display:block}.feature small{font:3.2cqw/1.25 Mono,monospace;display:block;margin-top:1.4cqw}.marker{position:absolute;bottom:13%;left:14%;right:14%;text-align:center;font:3.2cqw Mono,monospace;letter-spacing:.12em}.controls,.jump,.speeds{display:flex;gap:6px;flex-wrap:wrap;align-items:center}button,select,textarea{font:inherit;color:inherit;background:#222523;border:1px solid #41443c;border-radius:7px}button,select{padding:7px 10px;min-height:34px;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #f9eab4}input[type=range]{flex:1;accent-color:#f9eab4;min-width:70px}.track{width:min(100%,370px);display:flex;align-items:center;gap:6px}.info{display:grid;gap:10px;align-content:start}.info label{display:grid;gap:5px}textarea{padding:10px;width:100%;min-height:58px}a{color:#f9eab4}details>*+*{margin-top:8px}summary{cursor:pointer}@media(min-width:700px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}}.grid{display:grid;gap:14px}@media(min-width:700px){.grid{grid-template-columns:1.1fr 1fr}}@media(prefers-reduced-motion:reduce){.photo{will-change:auto}}
+.stage{perspective:600px}.photo{inset:0;width:100%;height:100%;object-position:center;filter:brightness(.86)}.shade{background:linear-gradient(#10180c99,transparent 38%,transparent 63%,#10180ca8)}.colorwash{position:absolute;inset:0;mix-blend-mode:screen;pointer-events:none;opacity:0;transition:background .55s,opacity .55s}.title{top:14%;font-size:7cqw;line-height:1}.title em{font-size:8.9cqw}.ring{z-index:4}.feature{top:50%;width:31cqw;min-height:12cqw;padding:0;background:#1e2629d9;border:1px solid #e0f8ffac;border-radius:1.8cqw;color:#fff;transition:opacity .34s;box-shadow:0 6px 17px #0b130f77;text-align:left;overflow:hidden}.feature .bar{height:2.3cqw;background:#ebf1ef42;border-bottom:1px solid #e0f8ff61;display:flex;gap:1cqw;align-items:center;padding:0 1.5cqw}.bar i{width:.72cqw;height:.72cqw;background:#e9d3b9;border-radius:50%}.feature .inside{padding:1.8cqw 2cqw}.feature strong{font-size:4cqw}.feature small{font-size:2.6cqw;color:#d7e6e7;margin:1.2cqw 0}.marker{bottom:15%;font-size:3.4cqw;color:#fff2d2;text-shadow:0 2px 3px #1b1d15}.stage .photo{object-fit:cover;filter:none}.stage .shade{background:linear-gradient(#0f190d90,transparent 32%)}.colorwash{display:none}.title{top:14%}.feature{width:33cqw;min-height:11cqw;position:absolute;left:50%;top:0;will-change:transform,opacity;transition:none}.feature strong{font-size:4.1cqw}.feature small{font-size:3cqw}.marker{bottom:13%;left:0;right:0}</style>
+</head>
+<body><main><header><p>UGC · LIFEMODE.MD · V3</p><h1>Jeep Wagon · Órbita de câmera</h1></header>
+<div class="grid"><section class="demo" aria-label="Prévia animada">
+<div class="stage"><video class="photo" muted playsinline preload="auto" aria-label="Jeep Wagon no Palm Beach Zoo"></video><div class="colorwash"></div><div class="shade"></div><div class="title">A closer look <em>Jeep Wagon</em></div><div class="ring"></div><div class="marker"></div></div>
+<div class="track"><button id="play" type="button">Play</button><input id="seek" aria-label="Tempo da prévia" type="range" min="0" max="15" step=".01" value="0"><output id="time">0:00 / 0:15</output></div>
+<div class="jump" aria-label="Pular segundos"></div>
+<div class="controls"><label>Velocidade <select id="rate"><option>1</option><option>1.05</option><option>1.1</option><option>1.2</option><option>1.5</option><option>2</option><option>3</option></select></label></div>
+</section><section class="info" aria-label="Materiais">
+<p class="status">PRÉVIA VISUAL · VOLTA COMPLETA DA CÂMERA · ESTUDO DE MOVIMENTO</p>
+<div class="controls" id="scenes" aria-label="Ir para card"></div>
+<label>Feedback<textarea id="notes" placeholder="O que você quer mudar?"></textarea></label><button id="copy" type="button">Copiar feedback</button>
+<details><summary>Legenda e comentário</summary><label>Legenda<textarea readonly>A little look at our Jeep Wagon setup on a family outing. What do you always bring for a day out with the kids?</textarea></label><label>Primeiro comentário<textarea readonly>Want a closer look at the way we set it up?</textarea></label></details>
+<details><summary>Material de criação</summary><p>A foto pessoal mantém os dois no Jeep. Os outros ângulos e o panorama foram reconstruídos a partir das suas imagens.</p><p><a href="cena-v3.json" download>Baixar JSON da animação</a></p><p><a href="https://www.instagram.com/reel/Df9Iw1ngHzr/" target="_blank" rel="noopener">Abrir Reel de referência</a></p></details>
+</section></div></main>
+<script>
+(async()=>{
+const $=s=>document.querySelector(s), slug='UGC-20261130-JEEP360';
+const root=location.pathname.endsWith('/'+slug)?'./'+slug+'/':'./';
+const cfg=await fetch(root+'cena-v3.json').then(r=>r.json());
+const video=$('video'), stage=$('.stage'), ring=$('.ring'), slider=$('#seek'), rate=$('#rate');
+video.src=root+cfg.video;video.poster=root+cfg.poster;
+$('a[download]').href=root+'cena-v3.json';
+const cards=cfg.banners.map((data,i)=>{
+ const card=document.createElement('div');card.className='feature';
+ const bar=document.createElement('div');bar.className='bar';
+ for(let j=0;j<3;j++)bar.append(document.createElement('i'));
+ const inner=document.createElement('div');inner.className='inside';
+ const t=document.createElement('strong'),s=document.createElement('small');
+ t.textContent=data.text;s.textContent=data.detail;inner.append(t,s);card.append(bar,inner);ring.append(card);
+ const b=document.createElement('button');b.textContent=data.anchor_deg+'°';b.onclick=()=>seek(cfg.duration_s*i/4);$('#scenes').append(b);
+ return card;
+});
+const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+const progress=()=>clamp(video.currentTime,0,cfg.duration_s);
+function draw(){
+ const t=progress(), phase=t/cfg.duration_s*Math.PI*2;
+ for(const [i,anchor] of cfg.banners.entries()){
+  const angle=anchor.anchor_deg*Math.PI/180-phase;
+  const forward=Math.cos(angle), scale=cfg.camera.radius/(cfg.camera.radius-anchor.radius*forward);
+  const x=Math.sin(angle)*anchor.radius*scale*stage.clientWidth*.23-stage.clientWidth*.17*forward;
+  const y=stage.clientHeight*(anchor.y+.045*(1-forward));
+  cards[i].style.transform='translate(-50%,-50%) translate3d('+x+'px,'+y+'px,0) scale('+(.78+scale*.17)+') rotateY('+Math.sin(angle)*22+'deg)';
+  cards[i].style.opacity=clamp((forward-.13)/.42,0,1);
+  cards[i].style.zIndex=String(20+Math.round(forward*10));
+ }
+ slider.value=t;
+ $('#time').textContent='0:'+String(Math.floor(t)).padStart(2,'0')+' / 0:15';
+ $('.marker').textContent=String(Math.min(360,Math.round(t/cfg.duration_s*360)))+'°';
+ if(!video.paused&&!video.ended)requestAnimationFrame(draw);
+}
+function seek(n){
+ video.currentTime=clamp(n,0,Math.min(cfg.duration_s,video.duration||cfg.duration_s));
+ draw();
+}
+$('#play').onclick=async()=>{
+ if(!video.paused){video.pause();return}
+ if(video.ended)seek(0);
+ await video.play().catch(()=>{});
+};
+video.onplay=()=>{$('#play').textContent='Pause';draw()};
+video.onpause=()=>{$('#play').textContent=video.ended?'Replay':'Play'};
+video.onended=()=>{$('#play').textContent='Replay';draw()};
+video.onseeked=draw;video.onloadedmetadata=draw;
+slider.oninput=e=>seek(+e.target.value);rate.onchange=()=>{video.playbackRate=Number(rate.value)};
+for(const n of [-30,-10,-5,5,10,30]){const b=document.createElement('button');b.textContent=(n>0?'+':'')+n+' s';b.onclick=()=>seek(progress()+n);$('.jump').append(b)}
+$('#copy').onclick=async()=>{await navigator.clipboard.writeText(['Jeep Wagon · UGC V3',location.href,$('#notes').value].join(String.fromCharCode(10)));$('#copy').textContent='Copiado'};
+window.addEventListener('resize',draw);draw();
+})().catch(e=>{document.querySelector('.status').textContent='Erro ao carregar a animação';console.error(e)});
+</script></body></html>
