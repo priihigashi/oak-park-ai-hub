@@ -1,0 +1,11 @@
+link: https://www.instagram.com/reel/DgQ1dBcJSyC/
+autor: Marcos Levi
+data_postagem: 20261127
+idioma: en
+legenda: comenta HIGGS e me segue que eu te mando o prompt e o site 👇
+
+This interactive website was built with Claude + @higgsfield.ai.
+
+Comment HIGGS and I’ll send you the prompt, demo, and Higgsfield’s 70% off Black Friday offer.
+
+#HiggsfieldCreator
