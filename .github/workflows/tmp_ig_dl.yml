@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      URLS: "r27=https://www.instagram.com/reel/DfedsMTguHD/ r28=https://www.instagram.com/reel/DfMbDEogOLh/"
+      URLS: "r29=https://www.instagram.com/reel/DbL1qX3gHME/"
       LANG_TX: ""
     steps:
       - uses: actions/checkout@v4
@@ -42,8 +42,8 @@ jobs:
               o.write(f"link: {os.environ['URL']}\nautor: {meta.get('uploader')}\ndata_postagem: {meta.get('upload_date')}\nidioma: {info.language}\nlegenda: {meta.get('description')}\n")
           os.makedirs(f"ig_out/{tag}_frames", exist_ok=True)
           dur = float(meta.get("duration") or 30)
-          for i in range(24):
-              subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", str(dur * (i + 0.5) / 24), "-i", vid, "-frames:v", "1", "-vf", "scale=300:-1", f"ig_out/{tag}_frames/{i:02d}.jpg"])
+          for i in range(48):
+              subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", str(dur * (i + 0.5) / 48), "-i", vid, "-frames:v", "1", "-vf", "scale=300:-1", f"ig_out/{tag}_frames/{i:02d}.jpg"])
           subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-vf","scale=-2:720","-c:v","libx264","-crf","30","-preset","veryfast","-c:a","aac","-b:a","64k",f"ig_out/{tag}_video.mp4"])
           os.remove(f"ig_out/{tag}.info.json"); os.remove(vid)
           PY
