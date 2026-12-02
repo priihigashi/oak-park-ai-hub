@@ -14,8 +14,11 @@ jobs:
       LANG_TX: ""
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -U yt-dlp faster-whisper
+      - run: pip install -U yt-dlp faster-whisper 'av<14'
       - name: download
         run: |
           mkdir -p ig_out
@@ -33,9 +36,10 @@ jobs:
               for k in ['uploader','uploader_id','channel','upload_date','timestamp','duration','width','height','like_count','comment_count','description']:
                   m.write(f"{k}: {info.get(k)}\n")
           os.remove(f'ig_out/{tag}.info.json')
+          subprocess.run(['ffmpeg','-loglevel','error','-i',vid,'-ar','16000','-ac','1',f'ig_out/{tag}.wav'])
           from faster_whisper import WhisperModel
           model=WhisperModel('small',compute_type='int8')
-          segs,inf=model.transcribe(vid,language=lang,word_timestamps=False)
+          segs,inf=model.transcribe(f'ig_out/{tag}.wav',language=lang,word_timestamps=False)
           with open(f'ig_out/{tag}_tx.txt','w') as t:
               t.write(f"lang={inf.language}\n")
               for s in segs: t.write(f"[{s.start:6.2f}-{s.end:6.2f}] {s.text.strip()}\n")
@@ -45,7 +49,7 @@ jobs:
               ts=dur*(i+0.5)/n
               subprocess.run(['ffmpeg','-loglevel','error','-ss',f'{ts:.2f}','-i',vid,'-frames:v','1','-vf','scale=300:-2',f'ig_out/{tag}_frames/f{i:02d}_{ts:05.1f}.jpg'])
           subprocess.run(['ffmpeg','-loglevel','error','-i',vid,'-vf','scale=-2:720','-c:v','libx264','-crf','28','-preset','veryfast','-c:a','aac','-b:a','96k',f'ig_out/{tag}_video.mp4'])
-          os.remove(vid)
+          os.remove(vid); os.remove(f'ig_out/{tag}.wav')
           PY
           ls -la ig_out
       - name: commit
