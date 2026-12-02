@@ -1,0 +1,17 @@
+link: https://www.instagram.com/reel/DfngcmLgPwc/
+autor: Chie Endo
+data_postagem: 20261111
+idioma: en
+legenda: I have 8 years of footage on my phone. Weddings, client shoots, travels, my dog, random selfies I thought I looked cute. 😂 Every time I needed one specific clip, I’d lose an hour scrolling, downloading from the cloud, and organizing the files for editing. 💀
+
+So this week I built myself a footage sorter with Claude Code 😍 I’m not a coder or a developer. I just explained what I needed in plain English and kept going back and forth until it worked.
+
+It’s gone through 7,000+ of my videos and sorted them into 9 categories. I can filter by year, location, type of shot, even footage quality. And I can search for anything: a person, place, thing, action, color, and more.
+
+The best part is it works right in my files, so when I start a new project, it pulls everything I need into its own folder, ready to edit. 💻 
+
+This is the 1.0 version and I’m already obsessed. It’s the first episode of a little series I’m calling Claude Made Me Do It: the tools I’m building to spend less time on busywork and more time on the creative part.
+
+Want me to show you exactly how to set it up? Comment PART 2 and I’ll send it to you when it drops 🫶 
+
+#claudecode #claudeworkflow #womeninai #aitools #codewithme

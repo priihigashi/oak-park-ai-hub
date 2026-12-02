@@ -1,0 +1,7 @@
+[   0.0-   3.4] Live cursor, clone row, day dial,
+[   3.4-   6.8] predict keys, orbit ring, code body,
+[   6.8-   9.5] post wall, letter dive, comment drop,
+[   9.5-  12.5] and comment edit to get access to these plus 40 more effects.
+[  12.5-  15.8] Layer explode, sketch words, blade slice,
+[  15.8-  19.2] head stack, rack focus, bank note,
+[  19.2-  23.5] impact frame, dolly zoom, press font, paper tear.

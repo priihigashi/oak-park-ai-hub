@@ -1,0 +1,33 @@
+[   0.0-   3.1] Guys, I built myself a footage sorter
+[   3.1-   5.6] and I'm a little bit obsessed with this.
+[   5.6-   7.6] I was getting so tired of spending hours
+[   7.6-   9.9] looking for the perfect shot for my videos.
+[   9.9-  12.1] So let me show you what I built.
+[  12.1-  14.0] I built it this week on Claude Code
+[  14.0-  16.3] and it's gone through over 7,000 of my videos
+[  16.3-  17.8] from the last eight years
+[  17.8-  20.6] and sorted them into nine different categories.
+[  20.6-  24.2] I can also filter the footage by year, by place,
+[  24.2-  27.2] by content pillar and content type
+[  27.2-  29.1] and it even reviews all the footage
+[  29.1-  31.1] and gives it a keeper score of one to five.
+[  31.1-  34.3] One of my favorite functions is the search tool
+[  34.3-  35.3] which is amazing.
+[  35.3-  38.2] Let's say I'm looking for a shot of sushi
+[  38.2-  41.4] and if I type in sushi, I've got all the sushi shots.
+[  41.4-  43.6] Maybe I'm looking for a specific person.
+[  44.5-  47.1] My husband Vincent, there he is.
+[  48.2-  52.4] And maybe I want Vincent eating.
+[  52.4-  53.8] Then we've got all the times
+[  53.8-  56.7] that we've gone out to eat together here.
+[  56.7-  59.0] The best part is it works right in the files
+[  59.0-  60.1] on my SSD.
+[  60.1-  61.4] So when I start a project,
+[  61.4-  64.2] it pulls everything into its own folder ready to edit.
+[  64.2-  65.8] And the most exciting part
+[  65.8-  68.2] is that this is just the 1.0 version.
+[  68.2-  70.7] So I'm super excited to keep playing around with it,
+[  70.7-  71.8] customizing it more
+[  71.8-  74.1] and if you guys want to learn how to do this too,
+[  74.1-  76.7] comment part two and I'll drop my full guide
+[  76.7-  78.0] on how to build this.

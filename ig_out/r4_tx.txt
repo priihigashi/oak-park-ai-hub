@@ -1,0 +1,28 @@
+[   0.0-   2.1] Claude just killed Instagram.
+[   2.1-   4.1] You can now connect Claude to Instagram
+[   4.1-   6.1] and it runs your entire account for you.
+[   6.1-   8.0] It's called the Instagram agent skill
+[   8.0-   9.3] and it's completely free.
+[   9.3-  11.6] It's actually not one skill, it's 11,
+[  11.6-  13.0] each doing a different job.
+[  13.0-  16.4] One writes your posts using 21 proven hook formulas.
+[  16.4-  18.5] Another comments on other people's posts,
+[  18.5-  20.0] one replies to your comments
+[  20.0-  22.0] and another optimizes your profile.
+[  22.0-  24.2] There's also one that plans your entire week
+[  24.2-  25.0] on Instagram.
+[  25.0-  26.8] It helps you figure out what to post,
+[  26.8-  29.0] when to post and who you're creating it for.
+[  29.0-  31.7] But the craziest part is the virality skill.
+[  31.7-  34.2] It finds the most successful reels in your niche
+[  34.2-  36.2] and breaks down their hooks and structure.
+[  36.2-  37.7] Then it turns what it learns
+[  37.7-  39.4] into an original script for you.
+[  39.4-  41.6] So you're never stuck wondering what to film.
+[  41.6-  44.4] You get viral video ideas written in your voice
+[  44.4-  45.8] and made for your audience.
+[  45.8-  47.1] To set it up, open Claude
+[  47.1-  49.2] and paste in the GitHub link to install it.
+[  49.2-  50.0] Want the full setup?
+[  50.0-  51.4] Follow me, comment agent
+[  51.4-  52.8] and I'll send you the guide.

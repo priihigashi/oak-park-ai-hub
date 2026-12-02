@@ -1,0 +1,46 @@
+link: https://www.instagram.com/reel/DgDgZVBE2js/
+autor: TheHighset
+data_postagem: 20261122
+idioma: en
+legenda: Step-by-step setup 👇🏼
+
+1️⃣ Install it
+
+Open Claude, paste in the GitHub link and ask:
+
+"Install these skills for me. Then list all 11 and tell me in one line what each one does and when I should use it."
+
+2️⃣ Tell it who you are first
+
+Every skill gets better when Claude knows your account. Paste:
+
+"Before we use any of the Instagram skills, interview me one question at a time about my niche, who I create for, what I sell and how I talk. Then sum it up in 5 lines and use it in every skill from now on."
+
+3️⃣ Start with the virality skill
+
+This is the craziest one 😱
+
+"Use the virality skill for [your niche]. Find the reels that did best lately and break down their hooks and structure. Then write me 3 original scripts in my voice, and tell me which reel each one learned from."
+
+4️⃣ Plan your week around them
+
+"Use the planning skill to build my week on Instagram. Put the 3 scripts in first, then tell me what else to post, on which day, and who each post is for."
+
+5️⃣ Let it draft the daily stuff
+
+→ hooks from its 21 hook formulas
+→ comments for accounts in your niche
+→ replies to your own comments
+→ a sharper bio for your profile
+
+You read it, change what doesn't sound like you, and post it yourself ✨
+
+Most people install a tool like this, try it once and forget about it. Not because it's hard, just because no one showed them where to start.
+
+So I put the full setup into a guide, step by step 🤍
+
+📩✨ Follow me, comment AGENT, and I'll send you the full setup guide.
+
+#instagramgrowth #claudeai #solopreneur
+
+Instagram growth, grow on Instagram, Reels growth, Reels strategy, trial reels, viral hooks, digital products, Claude AI, Claude prompts, AI for Instagram, AI content creation, faceless Instagram, solopreneur
