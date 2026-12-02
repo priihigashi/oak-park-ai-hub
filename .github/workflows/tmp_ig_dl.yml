@@ -12,7 +12,7 @@ jobs:
     env:
       URL: "https://www.instagram.com/reel/DgDgZVBE2js/"
       LANG_TX: ""
-      TAG: "r4"
+      TAG: "r4b"
     steps:
       - uses: actions/checkout@v4
       - name: deps
