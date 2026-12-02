@@ -10,19 +10,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      URL: "https://www.instagram.com/reel/DgQ1dBcJSyC/"
+      URL: "https://www.instagram.com/p/DgJzQkCE9fi/"
       LANG_TX: ""
-      TAG: "r1"
+      TAG: "r2"
     steps:
       - uses: actions/checkout@v4
       - name: deps
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q -U yt-dlp faster-whisper
+          pip install -q -U yt-dlp faster-whisper gallery-dl
       - name: baixar e transcrever
         run: |
           mkdir -p ig_out
-          yt-dlp --write-info-json -o "ig_out/$TAG.%(ext)s" "$URL"
+          if ! yt-dlp --write-info-json -o "ig_out/$TAG.%(ext)s" "$URL"; then
+            mkdir -p ig_out/${TAG}_carrossel
+            gallery-dl --write-metadata -D ig_out/${TAG}_carrossel "$URL" || echo "gallery-dl falhou" > ig_out/${TAG}_erro.txt
+            git config user.name github-actions; git config user.email actions@github.com
+            git add ig_out; git commit -m "out $TAG carrossel"; git pull --rebase || true; git push
+            exit 0
+          fi
           python3 - <<'PY'
           import os, glob, json, subprocess
           from faster_whisper import WhisperModel
