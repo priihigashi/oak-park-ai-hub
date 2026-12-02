@@ -1,0 +1,29 @@
+<!doctype html><html lang="pt-br"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>219 · Letras de recorte (bilhete)</title>
+<link rel="stylesheet" href="_efeitos/efeitos.css">
+<style>.l{position:absolute;display:grid;place-items:center;padding:4px 14px;box-shadow:0 6px 10px rgba(0,0,0,.3)}.risco{position:absolute;height:12px;border-radius:8px;background:#16130F}</style>
+<body><div id="palco">
+ <div class="abs pessoa" style="inset:0"><span>seu vídeo aqui</span></div>
+ <div id="palavra" data-ed data-txt="capricho" style="display:none">capricho</div>
+ <div id="letras" class="abs" style="left:0;top:0;width:1080px;height:1920px"></div>
+ <div id="riscos" class="abs" style="left:540px;top:640px"></div>
+ <div id="est" class="abs estrela" style="left:800px;top:380px;width:150px;height:150px;background:var(--ac);font-size:54px">uau</div>
+ <div id="leg" class="leg1"></div>
+</div>
+<script src="_efeitos/efeitos.js"></script><script>
+window.DUR=5;
+const $=id=>document.getElementById(id);const E=EF;
+const FUNDOS=['#F4EFE4','#16130F','var(--ac)','#FFE45C','#C9A46B','#FFFFFF','#2B5CFF'];
+const FONTES=[['Serifa',''],['Rubik','800'],['Maquina',''],['Marcador',''],['Serifa','']];
+function monta(){const w=$('palavra').dataset.txt||$('palavra').textContent;const box=$('letras');box.innerHTML='';const n=w.length;const larg=Math.min(130,820/n);
+ [...w].forEach((ch,i)=>{const d=document.createElement('div');d.className='l';const bg=FUNDOS[Math.floor(E.rnd(i*7+3)*FUNDOS.length)];const f=FONTES[Math.floor(E.rnd(i*5+1)*FONTES.length)];
+  d.style.background=bg;d.style.color=(bg==='#16130F'||bg==='#2B5CFF')?'#F4EFE4':'#16130F';d.style.fontFamily=f[0];d.style.fontWeight=f[1]||400;d.style.fontSize=(larg*(1.05+E.rnd(i*3)*.35))+'px';
+  d.style.left=(540-n*larg/2+i*larg-10)+'px';d.style.top=(610+(E.rnd(i*11)-.5)*50)+'px';d.dataset.r=((E.rnd(i*13)-.5)*16).toFixed(1);d.textContent=ch;box.appendChild(d)});
+ const r=$('riscos');r.innerHTML='';for(let k=0;k<9;k++){const a=k/9*Math.PI*2+.3,d=document.createElement('div');d.className='risco';d.style.width='70px';d.dataset.a=a;r.appendChild(d)}}
+monta();
+window.FALA=[[0.00,'um'],[0.35,'pouco'],[0.70,'de'],[1.05,'bagunça'],[1.40,'de'],[1.75,'propósito'],[2.10,'deixa'],[2.45,'tudo'],[2.80,'com'],[3.15,'cara'],[3.50,'de'],[3.85,'capricho']];
+window.CENA=t=>{const sai=t>4.5?E.p(t,4.5,4.75):0;
+ [...$('letras').children].forEach((d,i)=>{const s=E.pop(t,.35+i*.16);E.set(d,{r:+d.dataset.r,s:s||1,o:s&&sai<1?1:0,y:-sai*900,seed:10+i,t,amt:1.4})});
+ [...$('riscos').children].forEach((d,k)=>{const a=+d.dataset.a,on=E.pop(t,1.9+(k%3)*.08);const R=on?420:0;d.style.opacity=on&&!sai?1:0;d.style.transform=`translate(${Math.cos(a)*R*1.05-35}px,${Math.sin(a)*R*.55}px) rotate(${a}rad) `+E.tremor(t,40+k,2)});
+ const s=E.pop(t,2.3);E.set($('est'),{r:12,s:s||1,o:s&&!sai?1:0,seed:60,t,amt:1.5});};
+</script>
+<script>if(new URLSearchParams(location.search).has('editar')){$('palavra').style.cssText='position:absolute;left:108px;top:300px;font:60px Mono;color:#fff;z-index:99;background:#0008;padding:8px';$('palavra').addEventListener('input',monta)}</script></body></html>
