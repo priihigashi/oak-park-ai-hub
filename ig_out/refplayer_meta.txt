@@ -1,0 +1,21 @@
+link: https://www.instagram.com/reel/DeY4njzp0HO/
+autor: Nicola Siân | AI Systems for Non-Techies
+data_postagem: 20261012
+idioma: en
+legenda: this is me building my ai reel editor… 🪩 
+
+it edits my reels while i talk. the hook, the captions, cutting out my ums, the colour grade, even the green screen behind me.
+
+it runs on claude code, with hyperframes doing the motion graphics and capcut for the final touches.
+
+once it’s set up it’s actually really simple…. you drop your raw video into claude code, it asks about your brand once, and then it does all the fiddly video editing for you.
+
+the part i’m loving is that you approve every single cut on a review page before it renders, so nothing goes out that you didn’t say yes to. and at the end you get a capcut draft so you can still tweak anything yourself.
+
+if you work in marketing, this should hopefully save you hours!
+
+i spent all weekend building it, and i’m giving you the whole thing for free tomorrow...
+
+follow so you don’t miss it + comment EDIT if you want me to send it to you first. especially if you’re learning ai and want to actually use it for your content.
+
+#claudecode #aivideoediting #hyperframes #aiforbeginners
