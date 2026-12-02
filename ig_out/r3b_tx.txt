@@ -1,0 +1,50 @@
+[   0.0-   2.0] I didn't edit a single second of this video.
+[   2.0-   2.5] Claude did.
+[   2.9-   4.8] This guy's selling this for 97 bucks.
+[   4.8-   6.1] I'm giving it away for free.
+[   6.1-   7.4] For the text behind your head,
+[   7.4-   9.9] tell Claude to cut you out with a person's segmentation model,
+[   9.9-  12.0] then put the words behind you using Remotion.
+[  12.3-  13.7] No cap cut, no edits up.
+[  14.2-  15.0] For the captions,
+[  15.0-  17.0] use Whisper to get the timing of every word,
+[  17.0-  18.6] and Remotion to put them on screen.
+[  18.6-  20.0] I'd lose the green box though.
+[  20.0-  22.0] Plain text with Shadow looks way cleaner.
+[  22.0-  24.1] Like, one sentence and the whole video is edited.
+[  24.1-  24.6] Watch.
+[  24.6-  26.8] Ask Claude to draw these for you as a vector graphic.
+[  26.8-  27.9] The whole thing warms up.
+[  27.9-  29.3] FF MPEG for the color change,
+[  29.3-  31.6] and Remotion again for the slider effect.
+[  31.6-  33.3] And the titles look like a magazine cut.
+[  33.3-  34.7] I don't know what the heck this is supposed to be,
+[  34.7-  36.1] but here's how you create it.
+[  36.1-  37.6] And I know nothing about video editing.
+[  37.6-  40.0] You could create a mock-up of your editor timeline,
+[  40.0-  41.9] but a real screenshot would look much better.
+[  41.9-  43.7] Exactly what you're seeing now, so I can say-
+[  43.7-  45.5] These zooms are a bit too much in my opinion,
+[  45.5-  47.1] but give this prompt to Claude,
+[  47.1-  48.2] and it'll create it for you.
+[  48.2-  49.6] Personally, I'd go with something like this.
+[  49.6-  51.6] Make it moody and the colors go dark.
+[  51.6-  53.1] This is just FF MPEG again.
+[  53.1-  54.6] Curves to pull the highlights down,
+[  54.6-  55.8] and lift the blacks.
+[  55.8-  57.4] Saturation down 15%,
+[  57.4-  58.6] then a soft vignette.
+[  58.7-  60.4] And lots of people are doing this right now.
+[  60.4-  62.8] This prompt for that 3x3 wall of reels,
+[  62.8-  65.0] and YouTube DLP to download the reels.
+[  65.0-  67.9] It's a free tool that grabs videos from Instagram, TikTok, YouTube,
+[  67.9-  68.8] pretty much anywhere.
+[  68.8-  69.9] My way is a little different,
+[  69.9-  72.1] because before rendering, it gives me a complete storyboard,
+[  72.1-  74.1] so I can see what Claude is thinking before it creates my video.
+[  74.1-  75.3] Okay, so this part is critical.
+[  75.3-  76.8] Before Claude edits anything,
+[  76.8-  78.2] have it write a storyboard,
+[  78.2-  80.9] so that you both agree on what the video looks like first.
+[  80.9-  82.8] I always do this before I shoot.
+[  82.8-  84.9] Comment edit for everything I explain in this video.
