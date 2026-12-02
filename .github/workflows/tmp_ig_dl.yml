@@ -1,4 +1,5 @@
 name: tmp-ig-dl
+# rodada r32+r33 2026-12-02
 on:
   push:
     branches: ['tmp/**']
