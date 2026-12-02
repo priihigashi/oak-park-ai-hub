@@ -1,0 +1,62 @@
+name: tmp-ig-multi
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_ig_multi.yml']
+permissions:
+  contents: write
+concurrency: tmp-ig
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U yt-dlp faster-whisper numpy
+      - name: baixar
+        run: |
+          mkdir -p ig_out
+          cat > lista.txt <<'L'
+          r4|https://www.instagram.com/reel/DgDgZVBE2js/
+          r5|https://www.instagram.com/reel/DgK2qfjMuh3/
+          r6|https://www.instagram.com/reel/DfngcmLgPwc/
+          L
+          python3 - <<'PY'
+          import os, glob, json, subprocess
+          from faster_whisper import WhisperModel
+          import numpy as np
+          m = WhisperModel("small", compute_type="int8")
+          for line in open("lista.txt"):
+              line=line.strip()
+              if not line: continue
+              tag,url=line.split("|")
+              try:
+                  p=subprocess.run(["yt-dlp","--write-info-json","-o",f"ig_out/{tag}.%(ext)s",url],capture_output=True,text=True)
+                  vids=[f for f in glob.glob(f"ig_out/{tag}.*") if not f.endswith(".json")]
+                  if not vids:
+                      open(f"ig_out/{tag}_erro.txt","w").write(p.stderr[-3000:]); continue
+                  vid=vids[0]
+                  subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-ac","1","-ar","16000","-f","s16le","ig_out/a.raw"],check=True)
+                  audio=np.fromfile("ig_out/a.raw",np.int16).astype(np.float32)/32768.0; os.remove("ig_out/a.raw")
+                  segs,info=m.transcribe(audio,language=None)
+                  with open(f"ig_out/{tag}_tx.txt","w") as o:
+                      for s in segs: o.write(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n")
+                  meta=json.load(open(f"ig_out/{tag}.info.json"))
+                  open(f"ig_out/{tag}_meta.txt","w").write(f"link: {url}\nautor: {meta.get('uploader')}\ndata_postagem: {meta.get('upload_date')}\nidioma: {info.language}\nlegenda: {meta.get('description')}\n")
+                  os.makedirs(f"ig_out/{tag}_frames",exist_ok=True)
+                  dur=float(meta.get("duration") or 30)
+                  subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-vf","scale=-2:720","-c:v","libx264","-crf","30","-preset","veryfast","-c:a","aac","-b:a","96k",f"ig_out/{tag}_video.mp4"])
+                  for i in range(24):
+                      subprocess.run(["ffmpeg","-loglevel","error","-ss",str(dur*(i+0.5)/24),"-i",vid,"-frames:v","1","-vf","scale=300:-1",f"ig_out/{tag}_frames/{i:02d}.jpg"])
+                  os.remove(f"ig_out/{tag}.info.json"); os.remove(vid)
+              except Exception as ex:
+                  open(f"ig_out/{tag}_erro.txt","w").write(repr(ex))
+          PY
+      - name: gravar
+        run: |
+          git config user.name github-actions; git config user.email actions@github.com
+          git add ig_out; git commit -m "out r4 r5 r6" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
