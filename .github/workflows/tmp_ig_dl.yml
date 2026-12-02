@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      URLS: "katrina=https://www.instagram.com/reel/Df5emS4A7Lw/ kate=https://www.instagram.com/reel/DgLa-xiyMkk/"
+      URLS: "r30=https://www.instagram.com/reel/DQJMrlIgXUO/"
       LANG_TX: ""
     steps:
       - uses: actions/checkout@v4
