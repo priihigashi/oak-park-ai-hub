@@ -1,0 +1,19 @@
+name: tmp-pdf
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_pdf.yml']
+permissions:
+  contents: write
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: pdf
+        run: |
+          mkdir -p ig_out
+          google-chrome --headless=new --no-sandbox --disable-gpu --virtual-time-budget=15000 --print-to-pdf=ig_out/vibha_ai-video-slop-fixes.pdf --no-pdf-header-footer "https://vibha-ramprakash.github.io/ai-video-slop-fixes/"
+          ls -la ig_out
+          git config user.name github-actions; git config user.email actions@github.com
+          git add ig_out; git commit -m "pdf vibha"; git pull --rebase || true; git push
