@@ -1,0 +1,14 @@
+ok plenario2024.jpg
+ok whatsapp_chatgpt.jpg
+ok appstore_og.jpg
+FAIL congresso_wiki.jpg HTTP Error 404: Not Found
+FAIL congresso_wiki2.jpg HTTP Error 404: Not Found
+ok cade_whatsapp.png
+ok cade_tribunal.png
+FAIL openai_whatsapp.png Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://openai.com/pt-BR/index/chatgpt-whatsapp-transition/", waiting until "networkidle"
+
+ok apple_brasil.png
+ok cade_apple.png
+ok camara_quemsao.png
