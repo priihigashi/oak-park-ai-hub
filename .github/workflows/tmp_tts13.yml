@@ -1,0 +1,18 @@
+name: tmp_tts13
+on:
+  push:
+    branches: ['tmp/bigtechs']
+    paths: ['.github/workflows/tmp_tts13.yml']
+permissions:
+  contents: write
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -U edge-tts
+      - run: python ig_out/tts13/t.py
+      - run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add ig_out && git commit -m 'tmp_tts13' || exit 0
+          git push || (git pull --rebase && git push)
