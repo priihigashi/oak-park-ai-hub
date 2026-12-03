@@ -1,0 +1,44 @@
+name: Instagram transcription
+on:
+  push:
+    branches: ['tmp/ig-DgdK1tohbJu']
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install -U yt-dlp faster-whisper
+          mkdir -p ig_out/r1_frames
+          yt-dlp --write-info-json -o 'ig_out/r1.%(ext)s' 'https://www.instagram.com/reel/DgdK1tohbJu/'
+      - run: |
+          python - <<'PY'
+          import glob,json,subprocess
+          from faster_whisper import WhisperModel
+          meta=json.load(open('ig_out/r1.info.json'))
+          video=next(p for p in glob.glob('ig_out/r1.*') if p.endswith(('.mp4','.webm','.mkv')))
+          with open('ig_out/r1_meta.txt','w') as f:
+              for k in ['uploader','uploader_id','upload_date','description','webpage_url']:
+                  f.write(f'{k}: {meta.get(k)}\n')
+          segments,_=WhisperModel('small',device='cpu',compute_type='int8').transcribe(video,language='pt')
+          with open('ig_out/r1_tx.txt','w') as f:
+              for s in segments: f.write(f'[{s.start:.2f}-{s.end:.2f}] {s.text.strip()}\n')
+          duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',video]))
+          for i in range(20):
+              subprocess.run(['ffmpeg','-loglevel','error','-ss',str(duration*(i+.5)/20),'-i',video,'-frames:v','1','-vf','scale=300:-2',f'ig_out/r1_frames/{i:02}.jpg'],check=True)
+          PY
+          rm ig_out/r1.info.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ig-DgdK1tohbJu
+          path: ig_out/
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add ig_out/r1_tx.txt ig_out/r1_meta.txt ig_out/r1_frames
+          git commit -m 'Save Instagram transcription and frames'
+          git push
