@@ -1,0 +1,3 @@
+ok cade_whatsapp_head.png
+ok cade_apple_head.png
+ok openai_whatsapp_head.png
