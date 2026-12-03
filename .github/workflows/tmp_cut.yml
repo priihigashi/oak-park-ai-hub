@@ -1,0 +1,22 @@
+name: tmp_cut
+on:
+  push:
+    branches: ['tmp/bigtechs']
+    paths: ['.github/workflows/tmp_cut.yml']
+permissions:
+  contents: write
+jobs:
+  cut:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -U "rembg[cpu]" pillow requests
+      - name: cut
+        run: |
+          echo 'aW1wb3J0IHJlcXVlc3RzCmZyb20gcmVtYmcgaW1wb3J0IHJlbW92ZSwgbmV3X3Nlc3Npb24KZnJvbSBQSUwgaW1wb3J0IEltYWdlLCBJbWFnZUZpbHRlcgppbXBvcnQgaW8sb3MKb3MubWFrZWRpcnMoImlnX291dC9jdXQiLGV4aXN0X29rPVRydWUpCnM9bmV3X3Nlc3Npb24oInUybmV0X2h1bWFuX3NlZyIpCmZvciBuLHUgaW4gWygiYWxpZWwiLCJodHRwczovL3d3dy5jYW1hcmEubGVnLmJyL2ludGVybmV0L2RlcHV0YWRvL2JhbmRlcC8xNzg5MjcuanBnIiksKCJodWdvIiwiaHR0cHM6Ly93d3cuY2FtYXJhLmxlZy5ici9pbnRlcm5ldC9kZXB1dGFkby9iYW5kZXAvMTYwNjc0LmpwZyIpXToKICAgIGltPUltYWdlLm9wZW4oaW8uQnl0ZXNJTyhyZXF1ZXN0cy5nZXQodSx0aW1lb3V0PTYwKS5jb250ZW50KSkuY29udmVydCgiUkdCIikKICAgIGltPWltLnJlc2l6ZSgoaW0ud2lkdGgqMixpbS5oZWlnaHQqMiksSW1hZ2UuTEFOQ1pPUykKICAgIGN1dD1yZW1vdmUoaW0sc2Vzc2lvbj1zKQogICAgY3V0PWN1dC5jcm9wKGN1dC5nZXRiYm94KCkpCiAgICBhPWN1dC5zcGxpdCgpWzNdCiAgICBwYWQ9MTIKICAgIFcsSD1jdXQuc2l6ZQogICAgYmlnPUltYWdlLm5ldygiUkdCQSIsKFcrMipwYWQsSCsyKnBhZCksKDAsMCwwLDApKQogICAgYmlnLnBhc3RlKGN1dCwocGFkLHBhZCksY3V0KQogICAgYTI9YmlnLnNwbGl0KClbM10uZmlsdGVyKEltYWdlRmlsdGVyLk1heEZpbHRlcig5KSkuZmlsdGVyKEltYWdlRmlsdGVyLkdhdXNzaWFuQmx1cigxKSkucG9pbnQobGFtYmRhIHY6MjU1IGlmIHY+MTAwIGVsc2UgMCkKICAgIGJhc2U9SW1hZ2UubmV3KCJSR0JBIixiaWcuc2l6ZSwoMCwwLDAsMCkpCiAgICBiYXNlLnBhc3RlKEltYWdlLm5ldygiUkdCQSIsYmlnLnNpemUsKDI0NywyNDQsMjM4LDI1NSkpLCgwLDApLGEyKQogICAgYmFzZS5hbHBoYV9jb21wb3NpdGUoYmlnKQogICAgYmFzZS50aHVtYm5haWwoKDQyMCw1NjApKQogICAgYmFzZS5zYXZlKGYiaWdfb3V0L2N1dC97bn0ucG5nIixvcHRpbWl6ZT1UcnVlKQogICAgcHJpbnQobixiYXNlLnNpemUpCg==' | base64 -d > /tmp/cut.py
+          python /tmp/cut.py
+      - name: commit
+        run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add ig_out/cut && git commit -m 'cutouts' || exit 0
+          git push || (git pull --rebase && git push)
