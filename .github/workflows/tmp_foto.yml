@@ -1,0 +1,20 @@
+name: tmp_foto
+on:
+  push:
+    branches: ['tmp/bigtechs']
+    paths: ['.github/workflows/tmp_foto.yml']
+permissions:
+  contents: write
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: |
+          echo 'aW1wb3J0IHJlcXVlc3RzLGpzb24sb3MscmUKb3MubWFrZWRpcnMoImlnX291dC9mb3RvIixleGlzdF9vaz1UcnVlKQpIPXsiVXNlci1BZ2VudCI6InJlZWwtcHJldmlldy1ib3QvMS4wIChnaXRodWIuY29tL3ByaWloaWdhc2hpKSJ9CmFwaT0iaHR0cHM6Ly9jb21tb25zLndpa2ltZWRpYS5vcmcvdy9hcGkucGhwIgpzZWVuPVtdO291dD1bXQpmb3IgcSBpbiBbIlBsZW7DoXJpbyBVbHlzc2VzIEd1aW1hcsOjZXMgc2Vzc8OjbyBkZWxpYmVyYXRpdmEiLCJDw6JtYXJhIGRvcyBEZXB1dGFkb3MgcGxlbsOhcmlvIHZvdGHDp8OjbyIsIlBsZW7DoXJpbyBkYSBDw6JtYXJhIGRvcyBEZXB1dGFkb3MgQnJhc2lsIl06CiAgICByPXJlcXVlc3RzLmdldChhcGkscGFyYW1zPXsiYWN0aW9uIjoicXVlcnkiLCJsaXN0Ijoic2VhcmNoIiwic3JuYW1lc3BhY2UiOjYsInNyc2VhcmNoIjpxLCJzcmxpbWl0IjoxMiwiZm9ybWF0IjoianNvbiJ9LGhlYWRlcnM9SCx0aW1lb3V0PTYwKS5qc29uKCkKICAgIGZvciBpdCBpbiByWyJxdWVyeSJdWyJzZWFyY2giXToKICAgICAgICB0PWl0WyJ0aXRsZSJdCiAgICAgICAgaWYgdCBpbiBzZWVuIG9yIG5vdCByZS5zZWFyY2gociJcLihqcGU/ZykkIix0LHJlLkkpOiBjb250aW51ZQogICAgICAgIHNlZW4uYXBwZW5kKHQpCmZvciB0IGluIHNlZW5bOjMwXToKICAgIHI9cmVxdWVzdHMuZ2V0KGFwaSxwYXJhbXM9eyJhY3Rpb24iOiJxdWVyeSIsInRpdGxlcyI6dCwicHJvcCI6ImltYWdlaW5mbyIsImlpcHJvcCI6InVybHxzaXplfGV4dG1ldGFkYXRhIiwiaWl1cmx3aWR0aCI6MTYwMCwiZm9ybWF0IjoianNvbiJ9LGhlYWRlcnM9SCx0aW1lb3V0PTYwKS5qc29uKCkKICAgIHA9bGlzdChyWyJxdWVyeSJdWyJwYWdlcyJdLnZhbHVlcygpKVswXQogICAgaWk9cC5nZXQoImltYWdlaW5mbyIsW3t9XSlbMF0KICAgIG09aWkuZ2V0KCJleHRtZXRhZGF0YSIse30pCiAgICBsaWM9bS5nZXQoIkxpY2Vuc2VTaG9ydE5hbWUiLHt9KS5nZXQoInZhbHVlIiwiIikKICAgIGFydD1yZS5zdWIoIjxbXj5dKz4iLCIiLG0uZ2V0KCJBcnRpc3QiLHt9KS5nZXQoInZhbHVlIiwiIikpCiAgICBpZiBpaS5nZXQoIndpZHRoIiwwKTxpaS5nZXQoImhlaWdodCIsMSkqMS4yOiBjb250aW51ZQogICAgb3V0LmFwcGVuZCh7InQiOnQsImxpYyI6bGljLCJhcnQiOmFydCwidyI6aWkuZ2V0KCJ3aWR0aCIpLCJoIjppaS5nZXQoImhlaWdodCIpLCJ0aHVtYiI6aWkuZ2V0KCJ0aHVtYnVybCIpfSkKanNvbi5kdW1wKG91dCxvcGVuKCJpZ19vdXQvZm90by9jYW5kcy5qc29uIiwidyIpLGVuc3VyZV9hc2NpaT1GYWxzZSxpbmRlbnQ9MSkKZm9yIGksYyBpbiBlbnVtZXJhdGUob3V0Wzo4XSk6CiAgICBvcGVuKGYiaWdfb3V0L2ZvdG8vY3tpfS5qcGciLCJ3YiIpLndyaXRlKHJlcXVlc3RzLmdldChjWyJ0aHVtYiJdLGhlYWRlcnM9SCx0aW1lb3V0PTYwKS5jb250ZW50KQpwcmludChsZW4ob3V0KSkK' | base64 -d > /tmp/f.py
+          python /tmp/f.py
+      - run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add ig_out/foto && git commit -m 'fotos plenario' || exit 0
+          git push || (git pull --rebase && git push)
