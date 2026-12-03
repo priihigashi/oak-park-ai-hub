@@ -9,8 +9,8 @@ jobs:
   dl:
     runs-on: ubuntu-latest
     env:
-      URL: 'https://www.instagram.com/reel/DgA42bEPpcc/'
-      N: 'r3'
+      URL: 'https://www.instagram.com/reel/DgdoOjoT1cF/'
+      N: 'r4'
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
@@ -19,7 +19,7 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p ig_out
-          yt-dlp -o "ig_out/$N.%(ext)s" "$URL" > ig_out/${N}_dllog.txt 2>&1 || true
+          yt-dlp --write-info-json -o "ig_out/$N.%(ext)s" "$URL" > ig_out/${N}_dllog.txt 2>&1 || true
       - name: transcribe
         continue-on-error: true
         run: |
@@ -42,11 +42,17 @@ jobs:
               t=dur*(i+0.5)/k
               subprocess.run(['ffmpeg','-y','-ss',str(t),'-i',v,'-frames:v','1','-vf','scale=300:-1',f'ig_out/{n}_frames/f{i:02d}_{t:05.1f}s.jpg'],check=False,capture_output=True)
           print('dur',dur)
+          import json
+          j=glob.glob(f'ig_out/{n}.info.json')
+          if j:
+              d=json.load(open(j[0]))
+              open(f'ig_out/{n}_meta.txt','w').write(f"autor: {d.get('uploader')} / {d.get('channel')}\ndata: {d.get('upload_date')}\nurl: {d.get('webpage_url')}\nlegenda:\n{d.get('description')}\n")
+          subprocess.run(['ffmpeg','-y','-i',v,'-vf','scale=-2:720','-c:v','libx264','-crf','30','-preset','veryfast','-c:a','aac','-b:a','96k',f'ig_out/{n}_video.mp4'],capture_output=True)
           EOF
       - name: commit
         if: always()
         run: |
-          rm -f ig_out/*.json ig_out/*.mp4 ig_out/*.webm ig_out/*.m4a ig_out/*.mkv
+          rm -f ig_out/*.json ig_out/r?.mp4 ig_out/r4.mp4 ig_out/*.webm ig_out/*.m4a ig_out/*.mkv
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add ig_out && git commit -m 'ig_out r3' || exit 0
+          git add ig_out && git commit -m 'ig_out r4' || exit 0
           git push || (git pull --rebase && git push)
