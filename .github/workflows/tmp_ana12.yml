@@ -1,0 +1,18 @@
+name: tmp_ana12
+on:
+  push:
+    branches: ['tmp/bigtechs']
+    paths: ['.github/workflows/tmp_ana12.yml','ig_out/ana12/go.py']
+permissions:
+  contents: write
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -U faster-whisper
+      - run: python ig_out/ana12/go.py 2>&1 | tail -5
+      - run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add ig_out && git commit -m 'tmp_ana12' || exit 0
+          git push || (git pull --rebase && git push)
