@@ -1,0 +1,19 @@
+name: tmp_tts12
+on:
+  push:
+    branches: ['tmp/bigtechs']
+    paths: ['.github/workflows/tmp_tts12.yml','ig_out/tts12/narr.txt','ig_out/assets12/get.py']
+permissions:
+  contents: write
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -U edge-tts playwright && python -m playwright install --with-deps chromium
+      - run: python ig_out/tts12/t.py
+      - run: python ig_out/assets12/get.py 2>&1 | tee ig_out/assets12/log.txt
+      - run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add ig_out && git commit -m 'tmp_tts12' || exit 0
+          git push || (git pull --rebase && git push)
