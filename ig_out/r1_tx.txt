@@ -1,0 +1,56 @@
+[   0.0-   5.0] Alexandre de Moraes acaba de votar pela constitucionalidade da lei da dosimetria.
+[   5.0-  10.2] E eu já estou vendo muitas pessoas questionando se essa decisão beneficiaria ou não,
+[  10.2-  16.4] Jair Bolsonaro, considerando que ele foi condenado na condição de líder da organização criminosa.
+[  16.4-  24.0] Eu fui analisar os dispositivos dessa lei para compreender exatamente quais benefícios poderiam alcançar o ex-presidente.
+[  24.0-  29.9] Primeiro precisamos lembrar que Bolsonaro foi condenado a 27 anos e três meses de prisão
+[  29.9-  37.9] por cinco crimes, organização criminosa armada, golpe de estado, abolição violenta do estado democrático de direito,
+[  37.9-  43.0] dano qualificado ao patrimônio público e deterioração de patrimônio tombado.
+[  43.0-  48.1] A lei da dosimetria estabelece diferentes mecanismos de redução de pena.
+[  48.1-  56.1] Um deles é a possibilidade de redução de um terço a dois terços para aqueles que praticaram crimes
+[  56.1-  65.3] em contexto de multidão desde que não tenham exercido o papel de liderança ou financiado a atividade criminosa.
+[  65.3-  75.1] Portanto, mantidas as conclusões do acordo com o condenatório, Bolsonaro não seria beneficiado por esse dispositivo, porque ele liderou.
+[  75.1-  81.0] Mas existe uma outra alteração legislativa que pode beneficiá-lo significativamente.
+[  81.1-  90.2] Bolsonaro foi condenado tanto pelo crime de golpe de estado, quanto pelo crime de abolição violenta do estado democrático de direito.
+[  90.2-  96.3] E as penas desses dois crimes somadas é que deram o total já mencionado.
+[  96.3-  99.0] E o que é nova legislação estabelece?
+[  99.0- 110.8] Quando esses crimes forem praticados no mesmo contexto, aplica-se a regra do concurso formal próprio, mesmo quando houver desígnios autônomos.
+[ 110.8- 114.0] Traduzindo isso para quem não é da área jurídica.
+[ 114.0- 126.2] Em vez de somarmos integralmente as penas dos dois crimes, utilizamos a pena do crime mais grave, a crescida de uma fração que varia de um sexto até a metade.
+[ 126.2- 131.2] E esse dispositivo não exclui expressamente aqueles que exercem papel de liderança.
+[ 131.2- 140.4] Portanto, mesmo tendo sido condenado como líder de organização criminosa, Bolsonaro poderá ter uma redução significativa da sua pena.
+[ 140.4- 150.4] Uma das estimativas é que a condenação de 27 anos e três meses seja reduzida para aproximadamente 22 anos e um mês.
+[ 150.4- 159.8] Mas existe uma outra questão que na prática pode ser ainda mais relevante para que ele saia do regime fechado, a progressão de regime.
+[ 159.8- 169.9] Uma coisa é o total da pena aplicada, outra coisa é o tempo que um condenado precisa cumprir para adquirir o direito de progredir de um regime menos rigoroso.
+[ 169.9- 173.5] Para um menos rigoroso, de um mais grave para um menos rigoroso.
+[ 173.5- 176.5] A nova legislação também modifica esses critérios.
+[ 176.5- 188.5] Existem estimativas de que Bolsonaro poderia preencher o requisito temporal para a progressão do regime após aproximadamente dois anos e três meses de cumprimento de pena.
+[ 188.5- 191.6] Outros cálculos apontam períodos superiores.
+[ 191.6- 199.6] Estamos falando, portanto, da possibilidade de antecipação desse perifício para 2027 ou 2028.
+[ 199.6- 204.1] Dependendo do cálculo adotado, dos requisitos legais e da decisão judicial.
+[ 204.1- 212.2] Agora, Alexandre de Moraes estaria contrariando a própria decisão ao votar pela constitucionalidade dessa lei.
+[ 212.2- 215.5] Juridicamente, são duas situações distintas.
+[ 215.5- 223.1] Quando Bolsonaro foi condenado, o Supremo aplicou a legislação vigente naquele momento.
+[ 223.1- 229.2] Posteriormente, o Congresso, ainda que casuisticamente, modificou essa legislação.
+[ 229.2- 232.8] O presidente Lula vetou integralmente o projeto.
+[ 232.8- 236.4] O Congresso derrubou o veto e a lei foi promulgada.
+[ 236.4- 239.2] E aí foi proposta a ação questionando essa lei.
+[ 239.2- 244.1] E nós temos uma garantia constitucional prevista no artigo quinto da Constituição Federal,
+[ 244.1- 249.8] que determina a retroatividade da lei penal mais benéfica para o réu.
+[ 249.9- 254.8] Inclusive, essa garantia alcança condenações que já transitaram em julgado.
+[ 254.8- 260.8] A discussão que está ocorrendo agora no Supremo Tribunal Federal é justamente se essa alteração
+[ 260.8- 265.9] promovida pelo Congresso respeita os limites constitucionais.
+[ 265.9- 271.6] Alexandre de Moraes entendeu que o Congresso atuou dentro da sua competência legislativa
+[ 271.6- 278.1] e que a alteração dos critérios de aplicação da pena não representa uma anistia.
+[ 278.1- 280.5] O julgamento ainda não terminou.
+[ 280.5- 285.2] E mesmo que o Supremo reconheça a constitucionalidade da lei,
+[ 285.2- 291.0] será necessário analisar individualmente a condaniação penal de Bolsonaro
+[ 291.0- 294.9] pelo juízo da execução que é quem faz essa análise.
+[ 294.9- 299.2] Existe um aspecto dessa legislação que eu considero particularmente interessante.
+[ 299.2- 306.1] O Congresso excluiu expressamente os líderes de um dos mecanismos de redução da pena.
+[ 306.1- 310.8] Mas não estabeleceu essa mesma exclusão para os demais benefícios.
+[ 310.8- 315.0] Então, quando discutimos os efeitos da lei da dozimetria,
+[ 315.0- 321.2] precisamos observar exatamente quais distinções o legislador estabeleceu entre executores,
+[ 321.2- 326.2] financiadores e aqueles que exerceram o comando da organização criminosa.
+[ 326.2- 331.9] Então, é justamente essa aplicação individualizada da lei
+[ 331.9- 335.2] que eu pretendo acompanhar nos próximos dias.
+[ 335.2- 336.4] CELIGA!
