@@ -10,6 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg
           pip install -U yt-dlp faster-whisper
@@ -24,12 +27,15 @@ jobs:
           with open('ig_out/r1_meta.txt','w') as f:
               for k in ['uploader','uploader_id','upload_date','description','webpage_url']:
                   f.write(f'{k}: {meta.get(k)}\n')
-          segments,_=WhisperModel('small',device='cpu',compute_type='int8').transcribe(video,language='pt')
+          import numpy as np
+          raw=subprocess.check_output(['ffmpeg','-loglevel','error','-i',video,'-f','s16le','-ac','1','-ar','16000','-'])
+          audio=np.frombuffer(raw,np.int16).astype(np.float32)/32768.0
+          segments,_=WhisperModel('small',device='cpu',compute_type='int8').transcribe(audio,language='pt',word_timestamps=False)
           with open('ig_out/r1_tx.txt','w') as f:
               for s in segments: f.write(f'[{s.start:.2f}-{s.end:.2f}] {s.text.strip()}\n')
           duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',video]))
-          for i in range(20):
-              subprocess.run(['ffmpeg','-loglevel','error','-ss',str(duration*(i+.5)/20),'-i',video,'-frames:v','1','-vf','scale=300:-2',f'ig_out/r1_frames/{i:02}.jpg'],check=True)
+          for i in range(30):
+              subprocess.run(['ffmpeg','-loglevel','error','-ss',str(duration*(i+.5)/30),'-i',video,'-frames:v','1','-vf','scale=300:-2',f'ig_out/r1_frames/{i:02}.jpg'],check=True)
           PY
           rm ig_out/r1.info.json
       - uses: actions/upload-artifact@v4
@@ -39,6 +45,7 @@ jobs:
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add ig_out/r1_tx.txt ig_out/r1_meta.txt ig_out/r1_frames
+          cp $(ls ig_out/r1.* | grep -E 'mp4|webm|mkv' | head -1) ig_out/r1_video.mp4 || true
+          git add ig_out/r1_video.mp4 ig_out/r1_tx.txt ig_out/r1_meta.txt ig_out/r1_frames
           git commit -m 'Save Instagram transcription and frames'
           git push
