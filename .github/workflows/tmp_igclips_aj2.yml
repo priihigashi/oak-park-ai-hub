@@ -1,0 +1,19 @@
+name: tmp_igclips_aj2
+on:
+  push:
+    branches: ['tmp/ajuste-fiscal-20261208']
+    paths: ['ig_out/aj2/ig_clips.py']
+permissions:
+  contents: write
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U yt-dlp
+      - run: python ig_out/aj2/ig_clips.py
+      - run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add ig_out && git commit -m 'igclips aj2' || exit 0
+          git push || (git pull --rebase && git push)
