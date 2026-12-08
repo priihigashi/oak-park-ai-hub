@@ -1,6 +1,6 @@
 import subprocess,os,glob
 os.makedirs('ig_out/aj2/clips',exist_ok=True)
-jobs=[('coletiva_gov','DgqPpoWJMqQ'),('coletiva_govbr','DgqoazSslUa')]
+jobs=[('primo','DgqloMyzfy4'),('camara_a','Dgq4hFIs9uK'),('camara_b','DgsU-s-Atvz'),('camara_c','DgqlApHgsfR'),('senado_a','Dgiqi7XBS15'),('senado_b','Dgp6oJ1FpKX'),('pcd','Dgr8mqVsJAW'),('cadunico','Dgm6XzQha_H'),('mds_mesa','DgsD7ertSE5')]
 log=[]
 for name,code in jobs:
     url=f'https://www.instagram.com/reel/{code}/'
@@ -14,4 +14,4 @@ for name,code in jobs:
         log.append(f'{name}: ok {url}')
     else:
         log.append(f'{name}: FALHOU {url} {r.stderr[-200:]}')
-open('ig_out/aj2/clips/log_ig2.txt','w').write('\n'.join(log))
+open('ig_out/aj2/clips/log_ig3.txt','w').write('\n'.join(log))
