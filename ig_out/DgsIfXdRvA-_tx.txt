@@ -1,0 +1,27 @@
+[   0.0-   4.4] O tributaço não para de crescer e o pacote de ajuste fiscal apresentado ontem pelo governo
+[   4.4-   9.2] já tem um PL protocolado na Câmara com duas medidas nessa nova fase que alcançam você
+[   9.2-  10.8] pessoa física.
+[  10.8-  12.6] Vamos entender o que está acontecendo?
+[  12.6-  18.3] A primeira medida, a gente precisa voltar a novembro de 2025 com a lei 15.270.
+[  18.3-  22.0] Ele isentou de imposto de renda, todo mundo que ganha até R$ 5.000 em troca criou a
+[  22.0-  24.1] tributação mínima das altas rendas.
+[  24.1-  28.6] Quem recebe mais de R$ 600.000 por ano passa a ter um piso de tributação que começa
+[  28.6-  30.0] em 0 e vai a 10%.
+[  30.0-  34.4] E ultrapassa R$ 1.200.000 pagado necessariamente no mínimo 10% de IR.
+[  34.4-  38.6] Essa base é ampla e entra tudo, inclusive os rendimentos isentos.
+[  38.6-  43.7] Mas na negociação da lei de 2025 algumas coisas foram deduzidas dessa base e uma delas
+[  43.7-  47.8] interessa o produtor rural, a parcela isenta da sua atividade.
+[  47.8-  54.2] O pacote agora volta exatamente nessa situação no artigo 17 do PL protocolado pelo deputado
+[  54.2-  55.2] Paulo Pimenta.
+[  55.2-  61.1] Hoje o produtor rural pode apurar o resultado da sua atividade por presunção, 20% da receita
+[  61.1-  62.1] bruta.
+[  62.1-  68.0] Os outros 80% são tratados como parcela isenta, e é ela que vai passar a compor a base do
+[  68.0-  73.7] imposto de renda mínimo, pois esse novo PL propõe a revogação da dedução que existe
+[  73.7-  74.7] hoje.
+[  74.7-  77.8] E a previsão de arrecadação é de mais R$ 6 bilhões.
+[  77.8-  79.6] A segunda medida são os títulos.
+[  79.6-  85.8] O governo anunciou em OEF que equivale a 5% de IR para LCI, LCA, CRI, CRA e debêntures
+[  85.8-  89.2] incentivadas, que hoje são isentos de imposto de renda.
+[  89.2-  93.7] Claro que a medida só alcança as novas aplicações, o estoque fica de fora e deve
+[  93.7-  96.2] chegar por decreto que ainda não foi editado.
+[  96.2-  99.6] A previsão de incremento de arrecadação é de R$ 4 bilhões.
