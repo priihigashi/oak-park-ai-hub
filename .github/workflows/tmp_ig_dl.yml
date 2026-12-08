@@ -10,8 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      TAG: DgsOR8tsDOj
-      URL: https://www.instagram.com/reel/DgsOR8tsDOj/
+      TAG: DgsIfXdRvA-
+      URL: https://www.instagram.com/reel/DgsIfXdRvA-/
     steps:
       - uses: actions/checkout@v4
       - name: deps
@@ -56,6 +56,6 @@ jobs:
           git config user.name github-actions
           git config user.email actions@github.com
           git add ig_out
-          git diff --cached --quiet || git commit -m "out ajuste fiscal reel 5"
+          git diff --cached --quiet || git commit -m "out ajuste fiscal reel 6"
           git pull --rebase || true
           git push
