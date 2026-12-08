@@ -29,7 +29,10 @@ jobs:
           tag=os.environ['TAG']
           f=[x for x in glob.glob(f'ig_out/{tag}.*') if x.endswith(('.mp4','.webm'))][0]
           m=WhisperModel('small',compute_type='int8')
-          segs,_=m.transcribe(f,language='pt')
+          import subprocess,numpy as np
+          raw=subprocess.run(['ffmpeg','-v','error','-i',f,'-f','s16le','-ac','1','-ar','16000','-'],capture_output=True).stdout
+          audio=np.frombuffer(raw,np.int16).astype(np.float32)/32768.0
+          segs,_=m.transcribe(audio,language='pt')
           open(f'ig_out/{tag}_tx.txt','w').write('\n'.join(f'[{s.start:.1f}-{s.end:.1f}] {s.text.strip()}' for s in segs))
           j=json.load(open(glob.glob(f'ig_out/{tag}*.info.json')[0]))
           open(f'ig_out/{tag}_meta.txt','w').write(f"autor: {j.get('uploader')} / {j.get('channel')}\ndata: {j.get('upload_date')}\nduracao: {j.get('duration')}\nlegenda:\n{j.get('description')}\n")
