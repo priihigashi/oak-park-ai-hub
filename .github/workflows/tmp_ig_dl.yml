@@ -15,9 +15,10 @@ jobs:
       - name: baixar
         run: |
           mkdir -p ig_out/r1_frames
-          yt-dlp --write-info-json --write-comments -o "ig_out/r1.%(ext)s" "https://www.instagram.com/reel/Dgs-8rZhd1N/" || true
+          yt-dlp -v --write-info-json -o "ig_out/r1.%(ext)s" "https://www.instagram.com/reel/Dgs-8rZhd1N/" > ig_out/r1_log.txt 2>&1 || true
           ls -la ig_out
       - name: transcrever e quadros
+        continue-on-error: true
         run: |
           python - <<'EOF'
           import glob,json,subprocess,os
@@ -27,9 +28,6 @@ jobs:
               d=json.load(open(meta[0]))
               with open('ig_out/r1_meta.txt','w') as f:
                   f.write(f"autor: {d.get('uploader')} / {d.get('channel')}\ndata: {d.get('upload_date')}\nduracao: {d.get('duration')}\ncurtidas: {d.get('like_count')} comentarios: {d.get('comment_count')}\nlegenda:\n{d.get('description')}\n")
-              cs=d.get('comments') or []
-              with open('ig_out/r1_comentarios.txt','w') as f:
-                  for c in cs: f.write(f"[{c.get('like_count')}] {c.get('author')}: {c.get('text')}\n")
               os.remove(meta[0])
           if vids:
               v=vids[0]
