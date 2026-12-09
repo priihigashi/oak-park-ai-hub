@@ -26,13 +26,16 @@ jobs:
           tag="r1"; j=json.load(open(glob.glob(f"ig_out/{tag}.info.json")[0]))
           open(f"ig_out/{tag}_meta.txt","w").write(f"autor: {j.get('uploader')} ({j.get('channel')})\ndata: {j.get('upload_date')}\nduracao: {j.get('duration')}\nlegenda: {j.get('description')}\n")
           m=WhisperModel("small",compute_type="int8")
-          segs,_=m.transcribe(f"ig_out/{tag}_video.mp4",language="pt")
+          import numpy as np
+          raw=subprocess.run(["ffmpeg","-i",f"ig_out/{tag}_video.mp4","-f","s16le","-ac","1","-ar","16000","-"],capture_output=True).stdout
+          segs,_=m.transcribe(np.frombuffer(raw,np.int16).astype(np.float32)/32768.0,language="pt")
           open(f"ig_out/{tag}_tx.txt","w").write("\n".join(f"[{s.start:.1f}-{s.end:.1f}] {s.text.strip()}" for s in segs))
           d=float(j.get('duration') or 60); import os; os.makedirs(f"ig_out/{tag}_frames",exist_ok=True)
           for i in range(16):
               subprocess.run(["ffmpeg","-y","-ss",str(d*(i+.5)/16),"-i",f"ig_out/{tag}_video.mp4","-frames:v","1","-vf","scale=300:-2",f"ig_out/{tag}_frames/{i:02d}.jpg"],capture_output=True)
           EOF
           rm -f ig_out/$TAG.info.json; rm -f "$f"
-      - run: |
+      - if: always()
+        run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git add ig_out && git commit -m "tmp: ig r1" && (git push || (git pull --rebase && git push))
