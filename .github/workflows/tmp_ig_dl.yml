@@ -10,9 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      URL: "https://www.instagram.com/reel/DgJEGdwSRLN/"
+      URL: "https://www.instagram.com/reel/DgunauGR__0/"
       LANG_TX: "pt"
-      TAG: "r1"
+      TAG: "im1"
     steps:
       - uses: actions/checkout@v4
       - name: deps
@@ -42,6 +42,7 @@ jobs:
           dur = float(meta.get("duration") or 30)
           for i in range(16):
               subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", str(dur * (i + 0.5) / 16), "-i", vid, "-frames:v", "1", "-vf", "scale=300:-1", f"ig_out/{tag}_frames/{i:02d}.jpg"])
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-vf","scale=-2:720","-c:v","libx264","-crf","32","-preset","veryfast","-c:a","aac","-b:a","64k",f"ig_out/{tag}_video.mp4"])
           os.remove(f"ig_out/{tag}.info.json"); os.remove(vid)
           PY
       - name: gravar resultado na branch
@@ -49,6 +50,6 @@ jobs:
           git config user.name github-actions
           git config user.email actions@github.com
           git add ig_out
-          git commit -m "out $TAG"
+          git commit -m "out $TAG imposto-mei"
           git pull --rebase || true
           git push
