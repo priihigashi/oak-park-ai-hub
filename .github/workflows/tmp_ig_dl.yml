@@ -15,12 +15,12 @@ jobs:
       - name: baixar
         run: |
           mkdir -p ig_out
-          yt-dlp --write-info-json -o "ig_out/r3.%(ext)s" "https://www.instagram.com/reel/DgtAKkJBLgU/" > ig_out/r3_log.txt 2>&1 || true
-          python3 -c "import json,glob,os;f=glob.glob('ig_out/r3.info.json');d=json.load(open(f[0])) if f else {};open('ig_out/r3_meta.txt','w').write(f\"autor: {d.get('uploader')} / {d.get('channel')}\\ndata: {d.get('upload_date')}\\ncurtidas: {d.get('like_count')} comentarios: {d.get('comment_count')}\\nlegenda: {d.get('description')}\\n\");[os.remove(x) for x in f]"
-          mkdir -p ig_out/r3_frames
-          for i in $(seq 0 11); do ffmpeg -loglevel error -y -ss $((i*10+3)) -i ig_out/r3.mp4 -frames:v 1 -vf scale=240:-1 ig_out/r3_frames/f$i.jpg || true; done
+          yt-dlp --write-info-json -o "ig_out/r4.%(ext)s" "https://www.instagram.com/reel/Dgps6blB89m/" > ig_out/r4_log.txt 2>&1 || true
+          python3 -c "import json,glob,os;f=glob.glob('ig_out/r4.info.json');d=json.load(open(f[0])) if f else {};open('ig_out/r4_meta.txt','w').write(f\"autor: {d.get('uploader')} / {d.get('channel')}\\ndata: {d.get('upload_date')}\\ncurtidas: {d.get('like_count')} comentarios: {d.get('comment_count')}\\nlegenda: {d.get('description')}\\n\");[os.remove(x) for x in f]"
+          mkdir -p ig_out/r4_frames
+          for i in $(seq 0 11); do ffmpeg -loglevel error -y -ss $((i*8+2)) -i ig_out/r4.mp4 -frames:v 1 -vf scale=240:-1 ig_out/r4_frames/f$i.jpg || true; done
       - name: commit
         run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add ig_out && git commit -m 'ig_out r3' || exit 0
+          git add ig_out && git commit -m 'ig_out r4' || exit 0
           git push || (git pull --rebase && git push)
