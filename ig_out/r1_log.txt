@@ -1,0 +1,29 @@
+[debug] Command-line config: ['-v', '--write-info-json', '-o', 'ig_out/r1.%(ext)s', 'https://www.instagram.com/reel/Dgs-8rZhd1N/']
+[debug] Encodings: locale UTF-8, fs utf-8, pref UTF-8, out utf-8 (No ANSI), error utf-8 (No ANSI), screen utf-8 (No ANSI)
+[debug] yt-dlp version stable@2026.12.06 from yt-dlp/yt-dlp [7912b5ffb] (pip)
+[debug] Python 3.14.4 (CPython x86_64 64bit) - Linux-7.0.0-1020-azure-x86_64-with-glibc2.43 (OpenSSL 3.5.5 27 Jan 2026, glibc 2.43)
+[debug] exe versions: ffmpeg 8.0.1 (setts), ffprobe 8.0.1
+[debug] Optional libraries: certifi-2026.01.04, requests-2.32.5, sqlite3-3.46.1, urllib3-2.6.3
+[debug] JS runtimes: none
+[debug] Proxy map: {}
+[debug] Request Handlers: urllib, requests
+[debug] Plugin directories: none
+[debug] Loaded 1746 extractors
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/Dgs-8rZhd1N/
+[Instagram] Dgs-8rZhd1N: Checking post accessibility
+[Instagram] Dgs-8rZhd1N: Downloading webpage
+[debug] Formats sorted by: hasvid, ie_pref, lang, quality, res, fps, hdr:12(7), vcodec, channels, acodec, size, br, asr, proto, vext, aext, hasaud, source, id
+[debug] Default format spec: bestvideo*+bestaudio/best
+[info] Dgs-8rZhd1N: Downloading 1 format(s): dash-4713624302206734v+dash-4713497758886055a
+[info] Writing video metadata as JSON to: ig_out/r1.info.json
+[debug] Invoking http downloader on "https://scontent-atl3-2.cdninstagram.com/o1/v/t2/f2/m367/AQPRULxXTZzHnClzMVUiwoGrwigbndbgFMIoiEv1Vml8cemece2yXTQt3Hq_giA0ziMsq8U6fxf-YFVdJTbbO7tQRp4X6c4aloj3dEg.mp4?_nc_cat=109&_nc_sid=9ca052&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ohc=ReJX90ctjLsQ7kNvwEv-F6G&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0NzEzNDk2MjEyMjE5NTQzLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE0MiwiYml0cmF0ZSI6MjUyOTIxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=HFceoOSPS8duzAjOwSI1tg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6CSwen62MBuuv_LRmS91PQQkrYJ8L_qIWnSleuhfGQtkASiu2TUZ8nyRRnBW-jud-Z2dTRSVxpLk_JgiOhvh-HjC4jVaYEIvKBox9Kp9BbP-Lo9muWW-qkRWOk&oh=00_AQUWqoq0SJy1clDH-b6_wafmCSLv0zMMq7AQ_dnoa09pmg&oe=6B1EB44E"
+[download] Destination: ig_out/r1.fdash-4713624302206734v.mp4
+[download]   0.0% of   42.92MiB at  Unknown B/s ETA Unknown[download]   0.0% of   42.92MiB at  983.81KiB/s ETA 00:44  [download]   0.0% of   42.92MiB at    1.11MiB/s ETA 00:38[download]   0.0% of   42.92MiB at  344.95KiB/s ETA 02:07[download]   0.1% of   42.92MiB at  514.02KiB/s ETA 01:25[download]   0.1% of   42.92MiB at  648.79KiB/s ETA 01:07[download]   0.3% of   42.92MiB at  898.45KiB/s ETA 00:48[download]   0.6% of   42.92MiB at    1.35MiB/s ETA 00:31[download]   1.2% of   42.92MiB at    2.18MiB/s ETA 00:19[download]   2.3% of   42.92MiB at    3.65MiB/s ETA 00:11[download]   4.7% of   42.92MiB at    6.30MiB/s ETA 00:06[download]   9.3% of   42.92MiB at   11.05MiB/s ETA 00:03[download]  18.6% of   42.92MiB at   19.60MiB/s ETA 00:01[download]  28.0% of   42.92MiB at   27.74MiB/s ETA 00:01[download]  37.3% of   42.92MiB at   35.32MiB/s ETA 00:00[download]  46.6% of   42.92MiB at   42.46MiB/s ETA 00:00[download]  55.9% of   42.92MiB at   49.23MiB/s ETA 00:00[download]  65.2% of   42.92MiB at   53.64MiB/s ETA 00:00[download]  74.5% of   42.92MiB at   52.96MiB/s ETA 00:00[download]  83.9% of   42.92MiB at   52.15MiB/s ETA 00:00[download]  93.2% of   42.92MiB at   52.01MiB/s ETA 00:00[download] 100.0% of   42.92MiB at   51.64MiB/s ETA 00:00[download] 100% of   42.92MiB in 00:00:01 at 37.37MiB/s  
+[debug] Invoking http downloader on "https://scontent-atl3-2.cdninstagram.com/o1/v/t2/f2/m78/AQPh-vjOwA7beli3bx2FHsmVJm1EDr1q0FyZST8nQyCrokXYbRmtyge-ptVmg_nT-sjgpmb7kRow-z3pcdgVDFzG2Tj1eKvrooPcjLQ.mp4?_nc_cat=107&_nc_sid=9ca052&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ohc=-tvpKapz8cQQ7kNvwG42GjF&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0NzEzNDk2MjEyMjE5NTQzLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE0MiwiYml0cmF0ZSI6ODI2ODYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=HFceoOSPS8duzAjOwSI1tg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_e11Im7KPxbtcbIwKjdCoi9H95GjnBd3CzSJkFBFh6gwKDyIKoW-5RXJfeViTR_tnoiplLEw0upxbbDoeJJQgN09IrdAWykvWggh_3y8LhpXmYnfGWfe0L70v4&oh=00_AQUdIkVoVKfz6pI1Qi3cQpqcfwaDZYbz-oKFC0exqLt-tg&oe=6B1AD56C"
+[download] Destination: ig_out/r1.fdash-4713497758886055a.m4a
+[download]   0.1% of    1.40MiB at  798.76KiB/s ETA 00:01[download]   0.2% of    1.40MiB at    1.89MiB/s ETA 00:00[download]   0.5% of    1.40MiB at    3.91MiB/s ETA 00:00[download]   1.0% of    1.40MiB at    7.58MiB/s ETA 00:00[download]   2.2% of    1.40MiB at   14.00MiB/s ETA 00:00[download]   4.4% of    1.40MiB at    9.29MiB/s ETA 00:00[download]   8.8% of    1.40MiB at   17.56MiB/s ETA 00:00[download]  17.7% of    1.40MiB at   32.02MiB/s ETA 00:00[download]  35.6% of    1.40MiB at   54.19MiB/s ETA 00:00[download]  71.2% of    1.40MiB at   56.38MiB/s ETA 00:00[download] 100.0% of    1.40MiB at   55.62MiB/s ETA 00:00[download] 100% of    1.40MiB in 00:00:00 at 17.56MiB/s  
+[Merger] Merging formats into "ig_out/r1.mp4"
+[debug] ffmpeg command line: ffmpeg -y -loglevel repeat+info -i file:ig_out/r1.fdash-4713624302206734v.mp4 -i file:ig_out/r1.fdash-4713497758886055a.m4a -c copy -map 0:v:0 -map 1:a:0 -movflags +faststart file:ig_out/r1.temp.mp4
+Deleting original file ig_out/r1.fdash-4713497758886055a.m4a (pass -k to keep)
+Deleting original file ig_out/r1.fdash-4713624302206734v.mp4 (pass -k to keep)
