@@ -1,0 +1,14 @@
+REVIEWER RULES: you are an independent auditor; read-only; answer in Portuguese; do not invoke skills, commands, agents or tools other than web search; verdict APPROVE / APPROVE WITH CHANGES / REJECT with numbered concrete findings only.
+USAGE RECEIPT: UNAVAILABLE, qualitative guard only.
+
+=== O QUE ELA DISSE (Priih, dona da pagina @tentandochegaratevoce, palavras dela) ===
+"No 1 min tem que falar 'fica aqui que eu te mostro como voce pode ajudar'. Nao ficou claro quem [fez a coisa]? Esse numero ali e bastante? Acha a foto ou video no YouTube do cara que esta falando. Nao da pra ficar so com placeholder nao. Faz tambem duas auditorias e [o Conselho]. Faz nos outros videos tambem."
+Sobre esta peca, antes: cada lado mostra so metade; mostrar os dois lados; pressao por partes no Congresso (manter o que a gente concorda, tirar o que nao concorda), nao contra o governo nem contra o pacote inteiro; cortar emendas une direita e esquerda e e o que mais corre risco de sair; nao mexer em quem tem direito a INSS/BPC; leigo tem que entender; toda afirmacao com quem diz (governo diz / criticos dizem / conta nossa); um assunto por bloco; sem frase-chavao.
+
+=== O QUE O CLAUDE ENTENDEU ===
+Reel de ~3:45 sobre o 2o pacote de ajuste fiscal anunciado em 07/12/2026 (R$ 100,4 bi em 2027: R$ 78,4 bi de despesa, R$ 22 bi de receita; PEC + PL + decreto). Nesta rodada entraram: frase de retencao perto de 1:00; escala pros numeros (3% do gasto primario de R$ 3,42 tri do PLOA 2027; emendas 17 de ~57 bi; precatorios 15 de R$ 97,7 bi no PLOA 2027; Fundeb 7,5 bi ~ 10% da complementacao de R$ 74,6 bi; INSS/BPC 16 bi numa conta de previdencia de R$ 1,169 tri + BPC); "o governo ja tentou em 2024".
+
+=== REGRAS DELA ===
+Nao nomear o presidente atual ("governo atual"). Peso, nao empate. Nao acrescentar ressalva desnecessaria. So correcao de fato e de texto; nao redesenhar; nao cortar o que ela aprovou.
+
+=== NARRACAO (frases numeradas) ===

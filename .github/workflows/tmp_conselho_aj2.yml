@@ -1,0 +1,54 @@
+name: tmp_conselho_aj2
+on:
+  push:
+    branches: ['tmp/ajuste-fiscal-20261208']
+    paths: ['.github/workflows/tmp_conselho_aj2.yml', 'ig_out/aj2/packet_tail.txt']
+permissions:
+  contents: write
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, re, json, urllib.request, urllib.error
+          d='ig_out/aj2/'
+          n=open(d+'narr.txt').read().strip()
+          s=re.split(r'(?<=[.!?"])\s+',n)
+          packet=open(d+'packet_head.txt').read()+'\n'.join(f'{i+1}. {x}' for i,x in enumerate(s))+'\n'+open(d+'packet_tail.txt').read()
+          key=os.environ['OPENAI_API_KEY']; log=[]; result=None
+          def call(model, tools):
+              body={'model':model,'input':packet}
+              if tools: body['tools']=[{'type':'web_search'}]
+              req=urllib.request.Request('https://api.openai.com/v1/responses',data=json.dumps(body).encode(),headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'})
+              with urllib.request.urlopen(req,timeout=900) as r: return json.load(r)
+          for m in ['gpt-5.6-terra','gpt-5.6','gpt-5.5','gpt-5','gpt-4.1']:
+              for tools in (True, False):
+                  try:
+                      j=call(m,tools)
+                      text=''.join(c.get('text','') for o in j.get('output',[]) if o.get('type')=='message' for c in o.get('content',[]))
+                      if text.strip():
+                          result=(m,tools,text,j.get('usage')); break
+                      log.append(f'{m} tools={tools}: vazio')
+                  except urllib.error.HTTPError as e:
+                      log.append(f'{m} tools={tools}: HTTP {e.code} {e.read().decode()[:200]}')
+                  except Exception as e:
+                      log.append(f'{m} tools={tools}: {e}')
+              if result: break
+          with open(d+'review_conselho.md','w') as f:
+              if result:
+                  m,tools,text,usage=result
+                  f.write(f'MODELO: {m} | busca na web: {tools} | uso: {json.dumps(usage)}\n\n{text}\n')
+              f.write('\n--- LOG ---\n'+'\n'.join(log)+'\n')
+          PY
+      - run: |
+          git config user.name bot
+          git config user.email bot@users.noreply.github.com
+          git add ig_out/aj2/review_conselho.md
+          git commit -m 'conselho aj2' || exit 0
+          git pull --rebase origin tmp/ajuste-fiscal-20261208 || true
+          git push
