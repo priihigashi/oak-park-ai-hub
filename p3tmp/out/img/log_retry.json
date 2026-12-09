@@ -1,0 +1,42 @@
+{
+ "hana": [
+  {
+   "file": "p3tmp/out/img/hana_0.jpg",
+   "title": "File:2023-06-30 Medalha da Ordem do Mérito Dom Pedro II 10 (Hana Ghassan).jpg",
+   "author": "Tribunal de Justiça do Estado do Pará",
+   "license": "CC0"
+  },
+  {
+   "file": "p3tmp/out/img/hana_1.jpg",
+   "title": "File:2023-08-09 Medalha do Mérito Judiciário, TJPA 06 (Hana Ghassan).jpg",
+   "author": "Tribunal de Justiça do Estado do Pará",
+   "license": "CC0"
+  },
+  {
+   "file": "p3tmp/out/img/hana_2.jpg",
+   "title": "File:Hana Ghassan.jpg",
+   "author": "Tribunal Superior Eleitoral",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "dino": [
+  {
+   "file": "p3tmp/out/img/dino_0.jpg",
+   "title": "File:Flávio Dino, ministro do STF.png",
+   "author": "CanalGov",
+   "license": "CC BY 3.0"
+  },
+  {
+   "file": "p3tmp/out/img/dino_1.jpg",
+   "title": "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792053).jpg",
+   "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/51178866@N04\">Palácio do Planalto</a> from Brasilia, Brasil",
+   "license": "CC BY 2.0"
+  },
+  {
+   "file": "p3tmp/out/img/dino_2.jpg",
+   "title": "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626564889).jpg",
+   "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/51178866@N04\">Palácio do Planalto</a> from Brasilia, Brasil",
+   "license": "CC BY 2.0"
+  }
+ ]
+}
