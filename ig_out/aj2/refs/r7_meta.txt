@@ -1,6 +1,6 @@
 autor: Vania Bogorny / vania_bogorny
 data: 20261208
 duracao: None
-curtidas: 59490 comentarios: 5862
+curtidas: 59691 comentarios: 5871
 legenda:
 None
