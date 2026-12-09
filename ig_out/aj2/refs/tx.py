@@ -1,4 +1,5 @@
-import glob,json,subprocess,os,traceback
+import glob,json,subprocess,os,traceback,wave
+import numpy as np
 for tag in ('r7','r8'):
     o='ig_out/aj2/refs/'+tag
     try:
@@ -10,14 +11,12 @@ for tag in ('r7','r8'):
         if not vids:
             print(tag,'sem video'); continue
         v=vids[0]
-        dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v]).strip())
-        os.makedirs(o+'_frames',exist_ok=True)
-        for i in range(12):
-            subprocess.run(['ffmpeg','-loglevel','error','-ss',str(dur*(i+0.5)/12),'-i',v,'-frames:v','1','-vf','scale=300:-1',f'{o}_frames/f{i:02d}.jpg'])
-        subprocess.run(['ffmpeg','-loglevel','error','-y','-i',v,'-vn','-ac','1','-ar','16000','/tmp/a.wav'])
+        subprocess.run(['ffmpeg','-loglevel','error','-y','-i',v,'-vn','-ac','1','-ar','16000','-c:a','pcm_s16le','/tmp/a.wav'])
+        w=wave.open('/tmp/a.wav','rb')
+        a=np.frombuffer(w.readframes(w.getnframes()),dtype=np.int16).astype(np.float32)/32768.0
         from faster_whisper import WhisperModel
         m=WhisperModel('small',compute_type='int8')
-        segs,_=m.transcribe('/tmp/a.wav',language='pt')
+        segs,_=m.transcribe(a,language='pt')
         with open(o+'_tx.txt','w') as f:
             for s in segs: f.write('[%6.1f] %s\n'%(s.start,s.text.strip()))
         print(tag,'ok')

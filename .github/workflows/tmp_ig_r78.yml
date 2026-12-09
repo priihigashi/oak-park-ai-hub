@@ -2,7 +2,7 @@ name: tmp ig r78
 on:
   push:
     branches: ["tmp/ajuste-fiscal-20261208"]
-    paths: [".github/workflows/tmp_ig_r78.yml"]
+    paths: [".github/workflows/tmp_ig_r78.yml", "ig_out/aj2/refs/tx.py"]
 permissions:
   contents: write
 jobs:
@@ -17,7 +17,7 @@ jobs:
           mkdir -p ig_out/aj2/refs /tmp/v
           L=ig_out/aj2/refs/run_log.txt
           (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) > $L 2>&1 || true
-          pip install -q -U yt-dlp faster-whisper >> $L 2>&1 || true
+          pip install -q -U yt-dlp faster-whisper numpy >> $L 2>&1 || true
           yt-dlp --write-info-json -o "/tmp/v/r7.%(ext)s" "https://www.instagram.com/reel/Dgs-8rZhd1N/" > ig_out/aj2/refs/r7_log.txt 2>&1 || true
           yt-dlp --write-info-json -o "/tmp/v/r8.%(ext)s" "https://www.instagram.com/reel/Dgs9G84AkOq/" > ig_out/aj2/refs/r8_log.txt 2>&1 || true
           ls -la /tmp/v >> $L 2>&1
@@ -27,5 +27,5 @@ jobs:
         if: always()
         run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add ig_out/aj2/refs && git commit -m 'refs r7 r8' || exit 0
+          git add ig_out/aj2/refs && git commit -m 'refs r7 r8 tx' || exit 0
           git push || (git pull --rebase origin tmp/ajuste-fiscal-20261208 && git push)
