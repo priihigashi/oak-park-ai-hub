@@ -15,11 +15,12 @@ jobs:
       - name: baixar
         run: |
           mkdir -p ig_out/r1_frames
-          yt-dlp --write-info-json -o 'ig_out/r1.%(ext)s' 'https://www.instagram.com/reel/DgtFSpUNqOr/' || true
+          yt-dlp --write-info-json -o 'ig_out/r1.%(ext)s' 'https://www.instagram.com/reel/DgtFSpUNqOr/' 2>&1 | tee ig_out/r1_dl_log.txt || true
           ls -la ig_out
       - name: processar
+        continue-on-error: true
         run: |
-          python - <<'EOF'
+          python - <<'EOF' 2>&1 | tee ig_out/r1_log.txt
           import json,glob,subprocess,os
           vids=[f for f in glob.glob('ig_out/r1.*') if f.endswith(('.mp4','.webm','.mkv'))]
           if not vids: open('ig_out/r1_meta.txt','w').write('DOWNLOAD FALHOU'); raise SystemExit(0)
@@ -42,7 +43,9 @@ jobs:
           os.remove(v)
           EOF
       - name: commit
+        if: always()
         run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git add ig_out; git commit -m 'ig_out r1' || exit 0
           git push || (git pull --rebase && git push)
+# rerun 2
