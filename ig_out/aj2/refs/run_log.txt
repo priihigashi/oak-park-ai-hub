@@ -1,0 +1,56 @@
+3ubuntu2) ...
+Setting up libpipewire-0.3-0t64:amd64 (1.6.2-1ubuntu1.3) ...
+Setting up libsdl2-classic:amd64 (2.32.10+dfsg-6) ...
+Setting up libavformat62:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up libavfilter11:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up libsdl2-2.0-0:amd64 (2.32.10+dfsg-6) ...
+Setting up libavdevice62:amd64 (7:8.0.1-3ubuntu2) ...
+Setting up ffmpeg (7:8.0.1-3ubuntu2) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Not building database; man-db/auto-update is not 'true'.
+Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+total 81656
+drwxr-xr-x  2 runner runner     4096 Dec  9 12:51 .
+drwxrwxrwt 12 root   root       4096 Dec  9 12:51 ..
+-rw-r--r--  1 runner runner    32539 Dec  9 12:51 r7.info.json
+-rw-r--r--  1 runner runner 46520543 Dec  9 12:51 r7.mp4
+-rw-r--r--  1 runner runner    30343 Dec  9 12:51 r8.info.json
+-rw-r--r--  1 runner runner 37018348 Dec  9 12:51 r8.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/home/runner/work/oak-park-ai-hub/oak-park-ai-hub/ig_out/aj2/refs/tx.py", line 20, in <module>
+    segs,_=m.transcribe('/tmp/a.wav',language='pt')
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+  File "/home/runner/.local/lib/python3.14/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/core.py", line 479, in av.container.core.open
+    def open(
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
+Traceback (most recent call last):
+  File "/home/runner/work/oak-park-ai-hub/oak-park-ai-hub/ig_out/aj2/refs/tx.py", line 20, in <module>
+    segs,_=m.transcribe('/tmp/a.wav',language='pt')
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+  File "/home/runner/.local/lib/python3.14/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/core.py", line 479, in av.container.core.open
+    def open(
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
