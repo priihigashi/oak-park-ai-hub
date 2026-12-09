@@ -11,36 +11,21 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q -U yt-dlp faster-whisper
-      - run: |
+      - name: tudo
+        continue-on-error: true
+        run: |
           mkdir -p ig_out/aj2/refs /tmp/v
+          L=ig_out/aj2/refs/run_log.txt
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) > $L 2>&1 || true
+          pip install -q -U yt-dlp faster-whisper >> $L 2>&1 || true
           yt-dlp --write-info-json -o "/tmp/v/r7.%(ext)s" "https://www.instagram.com/reel/Dgs-8rZhd1N/" > ig_out/aj2/refs/r7_log.txt 2>&1 || true
           yt-dlp --write-info-json -o "/tmp/v/r8.%(ext)s" "https://www.instagram.com/reel/Dgs9G84AkOq/" > ig_out/aj2/refs/r8_log.txt 2>&1 || true
-          ls -la /tmp/v
-          python - <<'EOF'
-          import glob,json,subprocess,os
-          from faster_whisper import WhisperModel
-          m=WhisperModel('small',compute_type='int8')
-          for tag in ('r7','r8'):
-              o='ig_out/aj2/refs/'+tag
-              meta=glob.glob(f'/tmp/v/{tag}.info.json')
-              if meta:
-                  d=json.load(open(meta[0]))
-                  open(o+'_meta.txt','w').write(f"autor: {d.get('uploader')} / {d.get('channel')}\ndata: {d.get('upload_date')}\nduracao: {d.get('duration')}\ncurtidas: {d.get('like_count')} comentarios: {d.get('comment_count')}\nlegenda:\n{d.get('description')}\n")
-              vids=[f for f in glob.glob(f'/tmp/v/{tag}.*') if f.endswith(('.mp4','.webm','.mkv'))]
-              if not vids: continue
-              v=vids[0]
-              dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v]).strip())
-              os.makedirs(o+'_frames',exist_ok=True)
-              for i in range(12):
-                  subprocess.run(['ffmpeg','-loglevel','error','-ss',str(dur*(i+0.5)/12),'-i',v,'-frames:v','1','-vf','scale=300:-1',f'{o}_frames/f{i:02d}.jpg'])
-              subprocess.run(['ffmpeg','-loglevel','error','-y','-i',v,'-vn','-ac','1','-ar','16000','/tmp/a.wav'])
-              segs,_=m.transcribe('/tmp/a.wav',language='pt')
-              with open(o+'_tx.txt','w') as f:
-                  for s in segs: f.write(f"[{s.start:6.1f}] {s.text.strip()}\n")
-          EOF
-      - run: |
+          ls -la /tmp/v >> $L 2>&1
+          python ig_out/aj2/refs/tx.py >> $L 2>&1 || true
+          tail -c 3000 $L > /tmp/l && mv /tmp/l $L
+      - name: commit
+        if: always()
+        run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
           git add ig_out/aj2/refs && git commit -m 'refs r7 r8' || exit 0
           git push || (git pull --rebase origin tmp/ajuste-fiscal-20261208 && git push)
