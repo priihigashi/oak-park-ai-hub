@@ -22,7 +22,7 @@ jobs:
       - name: baixar e transcrever
         run: |
           mkdir -p ig_out
-          yt-dlp --write-info-json -o "ig_out/$TAG.%(ext)s" "$URL"
+          for u in "$URL" "https://www.instagram.com/p/Dgm2JjJCYUc/" "https://www.instagram.com/reels/Dgm2JjJCYUc/"; do yt-dlp --write-info-json -o "ig_out/$TAG.%(ext)s" "$u" && break; sleep 20; done
           python3 - <<'PY'
           import os, glob, json, subprocess
           from faster_whisper import WhisperModel
