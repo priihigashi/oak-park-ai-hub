@@ -13,10 +13,13 @@ jobs:
       TAG: "r1"
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
       - name: deps
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q -U yt-dlp faster-whisper
+          # rerun 2
       - name: download
         run: |
           mkdir -p ig_out
