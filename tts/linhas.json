@@ -1,13 +1,46 @@
 [
- {"id":"c1","fala":"Em três dias, o corte nas emendas, o dinheiro que cada deputado e senador indica pra cidade dele, encolheu de dezessete bilhões pra menos de seis."},
- {"id":"c2","fala":"E não foi a única coisa que saiu do ajuste fiscal. Ajuste é troca: aperta aqui pra outra coisa passar. Essa semana teve quatro trocas."},
- {"id":"c3","fala":"Antes, entenda as duas portas. Imposto vai num projeto de lei: a Câmara aprovou ontem, e agora vai pro Senado. Corte de gasto vai na Constituição: o Senado tá votando hoje, e depois vai pra Câmara."},
- {"id":"c4","fala":"Troca um. O governo queria cobrar o imposto mínimo de quem ganha mais de seiscentos mil por ano com o agro. O relator na Câmara, Cláudio Cajado, tirou. Eram seis bilhões só em dois mil e vinte e sete. E o projeto passou com folga."},
- {"id":"c5","fala":"Troca dois. Pra ter voto no Senado, o corte nas emendas caiu de trinta pra dez por cento. E mesmo esse corte só vale se a dívida do governo estiver subindo."},
- {"id":"c6","fala":"Troca três. No mesmo texto, voltou a doação de empresa pra campanha, até o valor que for cortado do fundo eleitoral. O Supremo tinha proibido isso em dois mil e quinze."},
- {"id":"c7","fala":"Troca quatro, essa a favor da escola. Saiu o uso do Fundeb, o fundo da escola pública, pra pagar merenda e transporte. Só que são uns sete bilhões a menos de economia."},
- {"id":"c8","fala":"E aqui entra o ajuste de novembro. Ele tirou desconto de imposto de empresa e deixou de fora banco, éle cê í e éle cê á, e emendas. Agora os três entraram. Os dois primeiros passaram na Câmara. O terceiro encolheu."},
- {"id":"c9","fala":"E se você tem éle cê í ou éle cê á, calma: o que você já tem continua sem imposto. Os cinco por cento valem pra aplicação feita a partir de dois mil e vinte e sete."},
- {"id":"c10","fala":"Então, quem cedeu? O agro, o Congresso nas emendas, e o governo no Fundeb. Quem continua pagando: banco, big tech, e quem investir em éle cê í daqui pra frente."},
- {"id":"c11","fala":"Comenta LISTA que eu te mando os contatos pra cobrar cada voto. E segue o Tentando Chegar Até Você."}
+ {
+  "id": "c1",
+  "fala": "Em três dias, o corte nas emendas, o dinheiro que cada deputado e senador indica pra cidade dele, encolheu de dezessete bilhões pra menos de seis."
+ },
+ {
+  "id": "c2",
+  "fala": "E não foi a única coisa que saiu do ajuste fiscal. Ajuste é troca: aperta aqui pra outra coisa passar. Essa semana teve quatro trocas."
+ },
+ {
+  "id": "c3",
+  "fala": "Antes, entenda as duas portas. Imposto vai num projeto de lei: a Câmara aprovou ontem, e agora vai pro Senado. Corte de gasto vai na Constituição: o Senado tá votando hoje, e depois vai pra Câmara."
+ },
+ {
+  "id": "c4",
+  "fala": "Troca um. O governo queria cobrar o imposto mínimo de quem ganha mais de seiscentos mil por ano com o agro. O relator na Câmara, Cláudio Cajado, tirou. Eram seis bilhões só em dois mil e vinte e sete. E o projeto passou com folga."
+ },
+ {
+  "id": "c5",
+  "fala": "Troca dois. Pra ter voto no Senado, o corte nas emendas caiu de trinta pra dez por cento. E mesmo esse corte só vale se a dívida do governo estiver subindo."
+ },
+ {
+  "id": "c6",
+  "fala": "Troca três. No mesmo texto, voltou a doação de empresa pra campanha, até o valor que for cortado do fundo eleitoral. O Supremo tinha proibido isso em dois mil e quinze."
+ },
+ {
+  "id": "c7",
+  "fala": "Troca quatro, essa a favor da escola. Se você viu ontem que o governo ia usar o Fundeb, o fundo da escola pública, pra pagar merenda e transporte: essa parte saiu do texto no Senado. Só que são uns sete bilhões a menos de economia."
+ },
+ {
+  "id": "c8",
+  "fala": "E aqui entra o ajuste de novembro. Ele tirou desconto de imposto de empresa e deixou de fora banco, éle cê í e éle cê á, e emendas. Agora os três entraram. Os dois primeiros passaram na Câmara. O terceiro encolheu."
+ },
+ {
+  "id": "c9",
+  "fala": "E se você tem éle cê í ou éle cê á, calma: o que você já tem continua sem imposto. Os cinco por cento valem pra aplicação feita a partir de dois mil e vinte e sete."
+ },
+ {
+  "id": "c10",
+  "fala": "Então, quem cedeu? O agro, o Congresso nas emendas, e o governo no Fundeb. Quem continua pagando: banco, big tech, e quem investir em éle cê í daqui pra frente."
+ },
+ {
+  "id": "c11",
+  "fala": "Comenta LISTA que eu te mando os contatos pra cobrar cada voto. E segue o Tentando Chegar Até Você."
+ }
 ]
