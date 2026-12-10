@@ -1,0 +1,933 @@
+REVIEWER RULES: you are an independent auditor; read-only; answer in Portuguese; do not invoke skills, commands, agents or tools other than web search; verdict APPROVE / APPROVE WITH CHANGES / REJECT with numbered concrete findings only.
+USAGE RECEIPT: UNAVAILABLE, qualitative guard only.
+
+=== O QUE ELA DISSE (verbatim) ===
+"Manda desmatamento pro ChatGPT também analisar de novo. Parte 1, parte 2 e parte 3. Tudo junto. Fala pra ele já salvar um feedback lá na pasta."
+"Todos os artefatos têm que estar dentro da pasta dele, pra caso amanhã o ChatGPT continue ou analise ou troque alguma coisa. É o HTML, tem que estar lá."
+
+=== O QUE O CLAUDE ENTENDEU ===
+Revisar a SÉRIE inteira (3 reels de Instagram, @tentandochegaratevoce, News Brasil) como um conjunto: Parte 1 "A lei que abriu a porta" (lei do Pará que criou a APA Bacajaí em cima da Terra Indígena Ituna-Itatá), Parte 2 "Quem cuida do fogo" e Parte 3 "O Pará recusou ajuda?". O feedback será salvo como documento na pasta da série e em cada parte (o Claude salva; você só responde).
+
+=== REGRAS DELA QUE VALEM AQUI ===
+- Público leigo: avó, adolescente e quem não entende de política têm que entender. Todo termo técnico ganha explicação concreta.
+- O mais importante cabe no primeiro minuto (o story só mostra 1 min); os 10 primeiros segundos já ensinam algo; gancho "fica aqui que eu te mostro como você pode ajudar" entre 0:50 e 1:00.
+- Toda afirmação tem dono (quem disse) e fonte. Peso, não empate: se um lado pesa mais, dizer. Dizer sempre se a responsabilidade é do estado ou do governo federal.
+- Não alongar: alvo abaixo de 3 min; fatos extras viram "sementinhas" na tela, não fala nova.
+- Cada pessoa na tela com nome, partido e ideologia. Nada de rótulo acusatório.
+- Comparações de dados: mesmo período/mesmo mês.
+
+=== CONTEÚDO EM REVISÃO ===
+Prévias ao vivo (você não consegue abrir; use os roteiros e storyboards abaixo):
+Parte 1: https://claude.ai/artifact/WHQ5dDjQAjco7mDBCM8KGN
+Parte 2: https://claude.ai/artifact/TymaxJTF9STjEKtGLUn468
+Parte 3: https://claude.ai/artifact/FfKMqxkgiSZSQ1AENGJadb
+
+--- PARTE 1 · NARRAÇÃO ATUAL DA PRÉVIA (v3f, 10/12, com tempos) ---
+[S01 0:00.0] O Pará criou uma nova Área de Proteção Ambiental, a APA, por um projeto do deputado Torrinho Torres, do Republicanos. Parece ótimo, né?
+[S02 0:08.0] APA é comum: o Brasil tem mais de 400, feitas pra lugares onde já mora gente. Só que essa foi desenhada exatamente em cima de uma terra indígena, com o mesmo contorno, e depois vieram invasão, estrada e fogo.
+[S03 0:20.5] Vou te mostrar o problema, quem deixou acontecer e o que você pode fazer.
+[S04 0:24.1] A terra se chama Ituna-Itatá, fica perto de Altamira e é do governo federal. Desde 2011, a Funai, o órgão que cuida dos povos indígenas, proíbe a entrada pra proteger um povo isolado, sem contato com gente de fora.
+[S05 0:37.0] Em terra indígena, ninguém de fora pode morar, desmatar nem explorar. A APA é bem mais fraca: pode ter dono, fazenda registrada e até desmatamento com licença.
+[S06 0:46.7] Pôr uma APA em cima da terra indígena é, na prática, liberar o que era proibido.
+[S06c 0:51.3] Fica aqui que eu te mostro como você pode ajudar.
+[S06b 0:53.8] E como deu pra fazer isso? A terra ainda não foi homologada, o último passo da demarcação: só está interditada pela Funai. Por isso, no papel, o estado tratou a área como se pudesse criar uma APA ali.
+[S07 1:05.1] E isso prejudica até quem produz direito: segundo a revista Science, 2% das fazendas fazem mais da metade do desmatamento ilegal, e a Europa vai parar de comprar de área desmatada.
+[S08 1:14.8] Trinta de junho: todos os deputados estaduais do Pará, em peso, aprovaram a lei, sem nenhum voto contra, no último dia antes das férias. O autor, Torrinho, cria gado na região.
+[S08t 1:25.6] (VÍDEO DO TORRINHO, voz dele, Instagram 11/08) Na prática, essa APA abre um caminho na lei para quem produz nas áreas abertas, sem deixar de proteger a floresta que já está em pé.
+[S09 1:33.4] A governadora Hana Ghassan, do MDB, não vota: ela tinha quinze dias pra assinar ou vetar e ficou em silêncio. Pela Constituição do Pará, silêncio vale como aprovação, e quem assinou foi o presidente da Assembleia, Chicão, do União Brasil.
+[S10 1:47.1] Doze de agosto, a lei é publicada. No dia seguinte, cerca de 200 pessoas invadem, segundo o Ministério Público Federal. Quem são? Segundo uma investigação do site Mongabay, muitas são famílias pobres usadas como peões por grileiros: gente que ocupa terra pública, divide em lotes e depois tenta ficar com ela como se fosse dona. Semanas depois, eram mais de 500, marcando lotes com motosserra e reabrindo 30 quilômetros de estrada.
+[S11 2:11.7] Em um mês, o fogo já tinha queimado cerca de 1.900 hectares ali dentro, uns 2.600 campos de futebol, segundo a Funai. Enquanto isso, na Amazônia inteira, o desmatamento deste ano foi o menor desde 1988.
+[S12 2:25.2] E não é o pequeno produtor: dos cerca de 200 registros de fazenda ilegais ali dentro, quase todos são de médias e grandes, segundo o site Mongabay.
+[S13 2:33.3] Então, quem falhou? O estado criou a lei, e a governadora não barrou. A Justiça Federal decidiu que ela não vale na terra indígena, mas a lei continua existindo.
+[S14 2:42.8] E o governo federal, dono da terra? A Justiça deu 48 horas pra mandar a Força Nacional, a tropa de policiais federais. Ela só foi autorizada dois meses depois. O governo diz que precisava do aval do estado; o Ministério Público, que não.
+[S15 2:57.1] Os dois falharam, mas não do mesmo tamanho: pela nossa conta, o estado abriu a porta e o federal demorou pra fechar.
+[S16 3:03.5] Dá pra agir hoje: um e-mail pra Assembleia e pra governadora pedindo pra cancelar essa lei.
+[S17 3:08.2] Comenta FOGO que eu te mando a cartinha, mas escreve do teu jeito, que pesa mais. Segue pra mais vídeos assim.
+
+
+--- PARTE 1 · ROTEIRO (doc, contém versões e notas anteriores) ---
+ROTEIRO · A lei que abriu a porta (Série Desmatamento · Parte 1)
+Conta: @tentandochegaratevoce · News Brasil · Versão: v1 (atual) · Status: prévia animada, aguardando a Priih · Pasta: https://drive.google.com/drive/folders/11sADXxOLxRC_0islEmaRZAMGeysn4r5p RUNDOWN: https://docs.google.com/document/d/1YvMk3HrOGnYOE_S4fF1WgCmlNcubsFvltDo3ecuQ05o/edit · Pedido original completo: doc "PROMPTS DA SÉRIE + RAW" (seção 2 + 5) e aba Original (raw), ID R-20261208-DESMAT-SERIE.
+PEDIDO DELA (topo, sem editar o sentido)
+PARTE 1 da Série Desmatamento. Faça SÓ esta parte, do começo até a prévia animada, sem parar no meio. TEMA: "A lei que abriu a porta". Uma lei estadual do Pará criou a APA Bacajaí com o desenho idêntico (100%) ao da Terra Indígena Ituna-Itatá, de povos isolados. Depois vieram invasão, estradas e fogo. Os dois governos falharam. Estrutura até 2 min: gancho em afirmação na voz de quem defende; até 10 s ensinar e prometer; common ground antes do dado que divide; linha do tempo da lei até o fogo; quem falhou (estado e União, peso não empate, conclusão em voz alta); final com e-mail pra Alepa e governadora pedindo revogação da lei 11.665/2026, convite pra escrever com as próprias palavras, CTA padrão. Prefere VÍDEO a foto e MUITA imagem; gasto zero; placeholder TEMP quando travar.
+CHECKLIST (20 fases) · horário de Miami
+✅ F0 Contexto · 09h15 · RUNDOWN + PROMPTS/RAW lidos; nenhuma outra parte começada na pasta; PADRAO-VISUAL ainda não existia (esta parte cria).
+✅ F1 Skills · 09h35 · carregadas: reel-timeline-jornalistica, roteiro-storytelling, quem-tem-culpa; design system News lido no doc DESIGN SYSTEMS (repo privado inacessível daqui). As demais (reel-pasta-roteiro-auditoria, auditoria-dissonancia, reel-som, reel-zona-segura, recados-na-tela, cards-feedback, capa-reel, coolonizacao-br) aplicadas pelas regras já registradas nas preferências dela; PENDÊNCIA: reler cada uma na v2.
+✅ F2 Pasta · 09h30 · v1_lei-que-abriu-a-porta + resources/ + TRANSCRIÇÕES + este ROTEIRO. Linha na planilha News Content Control: PENDENTE (sem acesso de escrita à planilha nesta sessão).
+✅ F3 Pesquisa em pares · 09h50 · agente A (documentos) + agente B (imprensa dos dois lados). Resultado na seção PESQUISA.
+✅ F4 Pessoas · 09h55
+✅ F5 Ação · 09h55
+✅ F6 Roteiro v1 · 10h05
+✅ F7 Leitura leiga · 10h05
+✅ F8 Dissonância · 10h05
+F9 a F20: marcados no fim deste doc (seção ANDAMENTO DA PRODUÇÃO).
+GARIMPO (o que estão falando, ranking do povo)
+Sem vídeo de referência nesta parte. Afirmações que circulam e a dúvida do público:
+
+✅ "O Pará criou uma área de proteção ambiental" (defesa, soa bom) → vira o gancho.
+✅ "É regularização das famílias que vivem lá / pequeno produtor" (Torrinho, Instagram 11/08) → 213 cadastros ilegais, 97% médios e grandes.
+✅ "A terra nem é demarcada / não tem índio isolado lá" (argumento antigo do agro e da Funai de 2021-22) → resposta no 1º comentário e letra miúda (interditada desde 2011, 6 renovações; Funai considera os indícios convincentes; STF manda renovar até concluir).
+✅ "A culpa é do estado" (esquerda) e "a culpa é do governo federal" (direita) → os dois falharam, com peso.
+❌ fica de fora: multas do Ibama contra empresa ligada ao Torrinho e busca da PF no gabinete (1 fonte só, Mongabay; assunto de outro inquérito). Pode virar sementinha na v2 se ela quiser.
+PESQUISA (F3) · status
+[OK 2+] Aprovada na Alepa em 30/06/2026, por unanimidade, último dia antes do recesso. "Cerca de 24 min" = [1 fonte] Mongabay. O Liberal 30/06/2026; Mongabay "Anatomy of a land grab" (19/10/2026).
+[CORRIGIDO, OK 2+] Autor: dep. estadual Torrinho Torres, REPUBLICANOS (não Podemos; era Podemos em 2023, MDB em 2025). Pecuarista, base em São Félix do Xingu. O Liberal 08/04 e 05/10/2026; Diário do Pará 03/02/2023.
+[CORRIGIDO, documento] Lei 11.665, de 23/07/2026, promulgada pelo presidente da Alepa, Chicão (Francisco Melo, União Brasil), com base no art. 108 §§3º e 7º da Constituição do Pará. A governadora Hana Ghassan (MDB) NÃO sancionou nem vetou. Publicada no DOE 36.729 em 12/08/2026. PDF: https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260901102051_67fa9497.pdf · Sanção tácita x veto derrubado: [NÃO CONFIRMADO]; o roteiro só diz "não sancionou nem vetou".
+[OK 2+] APA com 142.402 ha (Altamira e Senador José Porfírio) = 100% da TI Ituna-Itatá. Lei + MPF 26/08 e 08/09.
+[OK 2+] Status da terra: não homologada; sob portaria de restrição de uso da Funai desde 2011 (6 renovações, última Portaria 1.335 de 18/06/2025). Funai: https://www.gov.br/funai/pt-br/assuntos/noticias/2025/funai-renova-portaria-de-restricao-de-uso-para-a-terra-indigena-ituna-itata-no-para
+[OK 2+] 13/08: quase 200 invasores (portões quebrados, placas derrubadas). Mais de 500 em setembro (MPF 08/09). [OK 2+] mais de 30 km de estradas/ramais com máquina pesada (MPF 08/09 + O Liberal 03/11).
+[OK 2+] Fogo: 0 alertas em agosto, 23 acumulados até 13/10 (é ACUMULADO, não "no dia 13"). Mongabay + NIT.
+[1 fonte] 213 CAR ilegais desde 2015, 97% médios/grandes; "dezenas" com outros imóveis (Mongabay/Instituto Dados).
+[OK 2+] 26/08: Justiça Federal (cumprimento provisório 1007849-58.2026.4.01.3903) declarou a lei inconstitucional SÓ para o caso, proibiu aplicar na área da TI (não anulou a lei), deu 48h pra União/Funai mandarem a Força Nacional, multa R$ 50 mil/dia.
+[OK 2+] União alegou que precisava de "autorização expressa do governo do estado do Pará"; MJ à Mongabay: faltou "anuência formal". MPF (04/09) disse que PF e PRF não precisam e pediu a multa.
+[OK 2+] Força Nacional que já atuava saiu em julho/2026 sem renovação (MPF 26/08).
+[OK 2+, AJUSTE] Portaria MJSP 1.336 assinada 29/10, publicada no DOU 03/11/2026, 180 dias.
+[1 fonte] MPF também recomendou à Segup (estado) mandar a PM em 25/08. Resposta do estado: não encontrada.
+[OK 2+] Prodes 2026: 3.335 km², menor taxa desde 1988 (16/10/2026).
+[OK 2+] Common ground: Science 2020 ("maçãs podres", Rajão/UFMG): 2% das propriedades respondem por 62% do desmatamento ilegal. Lei antidesmatamento da UE (EUDR) começa a valer em 30/12/2026 para empresas grandes e médias (Comissão Europeia, 28/01/2026).
+[NÃO CONFIRMADO] Fala do governo do Pará ou da Hana sobre a lei/Força Nacional: nenhuma encontrada (não responderam à Mongabay).
+Não usar: "o governo do Pará sancionou" (frase imprecisa do MPF).
+PESSOAS (F4) · chips em 2 linhas
+Torrinho Torres · deputado estadual (PA) / Republicanos · direita. Pecuarista, 57 anos, nascido em Ipanguaçu (RN), base em São Félix do Xingu; 1º suplente que assumiu em 2023, reeleito em 2026. Defesa dele (Instagram 11/08): "Durante anos, as famílias viveram sem saber se poderiam continuar na própria terra." Viés: interesse direto de setor (pecuária na região).
+Hana Ghassan · governadora do Pará até 31/12 / MDB · centro. Vice eleita em 2022 com Helder, assumiu em 02/04/2026; perdeu a eleição de 04/10. Não sancionou nem vetou. Sem declaração pública encontrada.
+Chicão (Francisco Melo) · presidente da Alepa / União Brasil · centro-direita. Promulgou a lei; eleito senador em out/2026. Chip direita = azul royal.
+Governo federal (Ministério da Justiça) · governo atual + lula desenhada / PT · esquerda. Ministro que assinou a portaria: Wellington César Lima e Silva. Defesa: faltava anuência formal do estado.
+AÇÃO (F5)
+Alepa, Ouvidoria: ouvidoria@alepa.pa.gov.br · (91) 3199-9942 [fonte: relatório 2025 da Ouvidoria, mai/2026]
+Governo do Pará, Ouvidoria-Geral do Estado: ouvidoria@palacio.pa.gov.br · (91) 3216-8899 [fonte: cartilha OGE na Agência Pará, sem data; CONFIRMAR]
+MPF-PA (apoio): sala de atendimento (91) 3299-0111 · mpf.mp.br/servicos
+E-mail do gabinete do Torrinho e da presidência da Alepa: PENDENTE (site da Alepa bloqueado daqui).
+Palavra do ManyChat: FOGO (a do rundown). Vota aí: página da série (PENDENTE criar).
+Cartinha pronta (curta, pra ela colar no Vota aí): "Olá. Sou eleitor(a) e peço a revogação da Lei Estadual 11.665/2026, que criou a APA Bacajaí exatamente em cima da Terra Indígena Ituna-Itatá. Depois da lei, a terra foi invadida, ganhou estradas clandestinas e fogo. Proteção ambiental de verdade não pode servir de porta pra invasão. Obrigado(a)." Convite: "Se puder, escreve com as tuas palavras. Mensagem igual vira número; mensagem tua vira conversa."
+ROTEIRO v1 (F6) · narração | o que aparece
+Tempo estimado com a voz de rascunho (Thalita, +8% e 1,1x): 2:03.
+
+# | Fala | Tela
+S01 | O Pará criou uma área de proteção ambiental nova. Parece ótimo, né? | Capa viva: letreiro alto "PROTEÇÃO?" + floresta; selo verde "nova área de proteção" carimba
+S02 | Só que ela foi desenhada em cima de uma terra indígena de povos isolados, no mesmo contorno, e depois vieram invasão, estrada e fogo. | Mapa: contorno da TI aparece; contorno da APA desce por cima e encaixa 100%; 3 ícones entram: invasão, estrada, fogo
+S03 | Fica comigo: o problema, quem fez e o que dá pra fazer. | Promessa em 3 etiquetas numeradas
+S04 | A terra é a Ituna-Itatá, perto de Altamira. É da União, e desde 2011 a Funai proíbe a entrada pra proteger um povo isolado. | Mapa do Pará com ponto em Altamira, zoom; chip "terra da União"; data 2011
+S05 | Terra indígena é uma placa de proibido entrar. Já a APA deixa ter dono, cadastro rural e até desmatamento com licença. | Placa desenhada "PROIBIDO ENTRAR"; ao lado lista APA com 3 itens entrando
+S06 | Desenhar uma por cima da outra é trocar a placa por bem-vindo. | Placa gira e vira "BEM-VINDO"
+S07 | E aqui direita e esquerda concordam... quem perde mercado lá fora é quem produz certinho. | Premissa comum: 2 chips "direita concorda / esquerda concorda"; barra 2% x 62% (Science 2020); letra miúda EUDR 30/12
+S08 | Trinta de junho: a Assembleia aprova por unanimidade, em cerca de 24 minutos. Autor: Torrinho Torres, Republicanos, pecuarista. | Trilho da linha do tempo; data 30/06; cronômetro 24 min; rosto Torrinho (TEMP) com chip
+S09 | A governadora Hana Ghassan, do MDB, não sancionou nem vetou. Quem assinou foi o presidente da Assembleia, Chicão, do União Brasil. | Hana (foto TJPA, CC0) + Chicão (TEMP) com chips; carimbo "promulgada 23/07"
+S10 | Doze de agosto, publicada. No dia seguinte, umas 200 pessoas entram. Semanas depois, mais de 500, e mais de 30 km de estrada. | Contadores 200 → 500+; estradas se desenhando no mapa; km sobe
+S11 | Em agosto, nenhum alerta de fogo. Até 13 de outubro, 23. Isso no ano em que o desmatamento caiu pro menor nível desde 1988. | Barras 0 → 23 (acumulado); pontinhos de fogo no mapa; selo "menor desde 1988"
+S12 | E não é o pequeno produtor: quase todos os cadastros ilegais ali são de imóveis médios e grandes. | 213 quadradinhos, 97% acendem
+S13 | Então, quem falhou? O estado criou a lei e deixou passar. A Justiça Federal já disse que ela não vale dentro da terra indígena. | Coluna ESTADO; carimbo "não vale na TI · 26/08"
+S14 | E o governo federal, dono da terra? Justiça mandou a Força Nacional em 48h... só foi autorizada dois meses depois. | Coluna UNIÃO (governo atual + lula desenhada); relógio 48h vira 69 dias
+S15 | Os dois falharam, mas não do mesmo tamanho: o estado abriu a porta, e o federal demorou pra fechar. | Gráfico quem-tem-culpa compacto: Estado 60% x União 40% (estimativa, faixa)
+S16 | Dá pra agir hoje: um e-mail pra Assembleia e pra governadora, que fica até dezembro, pedindo a revogação da lei. | Cartinha + destinatários
+S17 | Comenta FOGO que eu te mando a cartinha, mas escreve do teu jeito, que pesa mais. Segue pra mais vídeos assim. | CTA padrão
+LEITURA LEIGA (F7) · o que mudou
+"APA" sempre seguida da imagem da placa (proibido entrar x bem-vindo).
+"Promulgou" saiu da fala; ficou "quem assinou" (na tela: "promulgada").
+"Restrição de uso" saiu da fala; ficou "a Funai proíbe a entrada".
+"23 alertas" ficou "até 13 de outubro" (acumulado), pra não parecer um dia só.
+"CAR" na fala virou "cadastro rural".
+DISSONÂNCIA (F8)
+Agro/bolsonarista: "não tem índio isolado lá" → 1º comentário: interditada desde 2011, Funai considera os indícios convincentes, STF manda renovar até concluir; e, mesmo sem isolados, terra pública não é de quem chega primeiro.
+"É perseguição ao produtor / insegurança jurídica" → 97% médios e grandes; premissa comum (produtor sério perde mercado, EUDR em 30/12).
+"O governo federal também atrasou" → concordamos, está no vídeo, com peso.
+Esquerda: "culpa só do estado" → Força Nacional saiu em julho sem renovação e levou 69 dias depois da ordem judicial. Está no vídeo.
+"A governadora é aliada do governo atual" → os fatos dela no vídeo (não vetou) valem igual.
+"Mongabay é ONG/estrangeira" → números de invasão e prazos vêm do MPF e da Justiça; Mongabay só nos 213 CAR (dito na fonte).
+SEMENTINHAS
+Força Nacional já estava lá até julho e não foi renovada (tela, S14) · MPF 26/08.
+MPF também cobrou a PM do estado em 25/08 (letra miúda S13) · MPF 25/08.
+Lei europeia antidesmatamento começa em 30/12 (letra miúda S07) · Comissão Europeia.
+Chicão foi eleito senador (chip S09) · CNN 22/09.
+Hana perdeu a eleição e sai em 31/12 (S16) · O Liberal 04/10.
+QUEM TEM CULPA (compacto, estimativa)
+Pergunta: por que a terra ficou mais de 80 dias sem proteção efetiva (13/08 a 03/11)?
+
+Bloco 1, abrir a porta (a invasão começou 1 dia depois da publicação): peso 60. Estado 100% (Alepa autora, aprovou por unanimidade e promulgou; governadora não vetou).
+Bloco 2, demorar pra fechar (terra federal; Força Nacional saiu em julho; 69 dias entre a ordem e a portaria em vigor): peso 40. União 100%.
+Resultado: Estado 60% (faixa 50 a 70), União 40% (30 a 50). Sensibilidade: com pesos 50/50 dá empate; em nenhum cenário plausível a União passa o estado.
+O que a conta não mede: se a PM do estado atendeu o MPF em 25/08 (sem resposta encontrada).
+Letra miúda na tela: "Estimativa de responsabilidade, não é dado oficial. 2 blocos com peso explícito (abrir a porta 60, demorar pra fechar 40). Faixa = incerteza. Dados até 08/12/2026."
+PENDENTE: prompt 2A da skill pro ChatGPT conferir o cálculo (vai junto do prompt de auditoria).
+LEGENDA DO POST (rascunho)
+O Pará criou uma área de proteção ambiental nova. Parece ótimo, até você ver o mapa. A lei 11.665 desenhou uma APA exatamente em cima da Terra Indígena Ituna-Itatá. Um dia depois de publicada, começou a invasão. Comenta FOGO que eu te mando a cartinha pra pedir a revogação. Fontes no primeiro comentário.
+1º COMENTÁRIO (rascunho, sem dois-pontos e com números redondos)
+Comenta FOGO que eu te mando a cartinha . Quer mandar direto? ouvidoria@alepa.pa.gov.br e ouvidoria@palacio.pa.gov.br . Escreve com as tuas palavras, pesa mais . A terra é interditada pela Funai desde 2011 pra proteger um povo isolado, e o STF manda manter até terminar o estudo . Fontes MPF Pará (agosto e setembro), texto da lei no site da Alepa, Mongabay (outubro), portaria do Ministério da Justiça (novembro)
+FONTES
+MPF-PA 25/08, 26/08, 08/09/2026 · Lei 11.665/2026 (Alepa) · Mongabay 02/09, 12/09, 19/10/2026 · O Liberal 30/06, 05/10, 03/11/2026 · Agência Brasil/Forbes 03/11/2026 · DOU 03/11/2026 (Portaria MJSP 1.336) · Funai 2025 · Science 2020 (Rajão et al.) · Comissão Europeia 28/01/2026 · Prodes/Inpe 16/10/2026.
+PENDÊNCIAS
+(atualizadas na entrega, ver fim do doc)
+ANDAMENTO DA PRODUÇÃO (F9 a F20) · horário de Miami
+✅ F9 Storyboard + shotlist · 10h05 · doc STORYBOARD + SHOTLIST na pasta. Cor da parte: verde #3A9A4B + sol.
+✅ F10 Caça de mídia · 10h20 · rota grátis: YouTube pediu login (bot check) na nuvem; disparo do downloader do repo não foi autorizado nesta sessão; Commons limitou downloads (429). Conseguido: 2 fotos da governadora (TJPA, CC0). Resto = TEMP desenhado em código.
+✅ F11 Tratamento · 10h25 · PADRAO-VISUAL criado em resources/ da série (cor, grão, halftone, vinheta, recorte). Aplicado em foto e fundos.
+✅ F12 Design · 10h30 · sistema News (Anton, Rubik, DM Serif, JetBrains Mono; papel, sol, verde, terracota; chips azul royal/vermelho). Check lado a lado com Card ♥: NÃO FEITO (imagens dos cards no Vercel bloqueadas daqui). Pendente.
+✅ F13 Versão simples · 10h35 · voz grátis Thalita (+8%, 1,1x) com quadros principais; a história se sustenta.
+✅ F14 Versão bonita · 10h55 · montagem animada em HTML 2D, cada frase entrando na palavra, barras uma a uma.
+✅ F15 Som · 10h55 · voz contínua, trilha baixa (pad gerado no navegador, botão Trilha) e efeitos (pop, tique, carimbo, whoosh) nas animações.
+✅ F16 Auditoria técnica · 11h10 · folha de contato de 24 quadros; corrigidos: carimbo sobre o rosto, QUEM FALHOU quebrando, 100% sobre ícone, faixa 0:50 sobre a legenda, grade 213 invadindo a legenda, e-mails sobre a carta, legenda quebrando no meio da frase. Faixa toque pra continuar 0:50 a 1:00.
+✅ F17 Recados na tela · 11h10 · 11 recados vermelhos (⭐/◐/✕), botão Recados liga e desliga.
+✅ F18 Prévia · 11h14 · https://claude.ai/artifact/WHQ5dDjQAjco7mDBCM8KGN · testado: play, pulo de 30 s, velocidade 1,5x, marcar tempo, abas.
+✅ F19 ChatGPT · 11h15 · PROMPT PENDENTE ChatGPT salvo na pasta. Mac offline, não deu pra rodar no app. Pendente.
+✅ F20 Entrega · 11h16
+PENDÊNCIAS (v1)
+⭐ Clipes: Torrinho (TV Alepa 30/06 / Instagram 11/08), plenário, Força Nacional, sobrevoo da TI, queimada livre. Rota: downloader do repo com cookies dela, ou Mac ligado. Custo zero.
+⭐ Auditoria do ChatGPT (prompt na pasta) + conferência do cálculo 60/40.
+◐ Foto livre do Chicão (Agência Senado). Contorno real da TI (shapefile Funai).
+◐ Check lado a lado com Card ♥ e releitura das skills reel-som, reel-zona-segura, recados-na-tela, cards-feedback, capa-reel, auditoria-dissonancia, coolonizacao-br.
+◐ Linha na planilha News Content Control. E-mail do gabinete da governadora e da presidência da Alepa.
+✕ Voz final ElevenLabs (1 take, ~2 min) só com o sim dela. MP4 só depois da aprovação.
+Arquivos temporários no branch tmp-desmat-p1 do oak-park-ai-hub (apagar depois).
+
+NOTE — 2026-12-09 · v3c
+Pedido dela (cru): "No 1 min tem que falar e fica aqui que eu te mostro como você pode ajudar. E não ficou claro quem invadiu? E 23 ali é bastante? Acha a foto ou vídeo no YouTube do cara que falará e põe ali em cima dela... tem um vídeo dela já na pasta falando do agro... Não dá pra ficar só com placeholder não. Faz também duas auditorias /auditoria-dissonancia /reel-pasta-roteiro-auditoria; o computador tá ligado então faz por CLI /conselho." + link do reel da Hana (instagram.com/reel/Dgps6blB89m).
+Falas novas:
+- S06b (termina 0:59,8): ...Por isso, no papel, o estado tratou a área como se pudesse criar uma APA ali. Fica aqui que eu te mostro como você pode ajudar. (gancho começa 0:57,7)
+- S10: Doze de agosto, a lei é publicada. No dia seguinte, cerca de 200 pessoas invadem, segundo o Ministério Público Federal. Quem são? Segundo uma investigação do site Mongabay, muitas são famílias pobres usadas como peões por grileiros: gente que ocupa terra pública, divide em lotes e depois tenta ficar com ela como se fosse dona. Semanas depois, eram mais de 500, marcando lotes com motosserra e reabrindo 30 quilômetros de estrada.
+- S11: Em um mês, o fogo já tinha queimado cerca de 1.900 hectares ali dentro, uns 2.600 campos de futebol, segundo a Funai. Enquanto isso, na Amazônia inteira, o desmatamento deste ano foi o menor desde 1988.
+Por que os 23 alertas saíram: não achei comparação da mesma janela (ago a 13/10) em anos anteriores só pra essa terra. Troquei pela área queimada medida pela Funai (1.890 ha, OPI 18/09/2026), convertida em campos de futebol (1 campo ≈ 0,71 ha).
+Fontes novas: MPF-PA 26/08 e 08/09/2026; Mongabay, investigação de out/2026 (migrantes usados como peões por empresários, políticos e grileiros); OPI 09/09 e 18/09/2026 (corrida de grileiros; 1.890 ha queimados; 37,68 km de estradas reabertas).
+Tela: S09 com vídeo mudo da Hana (chapéu de "madrinha do agro", tirado do reel que ela mandou, 55,3 a 61,4 s); S10 cartão Grileiros; S11 1.900 ha + 26 ícones de campo; faixa 0:50 "toque pra ver como você pode ajudar". Legenda: página quebra em fim de frase. Pílulas trocadas por cantos arredondados. Total 3:01.
+AUDITORIA DE DISSONÂNCIA — 2026-12-09 (resumo)
+1. "São agricultores esperando título, não invasores" (já circula: deputados na tribuna da Alepa, segundo a Mongabay) · chance alta · prevenido na fala ("muitas são famílias pobres usadas como peões por grileiros").
+2. "A culpa é do governo federal que nunca homologou" (aceita o fato, nega a conclusão) · chance alta · já coberto: S06b diz que não foi homologada e S14/S15 dizem que o federal demorou.
+3. "MPF, Funai e Mongabay são de esquerda" (atacar a fonte) · média · fontes principais são oficiais (Funai, MPF, Justiça Federal, Constituição do Pará); Mongabay só no perfil dos invasores e nos registros de fazenda.
+4. "O vídeo insinua que a Hana ficou calada por causa do agro" (motivo escondido) · média · a voz não liga as duas coisas; o vídeo é fala pública dela. Se ela preferir zero risco, tirar a citação e deixar só o vídeo mudo.
+5. Rodada da esquerda: "passou pano pro governo federal" · baixa · S14 mostra os 2 meses de atraso e o MPF dizendo que não precisava de aval do estado.
+CONSELHO (Codex no Mac) — PENDENTE: o Mac estava desligado. Prompt pronto na resposta do chat de 09/12.
+PENDENTE PELO MAC: clipe TV Alepa 30/06 (~3:31:30) e Instagram do Torrinho de 11/08; Chicão foto livre.
+
+
+NOTE — 2026-12-09 · revisão de clareza (sugestões, nada aplicado ainda)
+
+Pedido dela: deixar mais fácil de entender sem aumentar o vídeo; cortar o que confunde. Base: v1 + falas novas da v3c.
+
+PROBLEMA PRINCIPAL: a v3c está com 3:01 e o alvo era até 2 min. As trocas abaixo cortam uns 25 a 35 s sem perder fato.
+
+1. S06b · hoje: "Por isso, no papel, o estado tratou a área como se pudesse criar uma APA ali." (vago: por que "no papel"?)
+→ sugestão: "Como a terra ainda não tinha o último carimbo do governo federal, o estado agiu como se pudesse criar a APA ali."
+
+2. S07 · hoje: "E aqui direita e esquerda concordam... quem perde mercado lá fora é quem produz certinho." (a pessoa não entende o que liga mercado lá fora ao assunto)
+→ sugestão: "E nisso direita e esquerda concordam: quem desmata ilegal prejudica o produtor honesto, porque a Europa vai parar de comprar de quem desmata."
+
+3. S08 + S09 · três nomes em 10 s (Torrinho, Hana, Chicão) cansam. Manter Torrinho e Hana na voz; Chicão só no chip.
+→ S09: "A governadora Hana Ghassan, do MDB, não sancionou nem vetou. Quem assinou foi o presidente da Assembleia." (corta ~3 s)
+
+4. S10 (v3c) · a explicação de grileiro ficou longa.
+→ sugestão: "Doze de agosto, a lei é publicada. No dia seguinte, cerca de 200 pessoas invadem, segundo o Ministério Público Federal. Quem são? Segundo o site Mongabay, muitas são famílias pobres levadas por grileiros: gente que toma terra pública pra vender depois. Semanas depois, eram mais de 500, abrindo 30 quilômetros de estrada." (corta ~5 s)
+
+5. S11 (v3c) · a frase do desmatamento no país inteiro puxa outro assunto no meio da linha do tempo.
+→ sugestão: cortar "Enquanto isso, na Amazônia inteira, o desmatamento deste ano foi o menor desde 1988." Fica só: "Em um mês, o fogo queimou cerca de 1.900 hectares ali dentro, uns 2.600 campos de futebol, segundo a Funai." (corta ~5 s; o selo "menor desde 1988" pode ficar só na tela)
+
+6. S12 · "cadastros ilegais" é jargão.
+→ sugestão: "E não é o pequeno produtor: quase todas as fazendas registradas ilegalmente ali são médias e grandes."
+
+7. S13 · "O estado criou a lei e deixou passar" mistura Assembleia e governadora.
+→ sugestão: "Então, quem falhou? A Assembleia criou a lei e a governadora não vetou. A Justiça Federal já disse que ela não vale dentro da terra indígena."
+
+8. S14 · "Justiça mandou a Força Nacional em 48h... só foi autorizada dois meses depois" (não fica claro QUEM tinha que mandar).
+→ sugestão: "E o governo federal, dono da terra? A Justiça mandou enviar a Força Nacional em 48 horas. A autorização só saiu mais de dois meses depois."
+
+9. S16 · "que fica até dezembro" solto no meio da frase.
+→ sugestão: "Dá pra agir hoje: manda um e-mail pra Assembleia e pra governadora, enquanto ela ainda está no cargo, pedindo a revogação da lei."
+
+Se ainda passar de 2:15 depois disso: S05 e S06 viram uma frase só ("Terra indígena é placa de proibido entrar. A APA deixa ter dono e até desmatar com licença. Desenhar uma em cima da outra é trocar a placa por bem-vindo.").
+
+Nada de voz paga, MP4 ou post sem o sim dela.
+
+
+
+--- PARTE 1 · STORYBOARD ---
+STORYBOARD + SHOTLIST · A lei que abriu a porta (Parte 1) · v1
+Cor principal da parte: VERDE #3A9A4B (pauta Brasil) com SOL #F2C94C de destaque e TERRACOTA #B5482E só no fogo. Sugestão pras próximas: Parte 2 terracota, Parte 3 sol. Palco 1080x1920, texto em x 150-915 e y 268-1680. Tempos medidos na voz de rascunho (Thalita +8%, 1,1x), total 2:03.
+
+Tempo | Fala (trecho) | Fundo | Por cima | Entra na palavra | Som
+0:00-0:04 | O Pará criou uma área de proteção ambiental nova... | floresta (vídeo aéreo TEMP, desenhado) | letreiro PROTEÇÃO, pergunta "ou porta aberta?", autor TEMP, selo sol | proteção (selo), parece (pergunta) | carimbo
+0:04-0:11 | ...em cima de uma terra indígena... no mesmo contorno... invasão, estrada e fogo | floresta | mapa: contorno TI se desenha, APA cai e encaixa, 100% | terra, desenhada, contorno, invasão/estrada/fogo | carimbo + 3 pops
+0:11-0:14 | Fica comigo: o problema, quem fez e o que dá pra fazer | floresta escurecida | 3 promessas numeradas | problema, quem, fazer | tique
+0:14-0:22 | Ituna-Itatá, perto de Altamira, da União, Funai desde 2011 | floresta | mapa do Pará com zoom em Altamira, nome gigante, tags | Ituna, Altamira (zoom), União, Funai | pop
+0:22-0:32 | placa proibido entrar / APA deixa ter... / trocar por bem-vindo | floresta | placa cai; lista APA; placa vira BEM-VINDO | placa, APA, dono, cadastro, desmatamento, trocar | carimbo, tiques
+0:32-0:43 | direita e esquerda concordam... 2%... produz certinho | floresta fechada | chips direita/esquerda; 100 fazendas, 2 acendem; 2% → 62% | direita, terra, dois, maior, perde | pop
+0:43-0:52 | 30 de junho, unanimidade, 24 min, Torrinho Torres | plenário TEMP (clipe TV Alepa) | trilho da linha do tempo; data; cronômetro 0→24; chip Torrinho | Assembleia, vinte, Torrinho | tique, pop
+0:50-1:00 | faixa "toque pra ver o que aconteceu um dia depois" |  | faixa clara acima do @ | 0:50 | 
+0:52-1:00 | Hana não sancionou nem vetou; Chicão assinou | foto Hana (TJPA, CC0) com zoom lento | chip Hana; carimbo NÃO SANCIONOU / NÃO VETOU; Chicão TEMP + chip | Hana, sancionou, Chicão | pop, carimbo
+1:00-1:10 | 12/08 publicada, 200, 500, 30 km | floresta com clareiras e estradas (sobrevoo TEMP) | mapa; contador 200→+500; estradas se desenham; km 0→+30 | duzentas, quinhentas, trinta | tique
+1:10-1:20 | alertas 0 → 23; menor desde 1988 | floresta com fogo e fumaça (vídeo de queimada TEMP) | barras crescem uma de cada vez | agosto, vinte, desmatamento | pop
+1:20-1:25 | não é o pequeno produtor | clareiras escurecidas | 213 quadradinhos, 97% acendem | cadastros, médios | 
+1:25-1:32 | quem falhou? estado | clareiras escurecidas | QUEM FALHOU?; coluna ESTADO; carimbo 26/08 | falhou, estado, vale | carimbo
+1:32-1:46 | governo federal, 48h, autorização, 2 meses | tropa TEMP (Força Nacional CanalGov) | coluna GOVERNO FEDERAL com lula desenhada; 48 h riscado → 69 dias; balão MPF | governo, quarenta, precisava, autorizada | pop
+1:46-1:51 | os dois falharam, não do mesmo tamanho | fogo escurecido | ranking 60% x 40% com faixa e letra miúda | estado, federal | 
+1:51-1:57 | e-mail pra Assembleia e governadora | foto Hana 2 (TJPA, CC0) | carta; ouvidorias | e-mail, Assembleia | whoosh
+1:57-2:03 | Comenta FOGO... segue | floresta | balão FOGO; "escreve do teu jeito"; teaser Parte 2 | comenta, escreve, segue | pop
+SHOTLIST (tenho / falta / pedir / gerar)
+TENHO: voz de rascunho; 2 fotos da governadora (Wikimedia Commons, TJPA, CC0); fontes Anton, Rubik, DM Serif, JetBrains Mono.
+FALTA (TEMP na tela): clipe Torrinho Torres (TV Alepa 30/06 ou Instagram 11/08); plenário Alepa; Chicão (foto livre); sobrevoo da TI (Funai/PF/MPF); vídeo de queimada livre; tropa da Força Nacional.
+PEDIR À PRIIH: cookies do YouTube no GitHub ou Mac ligado; ok pra voz paga no final.
+GERADO EM CÓDIGO: floresta, clareiras, fogo e fumaça, mapa ilustrativo, placa, ícones, lula, gráficos, textura (grão, halftone, vinheta), trilha (pad) e efeitos.
+
+
+--- PARTE 2 · ROTEIRO ---
+ROTEIRO · v1_quem-cuida-do-fogo
+Série Desmatamento · Parte 2 · @tentandochegaratevoce (News Brasil) · ID NEWS-20261208-DESMAT-P2 Versão v1 · status: prévia pronta, aguardando a Priih · 08/12/2026 Pasta: https://drive.google.com/drive/folders/1xTjvyTVcL-llY6W8SxmK3mXMp_UTNmkl Prévia: https://claude.ai/artifact/TymaxJTF9STjEKtGLUn468 Storyboard: doc STORYBOARD na mesma pasta · Folha de cenas: folha_cenas_v1.jpg · Fonte da prévia: previa_html_quem-cuida-do-fogo_v1.zip
+COMO USAR
+Leia o pedido dela e o checklist primeiro. Revisões entram só no fim, em blocos NOTA datados. Nada acima delas é apagado.
+PEDIDO DELA (prompt da Parte 2, como foi enviado em 08/12/2026)
+O prompt inteiro está no doc "PROMPTS DA SÉRIE + RAW" (seção 3 + seção 5) na pasta da série. Pedido original bruto: aba 🎙 Original (raw), ID R-20261208-DESMAT-SERIE. Resumo fiel: fazer SÓ a Parte 2, do começo até a prévia animada, sem parar no meio. Tema "Quem vai cuidar do fogo a partir de 1º de janeiro". Gancho em afirmação, virada com as multas até 10 s, common ground, federal x estadual, final cobrando o governador eleito antes da posse, rostos com clipe antes de foto, muita imagem, gasto zero, placeholder TEMP quando faltar algo.
+CHECKLIST (20 fases · horário de Miami)
+✅ F0 Contexto · 09:25 (rundown, prompts + raw lidos; nenhuma outra parte começada na pasta)
+✅ F1 Skills · 09:28 (roteiro-storytelling, reel-pasta-roteiro-auditoria, design-system-da-marca, auditoria-dissonancia, reel-som, reel-zona-segura, capa-reel, reel-colagem-jornalistica; recados-na-tela e cards-feedback seguidos pelas regras salvas)
+✅ F2 Pasta · 09:30 (pasta, resources, ROTEIRO, TRANSCRIÇÕES) · linha na planilha: PENDENTE (ver PENDÊNCIAS)
+✅ F3 Pesquisa em pares · 09:40 (8 agentes, 4 pontos)
+✅ F4 Pessoas · 09:41
+✅ F5 Ação · 09:42 (e-mail da transição não achado: pendência)
+✅ F6 Roteiro v1 · 09:33
+✅ F7 Leitura leiga · 09:34
+✅ F8 Dissonância · 09:50 (abaixo)
+✅ F9 Storyboard + shotlist · 09:50 (doc STORYBOARD) · cor principal: verde #3A9A4B
+✅ F10 Caça de mídia · 09:39 (fotos; clipes do YouTube bloqueados → pendência)
+✅ F11 Tratamento padrão · 09:45 (PADRAO-VISUAL criado em resources da série)
+✅ F12 Design · 09:46
+✅ F13 Versão simples · 09:35 (voz Thalita; a história se sustenta)
+✅ F14 Versão bonita · 09:46
+✅ F15 Som · 09:44 (fundo calmo, pulso, sem fundo; efeitos pop, carimbo, papel)
+✅ F16 Auditoria técnica · 09:47 (paradas por card medidas; Conferido com o Card 21 (News))
+✅ F17 Recados na tela · 09:47
+✅ F18 Prévia · 09:47 (player testado tocando de verdade: play, pulo de 30 s, 1,5x, troca de fundo)
+✅ F19 ChatGPT · 09:52 (PROMPT PENDENTE ChatGPT salvo na pasta)
+✅ F20 Entrega · 09:53
+CORREÇÕES DO BRIEFING (achadas no F3)
+A posse dos governadores eleitos em 2026 é em 6 de janeiro de 2027 (EC 111/2021), não 1º de janeiro. Título e fala já usam 6 de janeiro. Fontes: Rádio Senado 05/01/2026; O Liberal 28/10/2026.
+Torrinho Torres é do Republicanos (direita) desde 2026; era Podemos em 2023 como suplente. A ligação "mesmo partido do Daniel" foi retirada. Fontes: Mongabay 10/2026, Agência Cenarium, TSE via Daily Journal.
+A vice tem multa de cerca de R$ 30 mil (garimpo), bem menor que as outras: o roteiro não diz valor na fala, só na tela.
+Novo fato forte: a Justiça aceitou a denúncia criminal do MP contra o Daniel (recebida em 02/06/2026), ou seja, ele é réu. Réu não é condenado.
+Nova ligação: o Borba foi advogado da vice no caso do garimpo (Repórter Brasil via Brasil de Fato) e integra o comitê do fogo (O Liberal 01/12).
+O FIO (3 linhas)
+Pergunta: quem vai comandar o combate ao fogo no Pará a partir de 6 de janeiro, e por que isso importa? Virada: a promessa é combater o fogo desde o primeiro minuto, mas governador, vice e secretário têm multa ou processo ambiental, e a primeira promessa sobre fiscalização foi cancelar multa. Frase final: dá pra cobrar antes da posse.
+PESQUISA (marcas: [OK 2+] [1 fonte] [NÃO CONFIRMADO])
+[OK 2+] Daniel Santos (Podemos), eleito no 1º turno em 04/10/2026 com cerca de 51%; posse 06/01/2027. Coligação Podemos, PL, DC, Novo, PRD, Solidariedade; apoiou Flávio Bolsonaro.
+[1 fonte, completa] CECOF (comitê emergencial de combate ao fogo), anunciado 01/12 no Censipam; coordenador Filippe Bastos; inclui Vinícius Borba, Bombeiros e Defesa Civil; 34 dias pra relatório dos primeiros 100 dias. Frase "desde o primeiro minuto". O Liberal 01 e 02/12/2026.
+[OK 2+ na soma] Multas: R$ 1,4 mi do Ibama (279 ha, Tomé-Açu, 2024, operação Controle Remoto, área embargada) e R$ 4,7 mi estadual e municipal (Fazenda R & M, Ipixuna do Pará, 2025). Folha via ICL 24/11/2026; Diário do Pará 17 e 18/06/2026. Hectares divergem: 699 (Folha) x 749,52 (denúncia) → na tela "cerca de 700".
+[OK 2+] MPPA (promotor Igor Dantas): fazenda passada pro nome de Kleyton Oliveira de Abreu em ago/2025, depois das fiscalizações ("laranja ambiental"); ACP pede bloqueio de até R$ 7 mi. Denúncia criminal recebida em 02/06/2026; proc. 0800436-09.2026.8.14.0111 (TJPA). Diário do Pará 17 e 18/06; DOL.
+[OK 2+] Defesa dele: tudo dentro da lei; uma autuação é anterior à compra; a outra está contestada; perseguição política.
+[OK 2+] Ellayne D'Almeida (PL), vice eleita: autuada pelo Ibama em 2024 (operação Xapiri Remoto), R$ 29,8 mil, garimpo de ouro sem licença em 13,61 ha em Itaituba, área embargada. Nega relação. ICL/Folha 24/11; Brasil de Fato/Repórter Brasil 26/08.
+[1 fonte] O advogado dela no caso foi Vinícius Borba (Brasil de Fato/Repórter Brasil 26/08).
+[OK 2+] Vinícius Domingues Borba anunciado pra Semas em 09/10/2026, em Altamira; "advogado do agro", presidente da APRIA. O Liberal 09/10; ((o))eco 09/10.
+[1 fonte] Indiciado pela PF (relatório de 06/08/2026) por incitação ao crime, difamação de servidores e embaraço à fiscalização, ligado à operação Eraha Tapiro (retirada de gado da TI Ituna-Itatá, 2023). Multa do Ibama de R$ 3,47 mi (2021, 346,47 ha, APA Triunfo do Xingu, embargo suspenso pela Justiça). Nega; vai deixar a advocacia. Diário do Pará 23/10 citando Repórter Brasil. Matéria original da Repórter Brasil não foi aberta.
+[OK 2+] Promessa de "acabar com as multas da Operação Curupira", dita em 09/10 no anúncio do Borba. ((o))eco 09/10; Diário do Pará 23/10. Curupira = operação estadual desde fev/2023 (Segup e Semas).
+[OK 2+] Competência: LC 140/2011 (União licencia e fiscaliza terra indígena e unidade federal; estado o resto; todos podem fiscalizar). [NÃO CONFIRMADO] divisão exata Semas x Bombeiros x PM no Pará.
+PESSOAS NO VÍDEO
+Pessoa | Cargo | Partido · ideologia | Quem elegeu/indicou | Histórico no tema | O que diz em defesa
+Daniel Santos | governador eleito (posse 06/01/2027) | Podemos · centro-direita | eleito no 1º turno; apoiou Flávio Bolsonaro | multas Ibama + Semas; réu em Ipixuna | tudo legal, multa anterior à compra, perseguição política
+Ellayne D'Almeida | vice eleita | PL · direita (bolsonarista: sinalizado) | chapa do Daniel | autuação Ibama por garimpo | não tem relação com a autuação
+Vinícius Borba | secretário de meio ambiente escolhido | sem partido · "advogado do agro" | indicado pelo Daniel | indiciado PF; multa Ibama 2021 | nega incitação; nomeação não é carta branca
+Torrinho Torres (só citado) | deputado estadual | Republicanos · direita | eleito | autor da lei da APA (Parte 1) | não aparece nesta parte
+AÇÃO
+Comentar nas redes oficiais do governador eleito (Instagram doutordanielsantos, segundo crédito de foto do O Liberal; conferir antes de publicar).
+Comenta FOGO → cartinha pronta pelo ManyChat (palavra ainda não criada).
+E-mail da equipe de transição: NÃO CONFIRMADO (coordenador Ed Wilson Dias e Silva). Cartinha (curta, pra copiar ou reescrever): "Governador eleito, o fogo no Pará não espera. Peço que o senhor se comprometa em público a manter as multas por desmatamento e a fiscalização do estado, incluindo a Operação Curupira, e que reveja a escolha do secretário de meio ambiente. Obrigado."
+ROTEIRO v1 (narração · o que aparece)
+Ver STORYBOARD (cena a cena com tempos). Narração completa: O novo governador do Pará prometeu combater o fogo desde o primeiro minuto, e antes mesmo da posse já criou um comitê do fogo. Ponto pra ele. Só que ele mesmo tem mais de seis milhões de reais em multas por desmatamento, e não é o único da equipe. Fica comigo que eu te mostro a ficha de quem vai cuidar do fogo e o que dá pra fazer antes da posse, no dia seis de janeiro. Uma coisa que direita e esquerda concordam: ninguém chama quem levou multa de trânsito pra decidir quais multas vão ser canceladas. E aqui isso pesa, porque fora das terras indígenas e das reservas federais, quem fiscaliza e apaga o fogo é o estado. Começando pelo Daniel Santos, do Podemos. Segundo a Folha, o Ibama multou ele em cerca de um milhão e meio em Tomé-Açu, e o estado e a prefeitura, em quase cinco milhões por outra fazenda. Nessa, o Ministério Público diz que a terra foi passada pro nome de um laranja depois da fiscalização, e a Justiça aceitou a denúncia. Ele diz que tudo é dentro da lei e que é perseguição política. A vice, Ellayne D'Almeida, do PL, foi multada pelo Ibama por garimpo sem licença em Itaituba, e diz que não tem relação com isso. E o secretário de meio ambiente escolhido, Vinícius Borba, o advogado do agro, foi indiciado pela Polícia Federal por atrapalhar a fiscalização na Ituna-Itatá, a terra da parte um. Ele ainda tem uma multa de cerca de três milhões e meio por desmatar no Xingu. Indiciado não é condenado, e ele nega. Agora junta os pontos: o Borba foi advogado da vice no caso do garimpo, tá no comitê do fogo, e o governador disse que a missão dele é acabar com as multas da Operação Curupira, a fiscalização do próprio estado. Ninguém aqui foi condenado, mas pesa: quem vai comandar o combate ao fogo tem multa ou processo por destruir floresta, e a primeira promessa sobre fiscalização foi cancelar multa. Um comitê não equilibra isso. Dá pra cobrar antes do dia seis: comenta nas redes do governador eleito pedindo que ele mantenha as multas e a fiscalização. Tem gente pedindo também que ele reveja a escolha do secretário. Comenta FOGO que eu te mando a cartinha pronta, ou escreve com as suas palavras. Pra ajudar a aumentar o engajamento, copia o link, curte, reposta aqui e nos stories, e segue a página pra não perder o próximo.
+SEMENTINHAS
+Card 3: os 3 rostos entram juntos ("não é o único da equipe") · tela.
+Card 6: Lei Complementar 140 na linha de fonte · tela.
+Card 8: número do processo e "réu não é condenado" · fonte.
+Card 11: embargo suspenso pela Justiça · tela.
+Card 12: Borba advogado da vice + está no comitê do fogo · fala e mapa.
+LEITURA LEIGA (F7)
+"laranja" ganhou imagem (laranja desenhada + aspas "laranja ambiental").
+"indiciado" explicado na hora: "não é condenado".
+"Operação Curupira" explicada: "a fiscalização do próprio estado".
+Analogia simples no common ground: multa de trânsito.
+AUDITORIA DE DISSONÂNCIA · 08/12/2026
+Intro pro ChatGPT: Isto é uma auditoria de dissonância cognitiva do roteiro desta pasta. Listamos as objeções prováveis de quem o conteúdo contraria (agro e bolsonaristas, e uma rodada curta da esquerda). Diga se alguma objeção está certa, aponte as que esquecemos e confira nossas respostas. Só fatos. Resumo: 1) "é perseguição de jornal de esquerda / do Barbalho" (alta); 2) "multa não é crime, todo produtor tem" (alta); 3) "e o governo federal que deixou queimar?" (alta). Nenhuma muda o roteiro; 3 vira resposta pronta e é coberta pela Parte 3.
+
+Trecho | Como vão ler | Tipo | Chance | É verdade? | O que fazer
+multas do Daniel | "Diário do Pará é dos Barbalho, perseguição" | 3 | alta | o dado vem também da Folha e do processo no TJPA | fonte na tela já mostra Folha + TJPA
+réu | "réu não é culpado" | 7 | alta | certo | já dito: "réu não é condenado" na fonte e "ninguém foi condenado" na fala
+todo produtor tem multa | "o Ibama multa todo mundo" | 8 | alta | o ponto não é ter multa, é quem vai fiscalizar | resposta pronta + common ground
+Curupira | "multas injustas contra pequeno produtor" | 7 | média | não achamos fonte com essa justificativa | não prevenir (não entregar argumento)
+federal x estadual | "e o governo federal?" | 1 | alta | União cuida de terra indígena e reserva federal; Parte 3 trata | resposta pronta
+vice | "multa de 30 mil é nada" | 9 | média | é pequena; não falamos valor na fala | valor fica na tela, honesto
+Rodada da esquerda: "faltou falar que ele apoiou Flávio Bolsonaro" (fica pra legenda se ela quiser); "faltou a Hana (MDB)" → Parte 3. |  |  |  |  | 
+Respostas prontas: |  |  |  |  | 
+
+Ter multa não faz ninguém criminoso. O ponto é outro: quem vai decidir sobre a fiscalização não deveria ter interesse direto nela. Isso vale pra qualquer governo.
+O governo federal cuida das terras indígenas e das reservas federais. O resto é com o estado. A gente fala disso na parte 3.
+PENDÊNCIAS
+Card 9: fundo TEMP de garimpo desenhado (trocar por foto real de Itaituba; grátis Repórter Brasil/Ibama, ou IA paga só com ok).
+Clipes de vídeo das 3 pessoas: YouTube bloqueou na nuvem; precisa do Mac dela (Safari) ou outra fonte.
+Conferir identidade do Borba na foto do ((o))eco (homem da direita).
+E-mail da transição não achado; palavra FOGO no ManyChat a criar; @ oficial do governador a confirmar.
+Linha na planilha News Content Control não criada nesta rodada (sem acesso de escrita confirmado); fazer na próxima.
+Duração 2:07 (alvo até 2 min). Card 5 pode sair.
+Voz final ElevenLabs, MP4 e post só com o sim dela.
+NOTAS
+NOTA | 2026-12-08 | 09h53 Miami | Claude: v1 criada do zero seguindo o prompt da Parte 2. Correções do briefing listadas acima.
+
+NOTE — 2026-12-09 (v3 e v4)
+v3: frase de motivo pra ficar ("Fica aqui que no fim eu te mostro como você pode cobrar isso antes da posse"), escala em todo número de área, explicação de Ministério Público, laranja, indiciado e réu; na voz nunca "União".
+Conselho (rota B, GitHub conselho.yml, modelo gpt-6-sol, custo de centavos): REJECT com achados. Adotado na v4: escalas corrigidas pela conta de 1 campo = cerca de 0,7 hectare (quase 1.400, uns 390, uns 20, quase 500 campos); estado não é o único que fiscaliza (com governo federal e prefeituras); "governo do estado e a prefeitura" na multa de Ipixuna; defesa do Borba na multa (diz que não tem ligação com o terreno; Ibama diz que a cobrança só está suspensa) e sobre a Curupira (rever caso a caso pequenos produtores, não perdão geral); "desmatar ou garimpar" no lugar de "destruir floresta"; pedido de ação fala em fiscalização e multas DO ESTADO.
+Descartado: CTA padrão visto como "engajamento artificial" (é a frase padrão dela); analogia da multa de trânsito (parte aprovada, mantida).
+Pendente: frase de motivo cai em 1:12 (o bloco do Daniel cresceu); clipes de vídeo de Daniel, Ellayne e Borba e foto real de garimpo (YouTube bloqueado na nuvem e no GitHub; pasta do Mac não liberada).
+Arquivos na pasta: previa_html_quem-cuida-do-fogo_v4.zip, folha_cenas_v4.jpg, PACKET_desmat-p2.txt, CLAUDE_BLIND_desmat-p2.md, CONSELHO_resposta_desmat-p2.md.
+
+---- RESPOSTA CRUA DO CONSELHO ----
+MODELO: gpt-6-sol | busca na web: True | uso: {"input_tokens": 62695, "input_tokens_details": {"cache_write_tokens": 6174, "cache_write_tokens_details": {"ttl_12h_tokens": 0, "ttl_30m_tokens": 6174}, "cached_tokens": 0}, "output_tokens": 4167, "output_tokens_details": {"reasoning_tokens": 1782}, "total_tokens": 66862}
+
+1. **VEREDITO: REJECT — não pode ir para a prévia final.** Há comparações de área erradas, uma competência pública descrita de modo excessivamente exclusivo e entregas pedidas que não estão demonstradas. Este é um parecer sobre o roteiro fornecido, não uma auditoria dos arquivos ou do vídeo montado.
+
+2. **GAP CHECK — pedidos que sumiram.** A frase 12 promete mostrar como cobrar, mas não traz o convite pedido — “fica aqui que eu te mostro como você pode ajudar”. Sem vídeo ou marcação de tempo, também não dá para confirmar que ela esteja perto de **1:00**. Não foram fornecidos foto, vídeo, pasta, montagem nem roteiros dos outros vídeos: portanto, não é possível atestar a substituição do *placeholder*, a auditoria de dissonância, a auditoria de pasta e roteiro ou a aplicação das correções à série. Nas buscas, não identifiquei um clipe **verificado da fala específica** de Daniel que pudesse ser aprovado como imagem dele falando; reportagem com foto ou relato não substitui essa checagem. ([oliberal.com](https://www.oliberal.com/politica/daniel-santos-anuncia-comite-emergencial-para-combater-incendios-no-para-1.1200145?utm_source=openai))
+
+3. **FATOS — frase 3: escala errada.** As duas áreas noticiadas somam **978 hectares**, mas aproximadamente **1.370 campos de futebol**, não “uns mil”, usando a mesma equivalência da reportagem. “Mais de seis milhões de reais” está compatível com os **R$ 6,1 milhões em autuações**; o ajuste necessário é a comparação de área e a atribuição clara de que se trata de autuações, não de culpa definitivamente estabelecida. Fonte: [Folha, 24/11/2026](https://www1.folha.uol.com.br/ambiente/2026/11/governador-eleito-do-para-tem-multas-por-desmatamento-e-vice-foi-autuada-por-garimpo.shtml). ([www1.folha.uol.com.br](https://www1.folha.uol.com.br/ambiente/2026/11/governador-eleito-do-para-tem-multas-por-desmatamento-e-vice-foi-autuada-por-garimpo.shtml))
+
+4. **FATOS — frases 7, 9 e 23: esferas de governo confundidas.** Fora de terras indígenas e unidades federais, **não é só o estado** que fiscaliza; há atribuições compartilhadas, inclusive atuação federal e municipal. A própria frase 9 relata uma multa do **Ibama** em imóvel fora dessas áreas. Na chamada para ação, “mantenha as multas” também precisa distinguir as multas **estaduais** das do Ibama: o futuro governador não decide sozinho sobre estas. Correção: delimitar o poder da gestão estadual sem apresentar a fiscalização como exclusiva. Fontes: [LC 140/2011, arts. 17 e seguintes](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm); [entendimento do STJ sobre fiscalização compartilhada](https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=28%2F04%2F2026&num_registro=202501300202); [Folha](https://www1.folha.uol.com.br/ambiente/2026/11/governador-eleito-do-para-tem-multas-por-desmatamento-e-vice-foi-autuada-por-garimpo.shtml). ([planalto.gov.br](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm?utm_source=openai))
+
+5. **FATOS — frases 13 e 15: duas escalas erradas.** Os **13,61 hectares** atribuídos à autuação da vice equivalem a cerca de **19 campos**, não 14. Os **346,7 hectares** da autuação de Borba equivalem a cerca de **484 campos**, não 350. Arredondar os números falados é adequado; trocar sua ordem de grandeza visual, não. Fontes: [Folha — vice](https://www1.folha.uol.com.br/ambiente/2026/11/governador-eleito-do-para-tem-multas-por-desmatamento-e-vice-foi-autuada-por-garimpo.shtml); [Folha — Borba](https://www1.folha.uol.com.br/ambiente/2026/10/futuro-secretario-de-meio-ambiente-do-para-recebeu-multa-de-r-34-milhoes-por-desmatamento.shtml). ([www1.folha.uol.com.br](https://www1.folha.uol.com.br/ambiente/2026/11/governador-eleito-do-para-tem-multas-por-desmatamento-e-vice-foi-autuada-por-garimpo.shtml))
+
+6. **EQUILÍBRIO — frases 14–16 e 18–20: defesas insuficientes e conclusão forte demais.** “Ele nega” não mostra a defesa de Borba na multa maior: ele afirma **não ter vínculo com o terreno** e diz que a autuação foi anulada; o **Ibama contesta essa conclusão**, informando que a cobrança foi suspensa, mas os processos continuam. Sobre as multas da Curupira, Borba diz que a proposta é uma **revisão individual de pequenas propriedades**, sem anistia geral. Isso não apaga a tensão apontada pelo roteiro, mas precisa aparecer para cumprir a regra de mostrar a defesa sem criar empate falso. Também é impreciso dizer, na frase 20, que todos têm multa ou processo “por destruir floresta”: a autuação descrita para a vice é **por garimpo sem licença**. Fontes: [Folha — situação da autuação e defesas](https://www1.folha.uol.com.br/ambiente/2026/10/futuro-secretario-de-meio-ambiente-do-para-recebeu-multa-de-r-34-milhoes-por-desmatamento.shtml); [Repórter Brasil — indiciamento e defesa](https://reporterbrasil.org.br/2026/10/pf-indiciou-futuro-secretario-meio-ambiente-para-obstruir-fiscalizacao-ambiental/); [Folha — vice](https://www1.folha.uol.com.br/ambiente/2026/11/governador-eleito-do-para-tem-multas-por-desmatamento-e-vice-foi-autuada-por-garimpo.shtml). ([www1.folha.uol.com.br](https://www1.folha.uol.com.br/ambiente/2026/10/futuro-secretario-de-meio-ambiente-do-para-recebeu-multa-de-r-34-milhoes-por-desmatamento.shtml))
+
+7. **EQUILÍBRIO E CLAREZA — frases 6, 10, 18 e 20.** A analogia da multa de trânsito sugere que uma autuação prova culpa e impede automaticamente alguém de decidir; não é uma regra demonstrada. Há, porém, uma questão **concreta** mais forte: a reportagem apurou que Borba chefiará um órgão que julga recursos de autuados que já representou, **com obrigação de se declarar impedido nesses casos**. Na frase 10, a acusação de “laranja” tem dono, mas convém não fundir a acusação sobre a transferência da fazenda com a denúncia criminal recebida como se fossem uma única decisão judicial. Na frase 18, a fala de Daniel tem atribuição, mas falta a **fonte audiovisual identificada na peça**; “acabar com as multas” não deve virar, sem ressalva, afirmação de que multas já foram canceladas. Fontes: [Repórter Brasil — recursos e impedimento](https://reporterbrasil.org.br/2026/10/futuro-secretario-meio-ambiente-para-advogou-multados-pela-pasta/); [Diário do Pará — processos distintos](https://diariodopara.com.br/para/daniel-santos-vira-reu-por-devastar-area-equivalente-a-mais-de-700-campos-de-futebol-e-pode-pegar-prisao/); [((o))eco — anúncio](https://oeco.org.br/sendy/w/ycmOozS0892jmPlew9i5h22w/Ymobs5HlYfJUusHZbcb3GQ/A0KftG5QjU1gQZ5qs3epRw). ([reporterbrasil.org.br](https://reporterbrasil.org.br/2026/10/futuro-secretario-meio-ambiente-para-advogou-multados-pela-pasta/))
+
+8. **CLAREZA — frases 9–10, 14, 18 e 25.** “Estado” na frase 9 pode soar como o território, não a **secretaria do governo estadual**; “prefeitura”, “réu”, “indiciado”, “comitê” e “Operação Curupira” ainda exigem explicação simples ou apoio visual identificado. A frase 25 pressupõe que exista uma “cartinha pronta” e um modo funcional de enviá-la, entregas que não constam do material. O acerto de evitar “União” na voz foi preservado; a divisão entre governo federal e estadual, não inteiramente. A posse em **6 de janeiro de 2027** está correta. Fonte: [Constituição do Pará, art. 129](https://www2.senado.leg.br/bdsf/bitstream/handle/id/243099/Constituicao_Estado_PA.pdf?isAllowed=y&sequence=7). ([www2.senado.leg.br](https://www2.senado.leg.br/bdsf/bitstream/handle/id/243099/Constituicao_Estado_PA.pdf?isAllowed=y&sequence=7&utm_source=openai#page=34))
+
+9. **ALCANCE — frases 25–26.** Não há base para afirmar que palavras isoladas como “multa”, “garimpo” ou “desmatamento” cortem automaticamente o alcance. O risco identificável é **“comenta FOGO” somado à sequência “copia, curte, reposta, segue”**, que pode parecer pedido de engajamento artificial. Além disso, o assunto é político e as recomendações são personalizadas; não há garantia de alcance obtida trocando palavras. Reduzir a lista de pedidos sem esconder os fatos. Fonte: [Meta — diretrizes de recomendação e *engagement bait*](https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/); [Meta — conteúdo político](https://about.fb.com/br/news/2025/01/mais-expressao-e-menos-erros/). ([about.fb.com](https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/?utm_source=openai))
+
+10. **CRITÉRIO DE ACEITE.** Liberar a prévia final **somente depois** de corrigir as três comparações de área; separar competências estadual e federal; incluir as defesas materiais e conferir a formulação das acusações; identificar e conferir a imagem/vídeo da fala; verificar o tempo real da frase de retenção; e apresentar evidência das duas auditorias e da revisão dos outros vídeos. Como esses arquivos não foram fornecidos, **não declaro essas auditorias concluídas**.
+
+
+--- LOG DE TENTATIVAS ---
+
+
+
+NOTE — 2026-12-09 · revisão de clareza (sugestões, nada aplicado ainda)
+
+Pedido dela: deixar mais fácil de entender sem aumentar o vídeo; cortar o que confunde. Base: narração v1 + mudanças da v4.
+
+PROBLEMA PRINCIPAL: o bloco do Daniel tem informação demais em sequência (duas multas, três órgãos, laranja, denúncia), e por isso a frase de "fica aqui" caiu em 1:12. Simplificar esse bloco resolve as duas coisas.
+
+1. Bloco do Daniel · hoje: "Segundo a Folha, o Ibama multou ele em cerca de um milhão e meio em Tomé-Açu, e o estado e a prefeitura, em quase cinco milhões por outra fazenda. Nessa, o Ministério Público diz que a terra foi passada pro nome de um laranja depois da fiscalização, e a Justiça aceitou a denúncia."
+→ sugestão: "Segundo a Folha, ele tem duas multas por desmatamento: uma do Ibama, de um milhão e meio, e outra do governo do estado e da prefeitura, de quase cinco milhões. Numa dessas fazendas, o Ministério Público diz que ele passou a terra pro nome de outra pessoa depois da fiscalização. Por isso ele virou réu, o que ainda não é condenação." (cidades só na tela)
+
+2. Analogia da multa de trânsito · fica, mas mais direta:
+→ "Uma coisa em que direita e esquerda concordam: ninguém põe quem tem multa pra decidir quais multas vão ser perdoadas."
+
+3. Borba · hoje há três ligações numa frase só ("foi advogado da vice, tá no comitê do fogo, e o governador disse que a missão dele é acabar com as multas da Operação Curupira"). Separar em duas:
+→ "Agora junta os pontos. O Borba foi advogado da vice no caso do garimpo e agora está no comitê do fogo. E o governador disse que uma missão dele é acabar com as multas da Operação Curupira, a fiscalização do próprio governo do estado."
+
+4. Multa de 3,5 mi do Borba · é a terceira multa seguida e embaralha com as do Daniel. Sugestão: tirar da voz e deixar só na tela (corta ~6 s e ajuda a frase de "fica aqui" voltar pra perto de 1:00).
+
+5. Fechamento · "Um comitê não equilibra isso." é abstrato.
+→ "Criar um comitê do fogo não resolve esse conflito."
+
+6. Conclusão · "quem vai comandar o combate ao fogo tem multa ou processo por desmatar ou garimpar" está ok (v4). Manter.
+
+7. CTA · "Tem gente pedindo também que ele reveja a escolha do secretário" pode sair da voz (fica na cartinha). Corta ~3 s.
+
+Resultado esperado: ~10 a 15 s a menos e o "fica aqui" perto de 1:00.
+
+Nada de voz paga, MP4 ou post sem o sim dela.
+
+
+
+--- PARTE 2 · STORYBOARD ---
+STORYBOARD · v1_quem-cuida-do-fogo
+Série Desmatamento Parte 2 · v1 · 08/12/2026 · cor principal verde #3A9A4B (Partes 1 e 3: usar amarelo-sol e terracota, não verde) Tempos medidos na voz grátis Thalita (+8%), duração 2:07.
+
+# | Tempo (s) | Fala | Tela | Efeito | Ferramenta | Som | Recurso
+1 | 0.0 a 4.0 | O novo governador do Pará prometeu combater o fogo desde o primeiro minuto, | Foto Daniel no Censipam (mapa de focos atrás), Ken Burns · título cartaz "COMBATER O FOGO / DESDE O 1º MINUTO" · chip Daniel | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+2 | 4.0 a 8.2 | e antes mesmo da posse já criou um comitê do fogo. Ponto pra ele. | Mesma foto afastando · vidro "Comitê do fogo, 34 dias" · carimbo verde PONTO PRA ELE (na palavra "Ponto") | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+3 | 8.2 a 13.9 | Só que ele mesmo tem mais de seis milhões de reais em multas por desmatamento, e não é o único da equipe. | Aérea de desmate com fumaça · R$ 6,1 milhões contando ("seis") · frase · trio de rostos entra em "e não é o único" | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+4 | 13.9 a 20.0 | Fica comigo que eu te mostro a ficha de quem vai cuidar do fogo e o que dá pra fazer antes da posse, no dia seis de janeiro. | Tela de descanso verde · FICA COMIGO · 3 itens com ícone desenhado entrando em "ficha", "dá pra fazer", "dia seis" | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+5 | 20.0 a 27.0 | Uma coisa que direita e esquerda concordam: ninguém chama quem levou multa de trânsito pra decidir quais multas vão ser canceladas. | Papel · chips Direita/Esquerda nas palavras · ícone de multa · "decide quais multas vão ser canceladas?" · X vermelho | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+6 | 27.0 a 33.9 | E aqui isso pesa, porque fora das terras indígenas e das reservas federais, quem fiscaliza e apaga o fogo é o estado. | Foto brigadistas · vidro UNIÃO (terra indígena, reservas) e ESTADO (fiscaliza e apaga) · "o secretário estadual importa" | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+7 | 33.9 a 45.1 | Começando pelo Daniel Santos, do Podemos. Segundo a Folha, o Ibama multou ele em cerca de um milhão e meio em Tomé-Açu, e o estado e a prefeitura, em quase cinco milhões por outra fazenda. | Aérea desmate · recorte Daniel + chip · cartão Ibama R$ 1,4 mi (Ibama) · cartão estado+prefeitura R$ 4,7 mi | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+8 | 45.1 a 55.8 | Nessa, o Ministério Público diz que a terra foi passada pro nome de um laranja depois da fiscalização, e a Justiça aceitou a denúncia. Ele diz que tudo é dentro da lei e que é perseguição política. | Papel · documento MP-PA · laranja desenhada "laranja ambiental" · carimbo JUSTIÇA ACEITOU A DENÚNCIA · vidro "o que ele diz" | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+9 | 55.8 a 63.7 | A vice, Ellayne D'Almeida, do PL, foi multada pelo Ibama por garimpo sem licença em Itaituba, e diz que não tem relação com isso. | Fundo TEMP garimpo · recorte Ellayne + chip PL · cartão Ibama Itaituba garimpo sem licença · "o que ela diz" | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | falta: garimpo real (TEMP)
+10 | 63.7 a 73.9 | E o secretário de meio ambiente escolhido, Vinícius Borba, o advogado do agro, foi indiciado pela Polícia Federal por atrapalhar a fiscalização na Ituna-Itatá, a terra da parte um. | Foto fogo · recorte Borba + chip · carimbo INDICIADO PELA PF · cartão do porquê · etiqueta LEMBRA? PARTE 1 | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+11 | 73.9 a 81.1 | Ele ainda tem uma multa de cerca de três milhões e meio por desmatar no Xingu. Indiciado não é condenado, e ele nega. | Aérea desmate · Borba pequeno · cartão Ibama 2021 R$ 3,5 mi · "Indiciado não é condenado, e ele nega" | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+12 | 81.1 a 92.9 | Agora junta os pontos: o Borba foi advogado da vice no caso do garimpo, tá no comitê do fogo, e o governador disse que a missão dele é acabar com as multas da Operação Curupira, a fiscalização do próprio estado. | Papel · mapa de ligação: Daniel, Ellayne, Borba, Comitê do fogo, Operação Curupira; linhas entram nas palavras | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+13 | 92.9 a 104.6 | Ninguém aqui foi condenado, mas pesa: quem vai comandar o combate ao fogo tem multa ou processo por destruir floresta, e a primeira promessa sobre fiscalização foi cancelar multa. Um comitê não equilibra isso. | Foto fogo · "Ninguém aqui foi condenado" · MAS PESA · balança inclina · vidro "1ª promessa: cancelar multa" · carimbo | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+14 | 104.6 a 118.9 | Dá pra cobrar antes do dia seis: comenta nas redes do governador eleito pedindo que ele mantenha as multas e a fiscalização. Tem gente pedindo também que ele reveja a escolha do secretário. Comenta FOGO que eu te mando a cartinha pronta, ou escreve com as suas palavras. | Tela verde · COBRE ANTES DE 6/1 · 3 ações com ícone · Comenta FOGO | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+15 | 118.9 a 127.0 | Pra ajudar a aumentar o engajamento, copia o link, curte, reposta aqui e nos stories, e segue a página pra não perder o próximo. | Aérea desmate · CTA com 4 ícones (link, curte, reposta, segue) · @ no pé | entrada por palavra (data-at), Ken Burns no fundo | HTML/Playwright | pop nas entradas, carimbo nos slams, papel nos cartões; fundo calmo/pulso | tenho
+SHOTLIST
+Item | Status
+Foto Daniel no Censipam (O Liberal 01/12) | tenho
+Recortes: Daniel (Diário do Pará), Ellayne (O Liberal), Borba (((o))eco) | tenho · conferir Borba
+Aéreas de desmate/fumaça (Amazônia Real, CC BY 2.0) | tenho
+Brigadistas (Ibama, CC BY-SA 2.0) | tenho
+Clipe do Daniel falando (YouTube o77EJZGr4V8, G1oBtmfn9fg) | falta · YouTube pediu cookies · pedir Mac/Safari
+Clipe do Borba (Instagram dele) | falta · baixar pelo fluxo baixar-reel-instagram
+Clipe/foto da Ellayne em ato público | falta
+Foto de garimpo em Itaituba | falta · TEMP desenhado
+Fotos de satélite das fazendas embargadas (antes e depois) | falta · ideia pra v2
+Voz final ElevenLabs | só com aprovação
+Música | sintetizada (calma e pulso); trocar por faixa livre se ela quiser
+
+
+
+--- PARTE 3 · ROTEIRO ---
+ROTEIRO · Parte 3 · "O Pará recusou ajuda?" · v1
+Série Desmatamento (dez/2026) · @tentandochegaratevoce · News Brasil · formato placar de checagem + quem tem culpa + linha do tempo curta Pasta: https://drive.google.com/drive/folders/1uKXgzN47jzk0cPpYGq-u9IDHquK4Cmmp RUNDOWN: https://docs.google.com/document/d/1YvMk3HrOGnYOE_S4fF1WgCmlNcubsFvltDo3ecuQ05o/edit Status: v1 em prévia (voz grátis Thalita, clipes TEMP onde faltou). Nada de MP4, voz paga ou post sem o sim dela. Cor principal da parte: VERMELHO QUEIMADO #C8442B (Parte 1 e 2 ficam com verde e amarelo).
+PEDIDO DELA (topo, cópia fiel do prompt da Parte 3)
+PARTE 3 da Série Desmatamento. Faça SÓ esta parte, do começo até a prévia animada, sem parar no meio. TEMA: checagem "O Pará recusou ajuda?". Veredito previsto: MEIO TERMO (confirmar). Estrutura até 2 min: gancho com a frase do outro lado em afirmação ("O Pará não quer ajuda de ninguém."); promessa até 10 s; common ground (casa do vizinho, partido do bombeiro); placar ponto a ponto com peso (o atraso do helicóptero foi estadual), "Provavelmente" só na tela; gráfico de culpa estado x União explicando como ler; final com e-mail pra Segup e governadora pedindo protocolo público de apoio às operações federais até o fim da seca + 193 + Ibama Linha Verde 0800 061 8080 + CTA padrão. Rostos: Hana Ghassan (chapéu, original no YouTube), quem assinou o ofício, Serafim Corrêa, Flávio Dino. Imagens: helicópteros do Ibama, brigadistas, fumaça em Santarém e Manaus, ofício e decreto na tela. Não repetir: recorde de focos (só Almeirim 2ª cidade em novembro), governador eleito (Parte 2), lei da APA (Parte 1). Referência R1 só fatos, nunca mostrar a criadora nem copiar o helicóptero de brinquedo. RAW completo: aba 🎙 Original (raw), ID R-20261208-DESMAT-SERIE + doc PROMPTS DA SÉRIE + RAW na pasta da série.
+CHECKLIST (20 fases, horário de Miami)
+✅ F0 Contexto (09:15): RUNDOWN e PROMPTS+RAW lidos; transcrição R1 lida; pasta da série sem outra parte começada (sem duplicar). Aba raw da planilha Equipe não aberta neste chat (o RAW está espelhado no doc PROMPTS).
+✅ F1 Skills (09:20): reel-placar-checagem, roteiro-storytelling, quem-tem-culpa carregadas; regras de reel-som, zona segura, recados, cards-feedback, capa, dissonância e design aplicadas a partir da memória das regras dela (skills não recarregadas uma por uma pra poupar contexto: PENDÊNCIA leve).
+✅ F2 Pasta (09:35): v1_para-recusou-ajuda criada com resources/, ROTEIRO e TRANSCRIÇÕES. Linha na News Content Control: ver PENDÊNCIAS.
+✅ F3 Pesquisa (09:30): feita em série por mim (sem 2 agentes por ponto, pra não gastar). Fontes de 2 lados (Agência Pará / PGE-PA e governo do AM / imprensa).
+✅ F4 Pessoas · ✅ F5 Ação · ✅ F6 Roteiro · ✅ F7 Leigo · ✅ F8 Dissonância (09:40)
+✅ F9 Storyboard + shotlist (09:45, abaixo e no doc STORYBOARD)
+F10 a F20: marcados no fim deste doc conforme fecham.
+GARIMPO (referência R1 + imprensa)
+Fonte | Lado | Afirmação mais forte | O que só ela trouxe | O que errou/faltou
+R1 (criadora, só fato) | crítica ao governo do PA | PM negou espaço pro helicóptero e no dia seguinte veio a emergência | "nove dias" pra liberar; Almeirim 2ª em focos | Não mostra a ajuda federal aceita nem o argumento do estado; "nove dias" sem fonte
+Serafim Corrêa (vice-gov AM) | AM x PA | "O Pará não quer ajuda nem do governo federal, não quer ajuda de ninguém" | ofícios de 01/07 e 10/11 | Generaliza; PA aceitou brigadistas federais e bombeiros do AM
+Governo do PA / PGE-PA | defesa | não recusou; julho foi por tiro numa operação e falta de efetivo; pedido do ICMBio era fiscalização, não fogo; espaço liberado depois | parecer dos Bombeiros nº 10/2026 de 12/11 | Não explica por que o ofício de 10/11 negou sem motivo, com o estado em alerta desde agosto
+Ranking do povo: 1) recusou ou não? 2) por que negar o helicóptero e decretar emergência no dia seguinte? 3) e o governo federal, fez o quê? 4) "só ajudou depois do decreto?" 5) quem pesa mais. |  |  |  | 
+PESQUISA (F3) · marcação
+[OK 2+] 01/07: ofício nº 334/2026 da Segup suspende apoio policial às missões do ICMBio "até ulterior deliberação" (O Liberal 04/12; Cenarium; Radar Amazônico). Estado: depois de disparo de arma numa operação com agente estadual (nota Agência Pará 01/12); PGE-PA ao STF: falta de efetivo e recursos, e o pedido era fiscalização, não combate ao fogo.
+[OK 2+] 24/08: Decreto 5.606/2026, alerta climático preventivo pelo El Niño, 180 dias (O Liberal).
+[OK 2+] 10/11: ofício nº 3605/2026 da Segup nega espaço da PM pra pernoite de caminhões de querosene e pouso, decolagem, abastecimento e pernoite de helicópteros do Ibama em Oriximiná, Alenquer, Monte Alegre e Almeirim, operação de 4 a 30/11; "parecer desfavorável", sem motivo (O Liberal; Radar Amazônico; SpaceMoney).
+[1 fonte] Ofício de 03/11: só no rundown/R1. Fora da fala.
+[OK 2+] 11/11: Decreto 5.767, emergência ambiental e climática, 120 dias, assinado por Hana Ghassan (O Liberal; NC News; A Crítica). 13/11: emergência nível II, 180 dias (NC News; A Crítica).
+[OK 1 fonte forte] Liberação: PM reviu depois do Parecer Técnico nº 10/2026 dos Bombeiros, de 12/11 (Cenarium, citando a peça da PGE-PA). Data exata da liberação: [NÃO CONFIRMADO]. "9 dias" da R1: [NÃO CONFIRMADO] → fala usa "operação era pra começar dia 4; liberado só depois do parecer de 12/11". Governo do PA disse em 01/12 que a estrutura "foi disponibilizada, embora ainda não tenha sido utilizada" (O Liberal 04/12).
+[OK 2+] 15/11: União reconhece emergência em 61 cidades do PA (Agência Gov; O Liberal).
+[OK 2+] 29/11 (domingo, não 30/11): coletiva de Serafim Corrêa no CICC Manaus, fala literal "O Pará não quer ajuda nem do governo federal, ele não quer ajuda de ninguém" (Radar Amazônico; Na Hora Online; O Cafezinho via g1).
+[OK 2+] 30/11: Dino (STF) fala em "omissão grave", dá 48 h ao PA, multa diária de R$ 100 mil; manda a União reforçar em 5 dias; Amazonas recebe 5 dias pra ligar alertas de ar à saúde (ICL; Congresso em Foco; Perfil; SBT).
+[OK 2+] 01-02/12: PA nega ter recusado ajuda; ao STF cita 258 autuações, R$ 50,1 mi em multas, 10,7 mil ha embargados (O Liberal 02/12; Cenarium).
+[OK 2+] 04/12: Amazonas manda 30 bombeiros e 4 viaturas até 30/12 (O Liberal).
+[OK 2+] União: 1.048 brigadistas temporários pagos com dinheiro federal em 37 cidades do PA (Agência Gov; O Liberal); R$ 26,11 mi aprovados de assistência humanitária (Folha PE/Agência Brasil); R$ 93,8 mi do Fundo Amazônia pro ICMBio em 154 UCs federais da Amazônia Legal, 01/12 (Gov.br; Agência Brasil). Obs.: os 94 mi são pra Amazônia Legal toda, não só o Pará: fala diz "pro combate ao fogo nas áreas federais".
+[OK 2+] Almeirim 2ª cidade do Brasil com mais focos em novembro, 1.231 (Agência Brasil/Inpe; Canal Rural).
+[OK 2+, Parte 1] Força Nacional em Ituna-Itatá: Justiça mandou em 26/08; portaria MJSP 1.336 só em 29/10 (rundown, MPF).
+[OK 1 fonte] Quem assinou o ofício de 10/11: Radar Amazônico diz "assinado pelo secretário de Segurança"; o titular da Segup desde jan/2026 é o ten.-cel. PM Ed-Lin Anselmo de Lima (Diário do Pará). Na tela: "ofício da Segurança Pública do Pará" + chip do secretário com "secretário da pasta", sem afirmar a assinatura até ver o PDF.
+PESSOAS (F4) · chip em 2 linhas
+Hana Ghassan Tuma / MDB · centro. Governadora do PA (era vice, assumiu com a saída de Helder Barbalho); fica até 31/12. Assinou os decretos de emergência. Defesa: diz que nunca recusou ajuda e que a cooperação com a União segue. Viés: MDB do Helder, aliado do governo atual 🦑 (a esquerda tende a poupar). Notícia-crime de deputados contra ela por omissão (Portal Viggo/Cenarium): sementinha opcional, sem condenação.
+Ed-Lin Anselmo de Lima / sem partido · secretário de Segurança do PA. Tenente-coronel da PM, nomeado por Helder em jan/2026. Pasta que negou o espaço. Chip: "Ed-Lin Anselmo de Lima / Secretário de Segurança · PA".
+Serafim Corrêa / PSB · centro-esquerda. Vice-governador do AM (governador: Roberto Cidade, União Brasil · direita). Ex-prefeito de Manaus. Viés: o AM tem interesse em pôr a culpa da fumaça no vizinho (em 2023 pesquisadores disseram que a fumaça de Manaus vinha do próprio AM). Por isso a fala não afirma de onde vem a fumaça de Manaus.
+Flávio Dino / Ministro do STF · indicado pelo governo atual 🦑, aprovado pelo Senado. Ex-PSB, ex-ministro da Justiça. Relator da ação (da Rede) sobre incêndios. Cobrou estado e União.
+AÇÃO (F5)
+Destinatários: governadora Hana Ghassan (até 31/12) e Segup-PA. Canais: Ouvidoria Geral do Estado do Pará e formulário da Segup. E-mail institucional atual da Segup: [NÃO CONFIRMADO] (o segup.pa@gmail.com aparece numa lista antiga da Agência Pará; não usar até conferir). PENDÊNCIA.
+Cartinha curta: "Oi, governadora Hana e Segurança Pública do Pará. Moro [cidade] e tô preocupado(a) com o fogo e a fumaça. Peço que o governo publique um combinado de apoio às operações do Ibama, ICMBio e Bombeiros até o fim da seca: base, abastecimento e escolta liberados em até 24 horas, com resposta por escrito e motivo quando negar. Obrigado(a)." + convite: "escreve com as suas palavras, vale mais".
+ManyChat: palavra FOGO (já prevista no rundown). Vota aí: página da série (PENDÊNCIA: criar no site).
+193 (fogo agora) e Ibama Linha Verde 0800 061 8080.
+ROTEIRO v1 (F6) · narração | o que aparece
+# | t | Narração | Tela
+s01 | 0:00 | O Pará não quer ajuda de ninguém. | Clipe Serafim falando (coletiva 29/11, TEMP até baixar) + aspas gigantes; chip Serafim Corrêa / PSB · centro-esquerda; placar vazio com "?"
+s02 | 0:03 | Foi isso que o vice-governador do Amazonas disse. Será que é verdade? A gente foi conferir ponto por ponto: o que aconteceu, o que é exagero e quem é responsável por cada parte. | Promessa em 3 ícones desenhados entrando na palavra: lupa (aconteceu), balança (exagero), dedo/alvo (responsável) sobre vídeo de fumaça
+s03 | 0:13 | Antes de tudo, uma coisa em que direita e esquerda concordam: quando a casa do vizinho pega fogo, ninguém pergunta de que partido é o bombeiro. E fumaça não para na divisa: ela cobriu Santarém e chegou em Manaus. | Mapa PA x AM com a divisa tracejada; fumaça animada atravessando; vídeo Santarém/Manaus no fundo
+s04 | 0:24 | Só pra situar: o desmatamento caiu pro menor nível desde 1988, mas o fogo explodiu. Almeirim, no Pará, foi a segunda cidade do Brasil com mais focos em novembro. Guarda esse nome. | Duas setas (desmate ↓ fogo ↑); pino em Almeirim + "2ª" gigante; fonte Inpe
+s05 | 0:33 | Ponto um. Em julho... Verdade. | Ofício 01/07 na tela ("suspensas até ulterior deliberação"); ícone ICMBio; balão "versão do estado: tiro numa operação, falta de gente"; carimbo VERDADE
+s06 | 0:48 | Ponto dois, o mais pesado... Sem dizer o motivo. | Vídeo helicóptero Ibama; 4 pinos no mapa, Almeirim acende; ofício 10/11 com "não autorizado" grifado; chip do secretário
+s07 | 1:02 | E no dia seguinte... Verdade. | Linha do tempo curta: 24/08 alerta · 04/11 operação · 10/11 NÃO · 11/11 EMERGÊNCIA · 12/11 parecer Bombeiros → liberado; clipe Hana; carimbo VERDADE + selo "estado"
+s08 | 1:15 | Ponto três... Fake. | Números grandes lado a lado (mesma altura): 1.048 brigadistas · R$ 26 mi · 30 bombeiros do AM; carimbo FAKE
+s09 | 1:29 | E tem gente dizendo... | Antes/agora: AM 2023 (decreto → dinheiro) x PA 2026 (alerta em agosto → helicóptero travado)
+s10 | 1:45 | E o governo federal?... | Placa "União fez / União falhou"; clipe Dino; mini-callback Ituna-Itatá
+s11 | 2:01 | Então, no atraso do helicóptero... | Gráfico de culpa (barras entram uma a uma) + como ler
+s12 | 2:11 | Veredito: meio termo... | Placar final 2 VERDADE · 1 FAKE → MEIO TERMO
+s13 | 2:19 | Tem gente escrevendo... Segue pra mais vídeos assim. | Cartinha, FOGO, 193, 0800 061 8080, @
+Tempo estimado com voz +25%: cerca de 2:05 a 2:15. Se precisar encurtar (◐): cortar s04 (o básico) e a última frase de s10. |  |  | 
+Gráfico de culpa (quem-tem-culpa, versão compacta)
+Pergunta: quem responde pelo atraso da base dos helicópteros do Ibama no oeste do Pará (operação marcada pra 04/11, base liberada só depois de 12/11)? Bloco medido: dias de operação sem a base pedida (pelo menos 8). Regras: quem negou (Segup/PM, estadual) leva o bloco; a União só leva parte se havia alternativa federal não usada (sem registro: hipótese pequena); o resto fica "não atribuído". Ranking (estimativa): 1) Governo do Pará (Segup/PM) 85% (faixa 70 a 95) · 2) União/Ibama (planejamento, plano B) 5% (0 a 15) · Não atribuído 10%. Letra miúda: "Estimativa de responsabilidade só pelo atraso da base dos helicópteros, não pelo fogo todo. Regra: quem negou o pedido leva o bloco. Faixas = incerteza. Dados até 08/12/2026." O que a conta não mede: a culpa pelo fogo em si (quem põe fogo, o El Niño, a fiscalização de cada esfera).
+LEITURA LEIGA (F7)
+ICMBio explicado ("órgão federal que cuida das áreas de proteção"); ofício virou "carta oficial"; "reconhecer emergência" explicado em s09; "Força Nacional" sem explicação extra (tela: "tropa federal").
+DISSONÂNCIA (F8)
+Bolsonarista: "Dino é do governo atual, perseguição" → fala mostra que ele cobrou a União e o Amazonas também (s10).
+Agro: "é o El Niño, ninguém tem culpa" → o gráfico é só do atraso do helicóptero; fogo tem origem humana na maioria (MPF), sementinha na tela.
+Esquerda (MDB aliado): "não ataquem a governadora aliada" → mesma régua: a negativa é estadual, ponto.
+Pará: "o pedido do ICMBio era fiscalização, não fogo" → aceito e dito no s05; o de novembro era sobre fogo.
+Amazonas: "a fumaça de Manaus vem do Pará" → não afirmamos origem; laudos dos dois lados brigam no STF (1º comentário).
+FONTES (1º comentário, poucas)
+O Liberal 04/12 (ofícios e bombeiros do AM) · Agência Gov (brigadistas e 61 cidades) · STF/Congresso em Foco 30/11 (decisão Dino) · Cenarium (resposta do PA ao STF).
+PENDÊNCIAS
+(ver fim do doc, atualizado no F20)
+CHECKLIST · fechamento (Miami)
+✅ F9 Storyboard + shotlist salvo (09:48)
+✅ F10 Mídia (09:58): voz grátis Thalita gerada pelo GitHub Actions; YouTube bloqueado (cookies do YouTube vencidos) → fotos livres do Wikimedia (Ibama, Amazônia Real, Aleam, Inpe) com movimento; Hana, Dino, helicóptero = TEMP.
+✅ F11 Tratamento (09:58): padrão da série aplicado em CSS; PADRAO-VISUAL criado em resources/ da série.
+✅ F12 Design (09:59): sistema News (Anton, Rubik, DM Serif, JetBrains Mono; terracota). Check lado a lado com Card ♥: NÃO feito (não consegui abrir as imagens dos cards daqui) → pendência.
+✅ F13 Versão simples (09:55): primeira voz deu 2:59 → voltei ao F6 e enxuguei; v1 final 2:03.
+✅ F14 Versão bonita (10:00): HTML animado 2D, cada frase com elemento entrando na palavra, barras uma a uma.
+✅ F15 Som (10:00): trilha baixa sintetizada + whoosh nas entradas + batida nos carimbos (sons provisórios).
+✅ F16 Auditoria técnica (10:01): contact sheet de 13 quadros conferido; corrigidos placar x rótulo, números que quebravam, Comenta FOGO em 2 linhas. Pendente: check com Card ♥.
+✅ F17 Recados vermelhos na prévia (⭐/◐) com botão de ligar/desligar.
+✅ F18 Prévia publicada e tocada (áudio avança, pulos e velocidades): https://claude.ai/artifact/FfKMqxkgiSZSQ1AENGJadb
+✅ F19 Prompt do ChatGPT salvo na pasta (PROMPT PENDENTE ChatGPT). Ninguém enviou ainda: pendente na planilha (linha 229).
+✅ F20 Entrega (10:03)
+ROTEIRO v1 FINAL (versão enxuta que está na prévia, 2:03)
+s01 O Pará não quer ajuda de ninguém.
+s02 Foi isso que o vice-governador do Amazonas disse. Será que é verdade? A gente foi conferir: o que aconteceu, o que é exagero e quem é responsável por cada parte.
+s03 Antes de tudo, uma coisa em que direita e esquerda concordam: quando a casa do vizinho pega fogo, ninguém pergunta o partido do bombeiro. E a fumaça não para na divisa.
+s04 O desmatamento caiu, mas o fogo explodiu. Almeirim, no Pará, foi a segunda cidade do país com mais focos em novembro.
+s05 Ponto um. Em julho, a Segurança do Pará suspendeu o apoio da polícia às operações do ICMBio, o órgão federal das áreas de proteção. O estado diz que foi por um tiro numa operação e falta de gente. Verdade.
+s06 Ponto dois, o mais pesado. O Ibama pediu espaço no quartel da PM pra pousar e abastecer os helicópteros que apagam fogo em quatro cidades, uma delas Almeirim. A resposta, no dia 10 de novembro: não autorizado. Sem motivo.
+s07 No dia seguinte, o próprio governo decretou emergência por causa do fogo. A operação era pra começar no dia 4, e o espaço só foi liberado depois de um parecer dos Bombeiros, do dia 12. E a PM é do estado. Verdade.
+s08 Ponto três: não quer ajuda de ninguém? Exagero. O Pará aceitou mais de mil brigadistas pagos pelo governo federal, cerca de 26 milhões de ajuda e os 30 bombeiros do próprio Amazonas. Fake.
+s09 Tem gente achando que o Pará só ganhou ajuda depois do decreto. Isso foi o Amazonas em 2023, porque o dinheiro da Defesa Civil federal só sai com emergência reconhecida. Aqui o Pará já estava em alerta desde agosto, e o que travou foi o espaço pro helicóptero.
+s10 E o governo federal? Reconheceu emergência em 61 cidades e liberou cerca de 94 milhões pro fogo nas áreas federais. Mas também demorou com a Força Nacional na terra indígena Ituna-Itatá. E o STF cobrou os dois, e o Amazonas também.
+s11 No atraso do helicóptero, quem pesa mais? Cada barra é a parte do atraso na conta de cada um. A maior é do estado, porque a negativa saiu da PM. Não é empate.
+s12 Veredito: meio termo. O Pará não recusou toda ajuda, mas travou justo a que mais importava, na hora que mais importava.
+s13 Tem gente pedindo pra governadora um combinado público de apoio às operações federais até o fim da seca. Comenta FOGO que eu te mando o texto, e escreve do seu jeito. Viu fogo? 193. Crime ambiental: Linha Verde do Ibama, 0800 061 8080. Segue pra mais vídeos assim.
+PENDÊNCIAS
+⭐ Clipes de vídeo (Serafim coletiva 29/11, Hana com chapéu, Dino, helicóptero Ibama): YouTube bloqueou (cookies vencidos). Grátis: renovar cookies ou baixar pelo Safari no Mac dela.
+⭐ Fotos de Hana e Dino: download livre falhou por limite do Wikimedia; refazer, grátis.
+⭐ PDF dos ofícios 334 e 3605/2026 e do decreto 5.767; confirmar quem assinou o ofício de 10/11.
+◐ Data exata da liberação do quartel (fala usa parecer de 12/11).
+◐ E-mail atual da Segup; página da série no Vota aí; fluxo FOGO no ManyChat.
+◐ Check lado a lado com 1 Card ♥ (não feito).
+◐ Voz final ElevenLabs (~2.000 créditos), só com o sim dela. MP4 só depois da aprovação.
+Fonte da prévia (zip) em resources/.
+
+NOTE 2026-12-08 · v1.1 (regra nova: sigla ligada ao nome, "governo federal" na voz)
+s05: "Secretaria de Segurança do Pará, a Segup" (voz e tela).
+s06: "O Ibama, que é a fiscalização ambiental do governo federal" e "Polícia Militar, a PM".
+s10: Fundo Amazônia explicado, "Força Nacional, a tropa do governo federal", "Supremo Tribunal Federal, o STF".
+s11: "Pela nossa conta" (dono da estimativa) + selo ESTIMATIVA NOSSA.
+Voz sem "União" em nenhuma fala. Na tela continua "União".
+Visual (reclamacoes-constantes): carimbos e ofícios retos; faixa "toque pra continuar" sem pílula; STF sem pílulas; fundo do gráfico em degradê; carimbo da s05 afastado do recado.
+Duração: 2:14. Cenas s01-s04, s07-s09, s12, s13 sem mudança.
+
+NOTE 2026-12-09 · v1.2 (pedido do coordenador: quem, escala, motivo pra ficar, mídia real, auditorias)
+s06: "A resposta veio da Segup... a PM não autorizou" + "Fica aqui, que no final eu te mostro como você pode ajudar" (cai em ~0:52-0:56).
+s05: "O governo do Pará diz" (dono). s07: "a governadora Hana Ghassan decretou" (quem).
+s08: "cerca de 28 por cidade em 37 cidades"; "26 milhões de reais em ajuda humanitária aprovados pelo governo federal".
+s09: ponteiro vago resolvido ("Isso de só receber depois do decreto...") e regra da Defesa Civil sem "só" absoluto.
+s10: "61 das 144 cidades do Pará, quase metade"; "154 áreas federais da Amazônia toda, não só no Pará"; "Ministério da Justiça levou mais de dois meses pra autorizar a Força Nacional"; "cobrou o governo do Pará e o governo federal".
+s12: "travou a base dos helicópteros federais em plena emergência" (sem dizer que era a ajuda "que mais importava").
+Mídia: foto real da Hana (TJPA, CC0) e do Dino (Palácio do Planalto, CC BY 2.0, recortada sem o presidente). Clipes do YouTube NÃO baixaram: a nuvem segue bloqueada e o acesso ao Mac foi negado nesta conversa.
+Duração: 2:34.
+CONSELHO (rota B, GitHub, gpt-5.6-terra, 09/12) · veredito REJECT → aplicado o que é fato
+ADOTADO: s08 26 mi com natureza e moeda; s10 Fundo Amazônia não é só do Pará; s10 portaria = autorização, não envio; s12 tirar "a que mais importava"; s09 "só" absoluto; s09 e s10 pronomes vagos.
+DISSENSO: gráfico 85/10/5. Fica, rotulado como estimativa nossa com regra e faixa (regra da série quem-tem-culpa). O revisor pede método; a regra está na tela e no 1º comentário.
+FORA DO ESCOPO: "outros vídeos" (o coordenador cuida); prova de CLI (rodou pela rota B, não pela A).
+PENDENTE: clipe do Serafim (coletiva 29/11) e da Hana no evento do agro; PDF dos ofícios.
+AUDITORIA DE DISSONÂNCIA · 2026-12-09
+Alta · bolsonarista: "Dino é do governo atual, perseguição ao Pará" → já na fala: ele cobrou o governo federal e o Amazonas também.
+Alta · agro: "é o El Niño, ninguém tem culpa" → o gráfico é só do atraso do helicóptero (letra miúda); resposta pronta no comentário.
+Média · governo do PA: "o pedido de julho era fiscalização, não fogo" → a fala de julho não diz que era fogo; o de novembro era fogo (ofício).
+Média · Amazonas: "a fumaça de Manaus vem do Pará" → não afirmamos origem; laudos dos dois estados brigam no STF.
+Média · esquerda: "atacou governadora aliada" → mesma régua; crédito à parte estadual que veio (bombeiros do AM aceitos).
+Baixa · "o governo federal também atrasou" → já dito (Força Nacional, Ituna-Itatá).
+Resposta pronta (comentário): a conta do vídeo é só sobre a base dos helicópteros, que dependia da PM do estado. O fogo em si tem várias causas, e o governo federal também demorou em outra frente, como o vídeo mostra.
+
+
+NOTE — 2026-12-09 · revisão de clareza (sugestões, nada aplicado ainda)
+
+Pedido dela: deixar mais fácil de entender sem aumentar o vídeo; cortar o que confunde. Base: v1 final + mudanças da v1.2 (2:34, alvo até 2 min).
+
+PROBLEMA PRINCIPAL: o carimbo "Verdade" vem logo depois da desculpa do estado, então dá pra entender que a DESCULPA é verdade. Cada ponto precisa repetir a afirmação antes do carimbo.
+
+1. s05 · fim hoje: "O governo do Pará diz que foi por um tiro numa operação e falta de gente. Verdade."
+→ "O governo do Pará diz que foi por um tiro numa operação e falta de gente. Mas suspendeu? Verdade."
+
+2. s07 · fim hoje: "E a PM é do estado. Verdade."
+→ "E a PM é do estado. Negou o helicóptero em plena emergência? Verdade."
+
+3. s08 · diz "Exagero" e termina com "Fake" (duas notas diferentes pro mesmo ponto).
+→ começar com "Ponto três: o Pará não quer ajuda de ninguém? Não é bem assim." e terminar "Isso é falso." Também cortar "cerca de 28 por cidade em 37 cidades" da voz (fica na tela).
+
+4. s04 · "O desmatamento caiu, mas o fogo explodiu" repete a Parte 1 e confunde (se caiu, por que o fogo?). Sugestão: cortar s04 inteira e levar Almeirim pra s06: "...em quatro cidades. Uma delas é Almeirim, a segunda do país com mais focos em novembro." (corta ~8 s)
+
+5. s09 · é o trecho mais difícil (Amazonas 2023 + regra da Defesa Civil). Sugestão: cortar inteira (~15 s). Se ela quiser manter, uma linha só: "E não, o Pará não precisava decretar emergência pra receber ajuda: já estava em alerta desde agosto."
+
+6. s10 · a v1.2 encheu de números (61 de 144, 154 áreas, Amazônia toda).
+→ "E o governo federal? Mandou dinheiro e brigadistas, mas também demorou: levou mais de dois meses pra autorizar a Força Nacional na terra indígena da parte um. E o STF cobrou os dois." (números na tela)
+
+7. s11 · "Cada barra é a parte do atraso na conta de cada um" é difícil de ouvir.
+→ "Pela nossa conta, quase todo o atraso do helicóptero é do estado, porque o não veio da PM. Não é empate."
+
+8. s13 · dois números de telefone na voz pesam no final.
+→ "...e escreve do seu jeito. Os telefones pra denunciar fogo estão na tela. Segue pra mais vídeos assim."
+
+Resultado esperado: de 2:34 pra perto de 2:00, com o "fica aqui" ainda antes de 1:00.
+
+Nada de voz paga, MP4 ou post sem o sim dela.
+
+
+
+--- PARTE 3 · STORYBOARD ---
+STORYBOARD + SHOTLIST · P3 O Pará recusou ajuda · v1
+Cor principal: terracota/vermelho queimado (#B5482E, token "terracota" do sistema News). Fontes: Anton, Rubik, DM Serif Display, JetBrains Mono. Padrão visual: contraste +8%, saturação -10%, leve sépia quente, grão + pontinho halftone leve + vinheta; áreas escuras translúcidas.
+
+# | tempo (estimado) | fala (início) | fundo | por cima | anima na palavra | som
+s01 | 0:00-0:03 | "O Pará não quer ajuda..." | clipe Serafim (coletiva) | aspas Anton gigantes + chip PSB · centro-esquerda + placar com ? | já na tela (gancho) | batida seca
+s02 | 0:03-0:13 | "Foi isso que o vice..." | fumaça Santarém | 3 ícones desenhados (lupa, balança, alvo) | aconteceu / exagero / responsável | whoosh x3
+s03 | 0:13-0:24 | "Antes de tudo..." | fumaça Manaus | frase serifada + mapa AM/PA, divisa tracejada, fumaça atravessando, pinos | concordam / divisa / fumaça / Santarém / Manaus | vento
+s04 | 0:24-0:33 | "Só pra situar..." | fogo Almeirim | setas desmate ↓ fogo ↑ + "2ª" gigante | desmatamento / explodiu / Almeirim | pop
+s05 | 0:33-0:48 | "Ponto um..." | brigadistas | ofício 334/2026 + explicação ICMBio + versão do estado + carimbo | suspendeu / ICMBio / tiro / Verdade | papel + carimbo
+s06 | 0:48-1:02 | "Ponto dois..." | helicóptero Ibama | pedido + 4 cidades (Almeirim acesa) + ofício 3605/2026 + chip secretário | helicópteros / cidades / oficial / motivo | hélice baixa
+s07 | 1:02-1:15 | "E no dia seguinte..." | clipe Hana | linha do tempo 24/08 a 12/11 + chip Hana + "PM é do estado" + carimbo | começar / 4 / seguinte / 12 / Verdade | tique de relógio
+s08 | 1:15-1:29 | "Ponto três..." | brigadistas | 1.048 · 26 mi · 30 (mesma altura) + carimbo FAKE | brigadistas / reais / Amazonas / Fake | contador
+s09 | 1:29-1:45 | "E tem gente dizendo..." | tela de descanso terracota | antes/agora AM 2023 x PA 2026 | dizendo / 2023 / diferente / travou | —
+s10 | 1:45-2:01 | "E o governo federal?" | clipe Dino | União fez / falhou + chip Dino com lula desenhada + STF cobrou 3 | federal / 61 / Fundo / Força / STF / Amazonas | —
+s11 | 2:01-2:11 | "Então, no atraso..." | fundo escuro | gráfico de culpa, barras uma a uma, faixa, letra miúda | maior / barra / empate | barras subindo
+s12 | 2:11-2:19 | "Veredito: meio termo..." | fumaça | carimbo MEIO TERMO + frase serifada | Veredito / importava | carimbo
+s13 | 2:19-2:35 | "Tem gente escrevendo..." | terracota | pedido + Comenta FOGO + 193 + 0800 + segue | governadora / FOGO / 193 / Linha / Segue | trilha sobe
+Faixa "toque pra continuar" de 0:50 a 1:00, abaixo da legenda e acima do @. |  |  |  |  |  | 
+SHOTLIST (tenho / falta / pedir / gerar)
+Serafim coletiva 29/11: falta → yt-dlp (GitHub) → se falhar, TEMP
+Hana evento do agro com chapéu: falta → yt-dlp → TEMP
+Hana discurso qualquer: falta → yt-dlp
+Flávio Dino: falta → yt-dlp
+helicóptero Ibama, brigadistas, fumaça Santarém/Manaus, fogo Almeirim: falta → yt-dlp
+Ofícios 334 e 3605/2026: falta PDF → redesenhado com o trecho citado (TEMP marcado)
+Decreto 5.767: falta print → linha do tempo
+Mapa: desenhado em código (TEMP, contorno simplificado)
+Lula desenhada: gerada em SVG
+
+
+--- SÉRIE · PEDIDOS CRUS DELA + PROMPTS ---
+PROMPTS DA SÉRIE + RAW · Série Desmatamento · dez 2026
+Por que existe: se um destes prompts gerar um vídeo que ela goste, ele vira base pra melhorar as skills de reel (checklist de 20 fases, padrão visual, regras de imagem e vídeo, rota grátis com placeholder).
+Como montar o prompt de cada parte (exatamente como foi enviado no chat em 08/12/2026): CABEÇALHO DA PARTE (seções 2, 3 ou 4) + CHECKLIST COMUM (seção 5), colados um depois do outro.
+1. RAW: pedidos dela antes da interpretação
+R-20261208-DESMAT-SERIE (pedido inicial, completo na aba 🎙 Original (raw) da planilha Equipe · Feedback e Qualidade e no RUNDOWN).
+R-20261208-DESMAT-PROMPT-1: "Você acha que um prompt com tão pouca instrução vai criar um vídeo bom?"
+R-20261208-DESMAT-PROMPT-2: "E sobre o design, você mencionou alguma coisa? Ele vai chegar até que parte aqui nos seus posts? Tá falando não renderize, mas já vai estar criando, né? Ele vai pegar os designs da onde? [...] perguntando no seu prompt, tá? Quero saber se você sabe de onde eu gosto."
+R-20261208-DESMAT-PROMPT-3: "Me dá um prompt inteiro de novo, de todas as partes. Eu não quero ter que colocar picado. E me dá um checklist para cada um deles, que eles deveriam estar verificando com atenção, sabe? Tipo, a parte desde talvez um storytelling, talvez um storyboard, talvez para fazer eles passarem com dedicação em cada fase, né? Que nem quando a gente criou aquela automação, né? Que continua os conteúdos sozinhos, né? Geralmente lá tem uns 18 passos, né? Que ele passa. Então, a ideia é colocar um checklist especificado para que ele não pule nenhum passo, para ficar claro no seu prompt também. além do que você já escreveu. Não tô falando pra você tirar nada de lá não, mas eu acho bom colocar ali, né? Um checklist que eles todos têm que seguir padronizado, assim, né? Pra eles não esquecerem de passar pelas fases. Além de você incluir agora também essa parte do design, né? E não esquecendo que eu prefiro vídeos, tá? Do que fotos estáticas, mas eu quero muita imagem nesses conteúdos, muita imagem. E aí você pode colocar gráfico, essas coisas em cima de imagem, você sabe que eu gosto, né? E pode colocar uns descansos no meio, né? Onde não tem imagem, no fundo, pode. Mas eu quero que a maioria seja imagem no fundo. E eu gosto de textura em cima da imagem do vídeo, não tem problema. Trabalhar a iluminação do vídeo, né? Tentar padronizar, por favor, para eles, porque como vai ser tudo, né? Cada um de um lugar, às vezes vai ficar diferente. Mas não esquece que eu quero muitos, que pode procurar no YouTube e achar que com certeza vai ter. Se for gastar com isso, aí me fala, porque a gente tinha uma rota grátis que talvez precise de ver os cookies, né? Mas daqui a pouco eu vou estar no computador e dá pra fazer o acesso ao computador para procurar no Safari também, direto."
+R-20261208-DESMAT-PROMPT-4: "Tipo, primeiro cria de uma maneira que não gaste e depois no final pode falar assim, a gente pode substituir isso, eu só preciso da sua ajuda aqui, mas não é para parar na hora da fase, é para ir fazer, né, põe placeholder, essas coisas assim, sabe?"
+R-20261208-DESMAT-PROMPT-5: "e documenta lá na pasta o prompt que a gente vai usar agora. Para todas as partes do vídeo, por favor, deixa lá documentado, porque se der certo e ele criar alguma coisa boa, né, que eu gostar, a gente pode usar essa ideia, né, mais para frente ou melhorar os skills que a gente tem agora. Então, salva lá, documenta e guarda também a raw data, que é as minhas solicitações, né, antes da sua interpretação."
+
+2. CABEÇALHO PARTE 1 · A lei que abriu a porta
+PARTE 1 da Série Desmatamento (@tentandochegaratevoce, News Brasil). Faça SÓ esta parte, do começo até a prévia animada, sem parar no meio.
+LINKS: RUNDOWN https://docs.google.com/document/d/1YvMk3HrOGnYOE_S4fF1WgCmlNcubsFvltDo3ecuQ05o/edit · Pasta da série https://drive.google.com/drive/folders/1_bHHlRu30pBOv1fgRt_KkxhBb8u9JhIh · Prompts e pedidos originais: doc "PROMPTS DA SÉRIE + RAW" na mesma pasta.
+TEMA: "A lei que abriu a porta". Uma lei estadual do Pará criou a APA Bacajaí com o desenho idêntico (100%) ao da Terra Indígena Ituna-Itatá, de povos isolados. Depois vieram invasão, estradas e fogo. Os dois governos falharam.
+FATOS JÁ APURADOS (reconfirmar no F3, não recomeçar do zero):
+- 30/06/2026: Alepa aprova por unanimidade, em cerca de 24 min. Autor: dep. estadual Torrinho Torres (Podemos), pecuarista de São Félix do Xingu (Mongabay, out/2026). Publicada em 12/08 (Opi). Ele anunciou a lei no Instagram em 11/08.
+- APA permite cadastro rural, posse e desmate; terra indígena não. Imagem simples: trocar a placa de "proibido entrar" por "bem-vindo".
+- 13/08: cerca de 200 invasores; semanas depois, mais de 500 (MPF-PA 08/09). Mais de 30 km de estradas clandestinas. Alertas de fogo: zero em agosto, 23 em 13/10.
+- 97% dos 213 cadastros rurais ilegais dentro da terra são médios ou grandes, e dezenas de donos têm outras fazendas (Mongabay). Derruba o "é o pequeno produtor".
+- Estado: lei estadual; a Justiça Federal barrou a aplicação nesse caso (26/08).
+- União: a Justiça mandou a Força Nacional em 48h (26/08); a União não mandou e disse que precisava de autorização da governadora; o MPF disse que PF e PRF não precisam e pediu multa de R$ 50 mil/dia (04/09). Força Nacional autorizada só em 29/10 (portaria MJSP 1.336).
+- CONFERIR: quem promulgou a lei (nome e partido) e se a governadora vetou ou deixou passar; se a decisão vale só pra Ituna-Itatá.
+NÃO REPETIR: recorde de focos, PL 3339, Alter do Chão, Apyterewa (já feitos na v1_queimadas-para). Do básico, 1 frase só (desmatamento caiu pro menor nível desde 1988, mas o fogo explodiu). Nada do governador eleito nem do secretário (Parte 2) nem da checagem "recusou ajuda" (Parte 3).
+ESTRUTURA (até 2 min, perto de 1 min se der):
+- 0 a 3 s: gancho em afirmação, na voz de quem defende ("O Pará criou uma área de proteção ambiental nova."), batendo com a capa.
+- Até 10 s: já ensinar algo do tema e prometer: por que isso é um problema, quem fez e o que dá pra fazer.
+- Common ground antes do dado que divide: terra pública pega por quem já é grande não ajuda o agro sério, que perde mercado quando o Brasil vira notícia de desmatamento.
+- Linha do tempo da lei até o fogo.
+- Quem falhou: estado e União, cada um com o que fez e o que deixou de fazer. Peso, não empate. Conclusão em voz alta.
+- Final: e-mail pra Alepa e pra governadora Hana Ghassan (fica até 31/12) pedindo a revogação da lei 11.665/2026, convite pra escrever com as próprias palavras, CTA padrão.
+ROSTOS (clipe antes de foto): Torrinho Torres (TV Alepa no YouTube, sessão de 30/06; post de 11/08); Hana Ghassan (MDB · centro); quem promulgou a lei; Ministério da Justiça. Imagens: Ituna-Itatá (Funai, MPF, Opi), estradas abertas, fogo, mapa da sobreposição APA x terra indígena (desenhar em código se não houver).
+SKILLS DE FORMATO DESTA PARTE: reel-timeline-jornalistica, coolonizacao-br, quem-tem-culpa (gráfico curto estado x União).
+3. CABEÇALHO PARTE 2 · Quem vai cuidar do fogo a partir de 1º de janeiro
+PARTE 2 da Série Desmatamento (@tentandochegaratevoce, News Brasil). Faça SÓ esta parte, do começo até a prévia animada, sem parar no meio.
+LINKS: iguais aos da Parte 1.
+TEMA: "Quem vai cuidar do fogo a partir de 1º de janeiro". O novo governo do Pará e a ficha ambiental de quem vai comandar o combate.
+FATOS JÁ APURADOS (reconfirmar no F3; mostrar a negativa de cada um ao lado):
+- Dr. Daniel Santos (Podemos · centro-direita), eleito no 1º turno, assume em janeiro. Crédito honesto: criou o comitê de combate ao fogo (CECOF) em 01/12 e disse que vai combater o fogo "desde o primeiro minuto" (O Liberal).
+- Segundo a Folha (24/11): mais de R$ 6,1 milhões em multas por desmatamento. R$ 1,4 mi do Ibama (279 ha em Tomé-Açu, 2024) e R$ 4,7 mi estadual e municipal (699 ha em Ipixuna do Pará, 2025). O MP do Pará fala em "laranja ambiental". Ele diz que tudo é legal e que uma multa é de antes de comprar a área.
+- Vice eleita Ellayne D'Almeida (PL · direita): multa do Ibama por garimpo sem licença em Itaituba (13,6 ha). Ela nega ligação.
+- Secretário de Meio Ambiente escolhido, Vinícius Borba ("advogado do agro"): indiciado pela PF por incitação ao crime, difamação de servidores e obstrução, num caso da operação que tirou gado ilegal de Ituna-Itatá (a terra da Parte 1). Multa de R$ 3,47 mi (346 ha no Xingu). Indiciamento não é condenação; ele nega (Diário do Pará e Repórter Brasil, 23/10; dar mais peso à Repórter Brasil e à Folha).
+- Daniel prometeu "acabar com as multas da Operação Curupira" (fiscalização estadual).
+- Conexão: mesmo partido do autor da lei da Parte 1 (Podemos); o secretário vem da mesma terra indígena. Mostrar como mapa de ligação, rosto com rosto.
+NÃO REPETIR: detalhes da lei e da invasão (só callback de 1 frase: "lembra da terra Ituna-Itatá?"), recorde de focos, checagem "recusou ajuda" (Parte 3).
+ESTRUTURA (até 2 min):
+- 0 a 3 s: gancho em afirmação ("O novo governador do Pará prometeu combater o fogo desde o primeiro minuto.").
+- Até 10 s: a virada com algo concreto (as multas) e a promessa clara do que vem.
+- Common ground: ninguém, de direita ou de esquerda, deixa quem tem multa por desmatamento cuidar da fiscalização; vale pra qualquer governo. Sem rótulo acusatório: fatos e pergunta reflexiva.
+- Federal x estadual: apagar fogo e fiscalizar área estadual é dever do estado (Semas, Bombeiros, PM); terra indígena e unidade federal são da União. Por isso o secretário estadual importa.
+- Final: cobrar publicamente o governador eleito antes da posse (comentar nas redes, e-mail pra equipe de transição) pedindo compromisso com as multas e a fiscalização; "tem gente pedindo que ele reveja a escolha do secretário" em tom opcional. CTA padrão.
+ROSTOS (clipe antes de foto): Dr. Daniel (visita ao Censipam 01/12, discurso da vitória 04/10, agendas públicas), Ellayne D'Almeida, Vinícius Borba (vídeos do Instagram @dr.viniciusborba.agro), Torrinho Torres (callback). Imagens: fazendas embargadas por satélite (antes e depois), garimpo em Itaituba, Censipam.
+SKILLS DE FORMATO DESTA PARTE: reel-colagem-jornalistica ou coolonizacao-br (estilo "ficha": rosto + documento + multa), mapa de ligação rosto com rosto.
+
+4. CABEÇALHO PARTE 3 · O Pará recusou ajuda?
+PARTE 3 da Série Desmatamento (@tentandochegaratevoce, News Brasil). Faça SÓ esta parte, do começo até a prévia animada, sem parar no meio.
+LINKS: iguais aos da Parte 1 (referência R1 em resources/: só fatos, nunca mostrar a criadora nem copiar o helicóptero de brinquedo).
+TEMA: checagem "O Pará recusou ajuda?". Veredito previsto: MEIO TERMO (confirmar).
+LINHA DO TEMPO JÁ APURADA (reconfirmar no F3, principalmente a data da liberação):
+- 01/07: Segurança do Pará suspende o apoio policial às operações do ICMBio; o estado diz que foi depois de um disparo de arma numa operação.
+- 24/08: alerta climático pelo El Niño.
+- 03/11 e 10/11: PM e Segup negam ao Ibama espaço pra pousar, abastecer e pernoitar helicópteros em Oriximiná, Alenquer, Monte Alegre e Almeirim, sem motivo no ofício (CONFERIR quem assinou; aparece "Ed-Lin Anselmo de Lima").
+- 11/11: no dia seguinte, decreto de emergência ambiental e climática (120 dias). 13/11: emergência nível II.
+- A PM libera depois do aval dos Bombeiros (cerca de 9 dias; CONFERIR).
+- 15/11: União reconhece emergência em 61 cidades.
+- 29-30/11: vice-governador do Amazonas, Serafim Corrêa (PSB · centro-esquerda): "o Pará não quer ajuda de ninguém". 30/11: Dino (STF) fala em "omissão grave" e dá 48h. 01/12: o Pará responde que não recusou, cita 258 multas (cerca de R$ 50 mi). 04/12: o Amazonas manda 30 bombeiros.
+- União fez: 1.048 brigadistas pagos em 37 cidades, cerca de R$ 26 mi de ajuda humanitária, R$ 94 mi do Fundo Amazônia pro ICMBio, emergência reconhecida. União falhou: demora da Força Nacional em Ituna-Itatá (callback de 1 frase).
+- Dúvida dela, que é a do público (1 frase no vídeo): "só recebeu ajuda depois de decretar emergência" foi o caso do Amazonas em 2023, porque o dinheiro da Defesa Civil federal só sai com decreto e reconhecimento. Agora foi diferente: o Pará já estava em alerta e a PM negou espaço ao helicóptero federal; o decreto veio um dia depois.
+- O Amazonas também teve fogo e também foi cobrado pelo STF: mostrar.
+NÃO REPETIR: recorde de focos (só: Almeirim foi a 2ª cidade com mais focos em novembro), governador eleito (Parte 2), lei da APA (Parte 1).
+ESTRUTURA (até 2 min):
+- 0 a 3 s: gancho com a frase do outro lado, em afirmação ("O Pará não quer ajuda de ninguém.").
+- Até 10 s: promessa: se é verdade, o que aconteceu e quem é responsável.
+- Common ground: quando a casa do vizinho pega fogo, ninguém pergunta de que partido é o bombeiro.
+- Placar ponto a ponto: o que é verdade, o que é exagero, e o peso (o atraso do helicóptero foi estadual). "Provavelmente" só na tela, nunca na fala.
+- Gráfico de culpa estado x União, explicando como ler.
+- Final: e-mail pra Segup e pra governadora pedindo um protocolo público de apoio às operações federais até o fim da seca, mais 193 e Ibama Linha Verde 0800 061 8080. CTA padrão.
+ROSTOS (clipe antes de foto): Hana Ghassan (MDB · centro; achar no YouTube o original do evento do agro com o chapéu), quem assinou o ofício, Serafim Corrêa (coletiva de 30/11, g1 AM), Flávio Dino. Imagens: helicópteros do Ibama, brigadistas, fumaça em Santarém e Manaus, o ofício e o decreto na tela.
+SKILLS DE FORMATO DESTA PARTE: reel-placar-checagem, quem-tem-culpa, reel-timeline-jornalistica (linha do tempo curta).
+5. CHECKLIST COMUM (vai no fim dos 3 prompts)
+CHECKLIST OBRIGATÓRIO (20 fases, nesta ordem). Copie esta lista no topo do ROTEIRO e marque cada fase com ✅ + horário de Miami quando fechar. Nenhuma fase é pulada nem presumida a partir da anterior. Se uma fase travar (falta acesso, falta mídia, custa dinheiro), use PLACEHOLDER marcado "TEMP" na tela, anote em PENDÊNCIAS no ROTEIRO e SIGA pra próxima fase. Nunca pare pra perguntar no meio. Só para no fim (prévia) ou no que é dela por regra (gasto, voz paga, MP4, postar).
+F0 · Contexto: ler o RUNDOWN inteiro, o pedido original dela (aba 🎙 Original (raw), ID R-20261208-DESMAT-SERIE) e os ROTEIROS das outras partes que já existirem na pasta da série. Conferir no Drive se outro chat já começou esta parte (não duplicar).
+F1 · Skills: carregar roteiro-storytelling, reel-pasta-roteiro-auditoria, design-system-da-marca, auditoria-dissonancia, reel-som, reel-zona-segura, recados-na-tela, cards-feedback, capa-reel e as skills de formato desta parte. Seguir todas.
+F2 · Pasta: criar a subpasta v1_ dentro da pasta da série, com resources/, ROTEIRO (pedido dela no topo + este checklist) e TRANSCRIÇÕES. Linha da peça na planilha News Content Control.
+F3 · Pesquisa em pares: listar os pontos da parte; 2 agentes por ponto, todos ao mesmo tempo (A = fonte primária/documento; B = imprensa de 2 lados, falas, contrapontos). Reconfirmar os fatos do rundown e resolver os itens CONFERIR. Marcar [OK 2+], [1 fonte] ou [NÃO CONFIRMADO]. Nada inventado.
+F4 · Pessoas: ficha de cada rosto (cargo, partido, ideologia, quem indicou ou elegeu, histórico no tema, o que a pessoa diz em defesa). Investigar viés. Chip em 2 linhas pronto.
+F5 · Ação: destinatários reais e verificados (e-mail, rede oficial), cartinha pronta curta, convite pra escrever com as próprias palavras, links pro Vota aí e palavra do ManyChat.
+F6 · Storytelling (roteiro v1): na voz dela, conversa corrida, gancho em afirmação nos 3 s, promessa clara até 10 s, common ground antes do dado que divide, conexões explicadas cedo e simples ("qual é o problema disso?"), federal x estadual claro, conclusão dita em voz alta, peso e não empate, números arredondados, sem "rapidinho", sem ponteiro solto, CTA padrão dela no fim (segue uma vez só).
+F7 · Leitura leiga: avó, adolescente e quem não entende de política entendem? Cada termo técnico seguido da imagem simples. Corrigir.
+F8 · Dissonância: o que bolsonarista, agro e também a esquerda vão responder, ponto a ponto. Ajustar o roteiro ou levar a defesa pro 1º comentário.
+F9 · Storyboard + shotlist (salvo no Drive ANTES de construir): cada fala com tempo estimado, imagem ou vídeo de fundo, rosto/clipe, gráfico ou número por cima, texto na tela, animação ligada a qual palavra, som. Cor principal da parte definida aqui.
+F10 · Caça de mídia (rota grátis primeiro, ver IMAGEM E VÍDEO): baixar os clipes, achar as imagens. O que faltar vira placeholder TEMP + item em PENDÊNCIAS.
+F11 · Tratamento padrão de mídia: aplicar o PADRÃO VISUAL DA SÉRIE em todo vídeo e foto, recortes sem fundo com contorno fino.
+F12 · Design: sistema News, ♥ e 5★/4★ como inspiração (ver DESIGN). Compor por cena, sem repetir card.
+F13 · Versão simples: voz grátis (Thalita ou Andrew, nunca Francisca) + quadros principais, só pra conferir se a história se sustenta sozinha. Se não se sustenta, volta pro F6. Não para pra pedir aprovação.
+F14 · Versão bonita: montagem animada completa em HTML (2D primeiro), cada frase com imagem ou animação entrando na palavra, gráficos com barras entrando uma a uma, telas de descanso só onde ajudam.
+F15 · Som: reel-som (voz contínua, trilha baixa, efeitos nas animações).
+F16 · Auditoria técnica: zona segura, linhas cheias e equilibradas, destaque nunca sozinho na linha, nada estático por mais de 3 s, texto aparece cedo, nada surge 1,5 s antes do corte, faixa "toque pra continuar" aos 0:50, contact sheet de todos os cards pra conferir ritmo de cor, check lado a lado com 1 card ♥ ("Conferido com o Card N (News)").
+F17 · Auditoria na tela: recados vermelhos removíveis na prévia (o que pode cortar, imagem TEMP, fala a trocar) com prioridade ⭐ / ◐ / ✕.
+F18 · Prévia: artifact no player padrão dela (celular, áudio sincronizado, pulos de 5, 10 e 30 s, velocidades 1/1,05/1,1/1,2/1,5/2/3x, caixa de notas com copiar começando por título + ID + link, aba de feedback com cards, botão baixar, campos de legenda e 1º comentário, capa). Tocar o player de verdade antes de dizer que funciona.
+F19 · ChatGPT: prompt único de auditoria (fatos, fluxo, tom de conversa, fácil de entender, design e cena a cena, o que ficou de fora), mandando salvar o parecer como doc "AUDITORIA CHATGPT ·  · v1" na pasta. Salvar também como "PROMPT PENDENTE ChatGPT" na pasta. Conferir a pasta em 5 min, no máximo 3 vezes; achou = aplicar o que for bom; não achou = seguir e marcar pendente na planilha.
+F20 · Entrega: link da prévia + lista curta de PENDÊNCIAS (placeholders, o que dá pra trocar e quanto custaria, o que precisa do computador dela). Nada de MP4, voz paga ou post sem o sim dela.
+IMAGEM E VÍDEO (regra dela):
+- Ela prefere VÍDEO a foto parada e quer MUITA imagem. A maioria dos cards (cerca de 3 em cada 4) tem vídeo ou foto de fundo. Gráficos, números, chips e textos vão POR CIMA da imagem. Telas de descanso sem imagem (só título gigante) podem entrar no meio, poucas.
+- Pessoas: clipe delas se mexendo (discurso, andando, entrevista), mesmo que o assunto do clipe seja outro. Foto recortada só quando não houver clipe. Se o clipe da pessoa está na tela, sem cabeça recortada por cima.
+- Ordem das fontes, sem nunca parar: 1) banco Brasileirada no Drive; 2) imagens que já usamos (sem repetir as da v1_queimadas-para); 3) grátis online: YouTube, TV Alepa, TV Senado, TV Câmara, Agência Brasil, Agência Pará, Funai, MPF, Ibama, Inpe, baixados pelo GitHub Actions + yt-dlp no repo oak-park-ai-hub (branch tmp, modelo da skill baixar-reel-instagram); 4) se o YouTube bloquear (cookies), tentar outra fonte ou, com o Mac dela ligado, buscar pelo Safari no computador dela; 5) não achou: placeholder TEMP desenhado em código e segue.
+- GASTO ZERO por padrão. Replicate, ElevenLabs ou qualquer API paga só com o ok dela: monte com placeholder e liste no fim "dá pra trocar por X, custa cerca de Y".
+- Crédito da fonte do vídeo na linha de fonte da cena. Nunca o @ de ninguém. Reels de outros criadores só como fonte de fato, nunca o rosto deles.
+PADRÃO VISUAL DA SÉRIE (igual nas 3 partes, pra não parecer cada um de um lugar):
+- Arquivo de referência: resources/PADRAO-VISUAL na pasta da série. A primeira parte a rodar CRIA (valores CSS/ffmpeg + 1 frame de exemplo antes e depois); as outras LEEM e usam. Se não existir, crie com estes valores.
+- Tratamento de cor de todo vídeo e foto: contraste leve pra cima, pretos levemente abertos (retrô), saturação cerca de -10%, temperatura levemente quente, mesma exposição entre clipes de fontes diferentes (equalizar brilho antes de montar).
+- Textura por cima: grão fino + pontinho halftone leve (mais leve que estilo Miles Morales), vinheta delicada. Áreas escuras sobre foto são translúcidas (a foto continua aparecendo), nunca preto chapado.
+- Recortes: contorno branco fino e liso, nunca cortado na borda.
+DESIGN:
+- Skill design-system-da-marca. Marca = News · Brasileirada. Design system News: https://claude.ai/artifact/8bm6uc62iB47uHVBLuMdqp (a prévia v2 https://claude.ai/artifact/P6qdr1qXbATJxPhBMf3CYb manda quando divergir).
+- Gosto dela = ♥ da aba ⭐ Templates da planilha News Content Control (1QFHa_xcuLOqbbYbtzeMVhb5ypfHIbAkVJyyInCKlgcM), ÚLTIMA linha FAVORITOS (em 03/12: 79,81,82,84,83,86,89,85,92,134,118,117,115,98,143,41,162,160,142,119,114,112,116,217,203). Depois 5★ e 4★. Reler a aba, pode ter mudado.
+- Templates são inspiração, não cópia. Compor algo novo por cena, sem repetir card já postado nem das outras partes.
+- Cor principal da parte diferente das outras partes e da última peça postada (paleta Brasil: verde, amarelo, vermelho queimado; nada de azul-marinho). Capa e fotos diferentes entre as partes. Capa com letreiro alto esticado, tema gigante, pessoa em meio corpo.
+- reel-visual-rules: cabeça recortada com contorno fino, chip em 2 linhas (nome em cima, partido + ideologia embaixo; azul direita, vermelho esquerda), sem caixa branca sólida (vidro translúcido se precisar), sem emoji (ícone 2D desenhado), texto enchendo a linha, legenda falada em 2 linhas equilibradas sem fundo preto, @ sem caixa no pé, nada do nome do presidente atual (dizer "governo atual" + a ilustração fofa do molusco 🦑, desenhada), sem travessão.
+
+
+
+--- SÉRIE · RUNDOWN (fatos e fontes) ---
+RUNDOWN · Série Desmatamento (dez/2026)
+Criado em 08/12/2026 (Miami). Pasta: News > Brazil > Reels_Shorts > Meio Ambiente > Série Desmatamento · dez 2026.
+Pedido original dela (RAW, sem editar): aba 🎙 Original (raw), ID R-20261208-DESMAT-SERIE, planilha Equipe · Feedback e Qualidade.
+Regra desta série: este doc é o mapa. Cada parte vira roteiro em um chat separado, e cada chat lê este doc antes, pra uma parte não pegar o assunto da outra. Cada parte tem até 2 min, uma ideia central, rostos de verdade (clipe em movimento antes de foto) e uma ação no fim.
+1. O que já fizemos e NÃO vamos repetir
+Peça v1_queimadas-para (V4 a V8, Meio Ambiente), já cobriu:
+- Outubro com mais fogo desde 1998, cidades com mais focos, fumaça em Santarém e Manaus.
+- "Desmatamento caiu, fogo subiu" (como as duas coisas são verdade).
+- PL 3339 (pena maior pra incêndio, parado com Marcos Rogério) e o PL do embargo (Jaques Wagner).
+- Fazendas do Igarapé do Camarão em Alter do Chão (V7) e Apyterewa (parte 2 da V7).
+- STF/Dino mandando a União reforçar em 5 dias (30/11).
+Nesta série isso aparece no máximo como 1 frase de lembrete ("o básico"), nunca como cena inteira.
+2. O básico que entra em TODAS as partes (1 frase, cada vez com outras palavras)
+Desmatamento é a floresta cortada; o fogo queima por baixo e deixa a mata de pé, só que doente. O desmatamento caiu pro menor nível desde 1988 (3.335 km², Prodes/Inpe), mas o fogo explodiu: em outubro, o Pará sozinho teve 74% da floresta degradada da Amazônia (Imazon). Não é pra quem já sabe, é pra quem chegou agora.
+3. Ordem das partes (mais importante e menos falado primeiro)
+PARTE 1 · "A lei que abriu a porta" (Ituna-Itatá) · prioridade máxima, quase ninguém falou
+Gancho (afirmação, do jeito que o outro lado escreveria): "O Pará criou uma área de proteção ambiental nova. Parece ótimo, né?"
+História em ordem:
+1. Em 30/06/2026 a Assembleia do Pará aprovou, por unanimidade e em cerca de 24 minutos, a lei que cria a "APA Bacajaí". O autor é o deputado estadual Torrinho Torres (Podemos), pecuarista de São Félix do Xingu (Mongabay).
+2. O detalhe: o desenho da APA é exatamente igual (100%) ao da Terra Indígena Ituna-Itatá, reservada pra povos indígenas isolados (o povo Igarapé Ipiaçava). Terra indígena não pode virar fazenda; APA pode ter cadastro rural, posse e desmate. Explicar com imagem simples: "é como trocar a placa de 'proibido entrar' por 'bem-vindo'".
+3. Lei publicada em 12/08. Em 13/08 cerca de 200 pessoas entraram; semanas depois, mais de 500 (MPF). Mais de 30 km de estradas clandestinas abertas com máquina pesada. Alertas de fogo dentro da terra: zero em agosto, 23 em 13/10.
+4. "É o pequeno produtor?" Não: 97% dos 213 cadastros rurais ilegais dentro da terra são de médios e grandes, e dezenas desses donos já têm outras fazendas fora dali (Mongabay).
+5. Quem falhou, dos dois lados (regra federal x estadual):
+    - Estado: a lei é estadual; a Justiça Federal já disse que ela não vale nesse caso (inconstitucional) em 26/08.
+    - União: a Justiça mandou a Força Nacional em 48h (26/08). A União não mandou e disse que precisava de autorização da governadora. O MPF respondeu que PF e PRF não precisam de autorização do estado em terra da União e pediu multa de R$ 50 mil por dia (04/09). A Força Nacional só foi autorizada em 29/10 (portaria MJSP 1.336).
+    - Resultado: os dois empurraram, e a floresta queimou no meio.
+Common ground (o ponto que direita e esquerda concordam antes de tudo): "Terra pública ocupada por quem já é grande fazendeiro não ajuda o agro sério. Atrapalha: quem produz certinho perde mercado lá fora quando o Brasil vira notícia de desmatamento." Primeiro concorda, depois mostra quem lucrou.
+Rostos (clipe em movimento): Torrinho Torres discursando na Alepa em 30/06 (TV Alepa no YouTube) e o post dele de 11/08 anunciando a lei; Hana Ghassan (MDB · centro), governadora até 31/12; presidente da Alepa que promulgou (CONFERIR nome e partido no ato); Ministério da Justiça (portaria tardia).
+Ação no fim: e-mail/mensagem pra Alepa e pra governadora pedindo a revogação da lei 11.665/2026; apoio ao MPF; links nos comentários (Vota aí + cartinha pronta, com convite pra escrever com as próprias palavras).
+PARTE 2 · "Quem vai cuidar do fogo a partir de 1º de janeiro" · muito forte, nada saturado
+Gancho: "O novo governador do Pará prometeu combater o fogo desde o primeiro minuto." (verdade, ele criou o comitê CECOF em 01/12: dar o crédito)
+História:
+1. Dr. Daniel Santos (Podemos · centro-direita) ganhou no 1º turno e assume em janeiro.
+2. Segundo a Folha (24/11), ele tem mais de R$ 6,1 milhões em multas por desmatamento ilegal: R$ 1,4 mi do Ibama (279 ha em Tomé-Açu, 2024) e R$ 4,7 mi estadual e municipal (699 ha em Ipixuna do Pará, 2025). O MP do Pará diz que ele passou a fazenda pra um "laranja ambiental". Ele nega: diz que tudo é legal e que uma multa é de antes de ele comprar a área.
+3. A vice eleita, Ellayne D'Almeida (PL · direita), foi multada pelo Ibama por garimpo sem licença em Itaituba (13,6 ha). Ela nega ligação.
+4. O secretário de Meio Ambiente que ele escolheu, Vinícius Borba ("advogado do agro"), foi indiciado pela PF por incitação ao crime e obstrução de fiscalização, ligado à operação que tirou gado ilegal de... Ituna-Itatá (a terra da Parte 1). Tem multa de R$ 3,47 mi por destruir 346 ha no Xingu. Indiciamento não é condenação; ele nega.
+5. Daniel prometeu "acabar com as multas da Operação Curupira" (fiscalização estadual).
+6. Conexão (nossa missão de juntar os pontos): mesmo partido do autor da lei da Parte 1 (Podemos), secretário ligado à mesma terra indígena.
+Common ground: "Ninguém deixa a raposa cuidar do galinheiro, seja de direita ou de esquerda. Isso vale pra qualquer governo." Sem rótulo acusatório: mostrar os fatos e deixar a pergunta.
+Federal x estadual: deixar claro que fiscalizar área estadual e apagar fogo é dever do estado (Semas, Bombeiros, PM), e a União cuida das áreas federais (terra indígena, unidade federal). Por isso o secretário estadual importa tanto.
+Rostos: Dr. Daniel (visita ao Censipam em 01/12, discurso da vitória), Ellayne D'Almeida, Vinícius Borba (vídeos do Instagram dele @dr.viniciusborba.agro), Torrinho Torres (callback).
+Ação: cobrar publicamente o governador eleito antes da posse (comentar nas redes dele, e-mail pra equipe de transição) pedindo compromisso com as multas e com a fiscalização; "tem gente pedindo que ele reveja a escolha do secretário" (tom opcional, não ordem).
+PARTE 3 · "O Pará recusou ajuda?" (checagem) · já circulou, por isso fica em 3º
+Gancho (como o outro lado escreve): "O Pará não quer ajuda de ninguém." (vice-governador do Amazonas, Serafim Corrêa, PSB · centro-esquerda, 29-30/11)
+Linha do tempo:
+- 01/07: Segurança do Pará suspende o apoio policial às operações do ICMBio (o estado diz que foi depois de um disparo de arma numa operação e que passou a exigir planejamento junto).
+- 24/08: estado decreta alerta climático pelo El Niño.
+- 03/11 e 10/11: a PM e a Segurança Pública negam ao Ibama espaço pra pousar, abastecer e guardar helicópteros em Oriximiná, Alenquer, Monte Alegre e Almeirim, sem dar motivo no ofício.
+- 11/11: no dia seguinte, o estado decreta emergência ambiental e climática (120 dias). 13/11: emergência nível II nas áreas queimadas.
+- Depois do aval dos Bombeiros, a PM libera o espaço (cerca de 9 dias de atraso, segundo a referência; CONFERIR data exata).
+- 15/11: a União reconhece emergência em 61 cidades do Pará.
+- 30/11: Dino (STF) fala em "omissão grave" e dá 48h pro Pará explicar. 01/12: o Pará responde que não recusou ajuda e cita multas (258, R$ 50 mi).
+- 04/12: o Amazonas manda 30 bombeiros e 4 viaturas.
+Resposta à dúvida dela (explicar em 1 frase no vídeo): o caso de "só recebeu ajuda depois de decretar emergência" foi o do Amazonas em 2023 (ministro Waldez Góes): dinheiro da Defesa Civil federal só sai depois que o estado ou a cidade decreta emergência e a União reconhece. Desta vez é outra coisa: o Pará já tinha alerta desde agosto, e o problema foi a PM negar espaço pro helicóptero federal. O decreto de emergência veio um dia depois da negativa.
+Veredito (placar): "Recusou ajuda?" = MEIO TERMO. Negou apoio logístico por cerca de 9 dias e suspendeu escolta policial desde julho (verdade). "Não quer ajuda de ninguém" é exagero: aceitou dinheiro federal (1.048 brigadistas pagos pela União em 37 cidades, R$ 26 mi de ajuda humanitária) e recebeu os bombeiros do Amazonas.
+O que a União fez (pra quem culpa só o federal): brigadistas pagos, R$ 94 mi do Fundo Amazônia pro ICMBio (01/12), comitiva de ministros, emergência reconhecida em 61 cidades. Onde a União também falhou: demora da Força Nacional em Ituna-Itatá (callback da Parte 1) e o STF cobrando a União também. Peso, não empate: o atraso que travou o helicóptero foi estadual.
+Common ground: "Quando a casa do vizinho pega fogo, ninguém pergunta de que partido é o bombeiro."
+Rostos: Hana Ghassan (vídeo do evento do agro com o chapéu: achar original no YouTube, não copiar da referência), quem assinou o ofício da Segurança (CONFERIR: aparece "Ed-Lin Anselmo de Lima"), Serafim Corrêa (coletiva de 30/11, g1 AM), Flávio Dino, Almeirim no mapa (2ª cidade com mais focos em novembro).
+Ação: e-mail pra Segup e governadora pedindo o protocolo público de apoio às operações federais até o fim da seca; denúncia de fogo (193 / Ibama Linha Verde).
+4. Ações digitais (base pra todas as partes, links nos comentários)
+E-mails prontos (cartinha) pra: governadora Hana Ghassan (até 31/12), equipe de transição do Dr. Daniel, presidente da Alepa, MPF-PA. Sempre convidar a pessoa a escrever com as próprias palavras.
+Comentar nas redes oficiais (governadora, governador eleito, Torrinho): pressão que aparece.
+ManyChat (skill comenta-que-eu-mando): "Comenta FOGO que eu te mando os e-mails".
+Site Vota aí: página da série com os e-mails e a cartinha.
+Denúncia: 193 (fogo agora) e Ibama Linha Verde 0800 061 8080 (crime ambiental).
+5. Clipes pra buscar no YouTube (cada chat de roteiro busca os da sua parte)
+P1: TV Alepa, sessão de 30/06/2026 (discurso Torrinho Torres sobre APA Bacajaí); imagens Funai/MPF de Ituna-Itatá; Hana em agenda pública.
+P2: Dr. Daniel no Censipam (01/12) e discurso da vitória (04/10); Ellayne D'Almeida em ato público; Vinícius Borba em vídeos dele.
+P3: Serafim Corrêa coletiva 30/11 (g1 AM/TV Amazonas); Dino; Hana no evento com chapéu; helicópteros do Ibama.
+Quando não achar clipe: foto recortada (regra dela: clipe antes de foto).
+6. Skills que entram
+roteiro-storytelling (voz dela, gancho afirmação, retenção) + reel-pasta-roteiro-auditoria (pasta, ROTEIRO, TRANSCRIÇÕES, auditoria ChatGPT).
+auditoria-dissonancia: em toda parte, o que bolsonarista e agro vão responder ("é perseguição ao produtor", "o PT também atrasou").
+quem-tem-culpa: gráfico de % de responsabilidade estado x União, bom pra Parte 3 (e callback na 1).
+reel-placar-checagem: Parte 3 (MEIO TERMO).
+reel-timeline-jornalistica: Parte 1 (linha do tempo da lei até o fogo).
+coolonizacao-br / reel-colagem-jornalistica: rostos recortados + documentos (Parte 2, estilo "ficha").
+capa-reel, reel-som, reel-zona-segura, recados-na-tela, design-system-da-marca: em todas.
+comenta-que-eu-mando + site-votacao: ação.
+Ideia nova pra skill: "common ground primeiro" (abrir com um ponto que os dois lados concordam, antes do dado que divide). Sugestão: acrescentar no roteiro-storytelling.
+7. A conferir antes do roteiro
+Nome e partido do presidente da Alepa que promulgou a lei 11.665 (e se a governadora vetou ou deixou passar).
+Data exata em que a PM liberou o espaço pro Ibama.
+Nome e cargo de quem assinou o ofício da Segurança.
+Se a decisão contra a lei 11.665 vale só pra Ituna-Itatá.
+Fontes principais
+MPF-PA (26/08 e 08/09/2026); Mongabay (out/2026, "Anatomy of a land grab"); Opi (14/08/2026); O Liberal (03/11, 02/12, 04/12/2026); Folha via ICL (24/11/2026); Diário do Pará e Repórter Brasil (Borba, 23/10/2026); bpmoney (30/11/2026); Prodes/Inpe (16/10/2026); Imazon (outubro/2026); Agência Brasil (15/11/2026); Agência Gov (brigadistas, dez/2026).
+Referências recebidas (resources/)
+R1 · Tati Cantalejo · reel Dgps6blB89m (07/12/2026): helicóptero do Ibama negado pela PM, emergência no dia seguinte, Hana com chapéu, Dino 48h. Arquivos: resources/R1_video_tati-cantalejo.mp4 e R1_transcricao_tati-cantalejo.txt. Só ideia e fato: não mostrar a criadora nem copiar o exemplo do helicóptero de brinquedo.
+Referências antigas da peça v1_queimadas-para continuam em Meio Ambiente > v1_queimadas-amazonia-quem-responde > resources.
+
+8. DESIGN (vale pras 3 partes, colar no fim de cada prompt)
+Carregar a skill design-system-da-marca. Marca = News · Brasileirada. Design system News: https://claude.ai/artifact/8bm6uc62iB47uHVBLuMdqp (a prévia v2 https://claude.ai/artifact/P6qdr1qXbATJxPhBMf3CYb manda quando divergir).
+Gosto dela = ♥ da aba ⭐ Templates da planilha News — Content Control. Vale a ÚLTIMA linha FAVORITOS (em 03/12: 79,81,82,84,83,86,89,85,92,134,118,117,115,98,143,41,162,160,142,119,114,112,116,217,203). Depois, 5★ e 4★. Reler a aba, pode ter mudado.
+Templates são inspiração, não cópia. Compor algo novo por cena, sem repetir card já usado na v1_queimadas-para nem nas outras partes.
+Cada parte com cor principal própria, diferente das outras partes e da última peça postada (paleta Brasil: verde, amarelo, vermelho queimado; nada de azul-marinho). Capa e fotos de fundo diferentes entre as partes.
+Regras de reel-visual-rules: cabeça recortada com contorno fino, chip em 2 linhas, sem caixa branca sólida, sem emoji, texto enchendo a linha, nada estático por mais de 3 s, legenda falada em 2 linhas equilibradas, faixa "toque pra continuar" aos 0:50.
+Antes de mostrar: render lado a lado com 1 card ♥ no mesmo tamanho e escrever "Conferido com o Card N (News)".
+Até onde o chat vai: prévia animada completa (player de celular, voz grátis, clipes, chips). MP4 e voz paga só depois da aprovação dela.
+
+9. CORREÇÕES (08/12, 9h50 Miami, achadas pelos chats das partes)
+Torrinho Torres é REPUBLICANOS · direita (era Podemos em 2023 e MDB em 2025). NÃO é do mesmo partido do Dr. Daniel: a ligação "mesmo partido" da Parte 2 cai.
+Lei 11.665 de 23/07/2026, promulgada pelo presidente da Alepa, Chicão (Francisco Melo, União Brasil). A governadora não sancionou nem vetou.
+Fala do Serafim Corrêa foi em 29/11 (domingo), não 30/11.
+"9 dias" de atraso na base do Ibama: NÃO CONFIRMADO. Usar "liberado só depois do parecer dos Bombeiros de 12/11".
+23 alertas de fogo em Ituna-Itatá são ACUMULADOS até 13/10.
+Dr. Daniel: não achamos reportagem dizendo que ele é réu. Existe ação do MP Eleitoral (AIJE, 26/10) pedindo cassação e inelegibilidade, e ele foi afastado da prefeitura de Ananindeua em 2025 por suspeita de fraude em licitação. Só entra como sementinha, com fonte (MPF) e sem a palavra "réu".
+
+10. CORREÇÕES (08/12, 9h55 Miami)
+Corrige o item do "réu" acima: a Parte 2 achou que a Justiça recebeu a denúncia criminal do MP contra o Dr. Daniel em 02/06/2026 (TJPA, proc. 0800436-09.2026.8.14.0111, caso da fazenda em Ipixuna). Ele é réu nesse processo, não condenado. Fontes: Diário do Pará e DOL (mesmo grupo de mídia, ligado aos Barbalho): confirmar com uma fonte de fora antes de postar.
+A posse dos governadores eleitos em 2026 é em 6 de janeiro de 2027 (EC 111/2021), não 1º de janeiro.
+Existem 2 docs PADRAO-VISUAL na pasta resources da série (Partes 1 e 2 criaram ao mesmo tempo). Usar o mais completo (criado 14h50 UTC) e apagar o outro.
+
+10. Correções conferidas (Parte 1, 08/12/2026)
+Partido ATUAL do dep. Torrinho Torres = REPUBLICANOS (direita). Fontes: site oficial da Alepa, página Deputados, cartão "Torrinho · REP" (conferido em 08/12/2026); O Liberal 08/04/2026 e 05/10/2026 (reeleito pelo Republicanos); TV Alepa, sessão de 30/06/2026 (aos 38 min, ele é chamado para a liderança do Republicanos). Histórico: Podemos em 2023 (Diário do Pará 03/02/2023), MDB em abr/2025 (Diário do Pará 23/04/2025). As menções a Podemos e MDB eram de antes de abril de 2026. Isto também muda a "conexão Podemos" da Parte 2.
+Autoria da Lei 11.665/2026 (APA Bacajaí) = Torrinho Torres. Fontes: O Liberal 30/06/2026 ("projeto do deputado Torrinho Torres (Republicanos)"); Mongabay 19/10/2026; discurso dele na tribuna defendendo a criação da APA na sessão da TV Alepa de 30/06/2026 (youtube.com/watch?v=sWPHRbTvJvY, por volta de 3:31:30). O texto da lei não traz o autor; traz a promulgação pelo presidente da Alepa, Chicão (Francisco Melo), em 23/07/2026, pelos §§ 3º e 7º do art. 108 da Constituição do Pará.
+Governadora Hana Ghassan (MDB): não sancionou nem vetou (lei promulgada pela Alepa).
+Decisão da Justiça Federal de 26/08: vale só para a área da terra indígena; a lei não foi anulada.
+Força Nacional: estava na área até julho e não foi renovada; portaria MJSP 1.336 assinada em 29/10 e em vigor no DOU de 03/11.
+
+
+
+=== TAREFAS ===
+Pesquise sozinho na web primeiro e só depois confira as fontes citadas nos docs, sem se limitar a elas.
+1. HISTÓRIA E ORDEM DA SÉRIE: as 3 partes contam uma história só? A ordem P1 > P2 > P3 funciona? O que se repete entre as partes (cortar de uma) e o que falta ligar? Cada parte se sustenta sozinha pra quem não viu as outras?
+2. CONFUSO OU RÁPIDO DEMAIS: por parte, cite a fala (com o tempo ou o número da cena) que um leigo não entenderia ou que passa rápido demais, e a correção em uma frase.
+3. INFORMAÇÃO NOVA x ÓBVIA: o que é novidade de verdade pro público e o que todo mundo já sabe (pode sair ou encurtar).
+4. FATOS: só o que está errado ou desatualizado: frase, problema, correção, fonte com link.
+5. EQUILÍBRIO e RESPONSABILIDADE: estado x governo federal x Alepa x governadora; algum lado ficou leve ou pesado demais sem dado?
+6. VISUAL POR CENA: para cada parte, sugestões concretas de visual por cena (o que mostrar na tela), e VÍDEOS OU FOTOS DE FUNDO reais com link direto (YouTube com minuto, Agência Brasil, Agência Pará, Alepa, MPF, Funai, Wikimedia), dizendo de qual cena é cada um.
+7. ALCANCE: palavras que podem cortar alcance no Instagram e a troca.
+8. Critério de aceite: o que precisa mudar pra você aprovar cada parte.
+Não reescreva os roteiros inteiros. Responda em tabelas curtas ou listas numeradas, por parte. Se nada material em algum item: NO MATERIAL GAP.
