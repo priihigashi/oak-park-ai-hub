@@ -1,0 +1,33 @@
+name: tmp_tts_lucro
+on:
+  push:
+    branches: [tmp/lucro-trab]
+    paths: ['tts_lucro/lines.json']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q edge-tts
+      - run: |
+          python - <<'PY'
+          import json,asyncio,edge_tts
+          L=json.load(open('tts_lucro/lines.json'))
+          async def go():
+            for k,t in L:
+              c=edge_tts.Communicate(t,'pt-BR-ThalitaNeural',rate='+15%',boundary='WordBoundary')
+              W=[];f=open(f'tts_lucro/{k}.mp3','wb')
+              async for ch in c.stream():
+                if ch['type']=='audio': f.write(ch['data'])
+                elif ch['type']=='WordBoundary': W.append([ch['offset']/1e7,ch['text']])
+              f.close(); json.dump(W,open(f'tts_lucro/{k}.json','w'),ensure_ascii=False)
+          asyncio.run(go())
+          PY
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add tts_lucro; git commit -m "tts out" || exit 0
+          git push
