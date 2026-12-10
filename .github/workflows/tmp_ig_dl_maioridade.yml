@@ -11,41 +11,47 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q -U yt-dlp faster-whisper
+      - run: pip install -q -U yt-dlp faster-whisper numpy
       - name: baixar
         run: |
-          mkdir -p ig_out/r1_frames
-          yt-dlp --write-info-json -o 'ig_out/r1.%(ext)s' 'https://www.instagram.com/reel/DgtFSpUNqOr/' 2>&1 | tee ig_out/r1_dl_log.txt || true
+          mkdir -p ig_out/r2_frames
+          yt-dlp --write-info-json -o 'ig_out/r2.%(ext)s' 'https://www.instagram.com/reel/DgvuF9ogmA9/' 2>&1 | tee ig_out/r2_dl_log.txt || true
           ls -la ig_out
       - name: processar
         continue-on-error: true
         run: |
-          python - <<'EOF' 2>&1 | tee ig_out/r1_log.txt
+          python - <<'EOF' 2>&1 | tee ig_out/r2_log.txt
           import json,glob,subprocess,os
-          vids=[f for f in glob.glob('ig_out/r1.*') if f.endswith(('.mp4','.webm','.mkv'))]
-          if not vids: open('ig_out/r1_meta.txt','w').write('DOWNLOAD FALHOU'); raise SystemExit(0)
+          vids=[f for f in glob.glob('ig_out/r2.*') if f.endswith(('.mp4','.webm','.mkv'))]
+          if not vids: open('ig_out/r2_meta.txt','w').write('DOWNLOAD FALHOU'); raise SystemExit(0)
           v=vids[0]
-          ij=glob.glob('ig_out/r1*.info.json')
+          ij=glob.glob('ig_out/r2*.info.json')
           if ij:
             d=json.load(open(ij[0]))
-            open('ig_out/r1_meta.txt','w').write(f"autor: {d.get('uploader')} / {d.get('channel')}\ndata: {d.get('upload_date')}\nduracao: {d.get('duration')}\nlegenda:\n{d.get('description')}\n")
+            open('ig_out/r2_meta.txt','w').write(f"autor: {d.get('uploader')} / {d.get('channel')}\ndata: {d.get('upload_date')}\nduracao: {d.get('duration')}\nlegenda:\n{d.get('description')}\n")
             for f in ij: os.remove(f)
           dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v]).strip())
           for i in range(20):
             t=dur*(i+0.5)/20
-            subprocess.run(['ffmpeg','-loglevel','error','-ss',str(t),'-i',v,'-frames:v','1','-vf','scale=300:-1',f'ig_out/r1_frames/f{i:02d}.jpg'])
-          subprocess.run(['ffmpeg','-loglevel','error','-i',v,'-vf','scale=-2:720','-c:v','libx264','-crf','30','-preset','veryfast','-c:a','aac','-b:a','64k','ig_out/r1_video.mp4'])
+            subprocess.run(['ffmpeg','-loglevel','error','-ss',str(t),'-i',v,'-frames:v','1','-vf','scale=300:-1',f'ig_out/r2_frames/f{i:02d}.jpg'])
+          subprocess.run(['ffmpeg','-loglevel','error','-i',v,'-vf','scale=-2:720','-c:v','libx264','-crf','30','-preset','veryfast','-c:a','aac','-b:a','64k','ig_out/r2_video.mp4'])
           from faster_whisper import WhisperModel
           m=WhisperModel('small',compute_type='int8')
-          segs,_=m.transcribe(v,language='pt')
-          with open('ig_out/r1_tx.txt','w') as f:
-            for s in segs: f.write(f'[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n')
+          import numpy as np
+          def tx(src,out):
+            raw=subprocess.run(['ffmpeg','-loglevel','error','-i',src,'-f','f32le','-ac','1','-ar','16000','-'],capture_output=True).stdout
+            segs,_=m.transcribe(np.frombuffer(raw,np.float32),language='pt')
+            with open(out,'w') as f:
+              for s in segs: f.write(f'[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n')
+          tx(v,'ig_out/r2_tx.txt')
           os.remove(v)
+          if os.path.exists('ig_out/r1.mp4') and not os.path.exists('ig_out/r1_tx.txt'):
+            tx('ig_out/r1.mp4','ig_out/r1_tx.txt')
           EOF
       - name: commit
         if: always()
         run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
-          git add ig_out; git commit -m 'ig_out r1' || exit 0
+          git add ig_out; git commit -m 'ig_out r2' || exit 0
           git push || (git pull --rebase && git push)
-# rerun 2
+# r2
