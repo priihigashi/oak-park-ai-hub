@@ -1,11 +1,11 @@
 [
  {
   "id": "c1",
-  "fala": "Em três dias, o corte nas emendas, o dinheiro que cada deputado e senador indica pra cidade dele, encolheu de dezessete bilhões pra menos de seis."
+  "fala": "Se você viu ontem que o ajuste fiscal ia usar o dinheiro do Fundeb, o fundo da escola pública, pra pagar merenda e transporte: essa parte saiu do texto no Senado. Mas outra regra do Fundeb ficou."
  },
  {
   "id": "c2",
-  "fala": "E não foi a única coisa que saiu do ajuste fiscal. Ajuste é troca: aperta aqui pra outra coisa passar. Essa semana teve quatro trocas."
+  "fala": "E essa foi só uma das trocas. Ajuste fiscal é troca: aperta aqui pra outra coisa passar. Essa semana teve mais três."
  },
  {
   "id": "c3",
@@ -13,34 +13,30 @@
  },
  {
   "id": "c4",
-  "fala": "Troca um. O governo queria cobrar o imposto mínimo de quem ganha mais de seiscentos mil por ano com o agro. O relator na Câmara, Cláudio Cajado, tirou. Eram seis bilhões só em dois mil e vinte e sete. E o projeto passou com folga."
+  "fala": "Troca um. O governo queria cobrar o imposto mínimo de quem ganha mais de seiscentos mil por ano com o agro. O relator na Câmara, Cláudio Cajado, tirou. O governo abriu mão de uns seis bilhões em dois mil e vinte e sete. E o projeto passou com folga."
  },
  {
   "id": "c5",
-  "fala": "Troca dois. Pra ter voto no Senado, o corte nas emendas caiu de trinta pra dez por cento. E mesmo esse corte só vale se a dívida do governo estiver subindo."
+  "fala": "Troca dois. O governo propôs cortar trinta por cento das emendas, o dinheiro que cada deputado e senador indica pra cidade dele. Uns dezessete bilhões. O relator no Senado, Camilo Santana, baixou pra dez por cento, menos de seis bilhões, num acordo pra ter voto. E esse corte só acontece se a dívida crescer em relação ao tamanho da economia."
  },
  {
   "id": "c6",
-  "fala": "Troca três. No mesmo texto, voltou a doação de empresa pra campanha, até o valor que for cortado do fundo eleitoral. O Supremo tinha proibido isso em dois mil e quinze."
+  "fala": "Troca três. A pedido do presidente do Senado, Davi Alcolumbre, o relator pôs no texto a volta da doação de empresa pra campanha, com limite, e só se o corte for acionado. O Supremo tinha proibido esse tipo de doação em dois mil e quinze. Ainda é proposta."
  },
  {
   "id": "c7",
-  "fala": "Troca quatro, essa a favor da escola. Se você viu ontem que o governo ia usar o Fundeb, o fundo da escola pública, pra pagar merenda e transporte: essa parte saiu do texto no Senado. Só que são uns sete bilhões a menos de economia."
- },
- {
-  "id": "c8",
   "fala": "E aqui entra o ajuste de novembro. Ele tirou desconto de imposto de empresa e deixou de fora banco, éle cê í e éle cê á, e emendas. Agora os três entraram. Os dois primeiros passaram na Câmara. O terceiro encolheu."
  },
  {
+  "id": "c8",
+  "fala": "E se você tem éle cê í ou éle cê á, calma: título emitido até o fim deste ano continua sem imposto, mesmo se você comprar depois. Os cinco por cento são sobre o rendimento dos títulos novos, de dois mil e vinte e sete em diante."
+ },
+ {
   "id": "c9",
-  "fala": "E se você tem éle cê í ou éle cê á, calma: o que você já tem continua sem imposto. Os cinco por cento valem pra aplicação feita a partir de dois mil e vinte e sete."
+  "fala": "Então, quem foi poupado? O agro, do imposto mínimo. O Congresso, de boa parte do corte nas emendas. E a merenda e o transporte da escola. Quem paga, no papel, é banco, big tech e quem investir em título novo. E parte disso pode ser repassada pra você."
  },
  {
   "id": "c10",
-  "fala": "Então, quem cedeu? O agro, o Congresso nas emendas, e o governo no Fundeb. Quem continua pagando: banco, big tech, e quem investir em éle cê í daqui pra frente."
- },
- {
-  "id": "c11",
   "fala": "Comenta LISTA que eu te mando os contatos pra cobrar cada voto. E segue o Tentando Chegar Até Você."
  }
 ]
