@@ -1,0 +1,48 @@
+name: tmp_conselho_desmat
+on:
+  push:
+    branches: [tmp-desmat-p1]
+    paths: ['council/PACKET_serie-desmatamento.txt']
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: tmp-desmat-p1}
+      - name: Rodar revisao
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          key=os.environ["OPENAI_API_KEY"]; packet=open("council/PACKET_serie-desmatamento.txt").read()
+          models=["gpt-5.6-terra","gpt-6-sol","gpt-5.6","gpt-5.5","gpt-5","gpt-4.1"]
+          log=[]; result=None
+          def call(model, tools):
+              body={"model":model,"input":packet}
+              if tools: body["tools"]=[{"type":"web_search"}]
+              req=urllib.request.Request("https://api.openai.com/v1/responses",data=json.dumps(body).encode(),headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
+              with urllib.request.urlopen(req,timeout=1200) as r: return json.load(r)
+          for m in models:
+              for tools in (True, False):
+                  try:
+                      j=call(m,tools)
+                      text="".join(c.get("text","") for o in j.get("output",[]) if o.get("type")=="message" for c in o.get("content",[]))
+                      if text.strip(): result=(m,tools,text,j.get("usage")); break
+                      log.append(f"{m} tools={tools}: vazio")
+                  except urllib.error.HTTPError as e: log.append(f"{m} tools={tools}: HTTP {e.code} {e.read().decode()[:300]}")
+                  except Exception as e: log.append(f"{m} tools={tools}: {e}")
+              if result: break
+          with open("council/review_serie-desmatamento.md","w") as f:
+              if result:
+                  m,tools,text,usage=result
+                  f.write(f"MODELO: {m} | busca na web: {tools} | uso: {json.dumps(usage)}\n\n{text}\n")
+              f.write("\n\n--- LOG ---\n"+"\n".join(log)+"\n")
+          PY
+      - if: always()
+        run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add council && git commit -m "tmp: conselho desmat" && (git push || (git pull --rebase && git push))
