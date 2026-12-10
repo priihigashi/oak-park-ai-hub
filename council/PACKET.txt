@@ -1,0 +1,68 @@
+REVIEWER RULES: you are an independent auditor; read-only; answer in Portuguese; do not invoke skills, commands, agents or tools other than web search; verdict APPROVE / APPROVE WITH CHANGES / REJECT with numbered concrete findings only.
+
+USAGE RECEIPT: UNAVAILABLE, qualitative guard only.
+
+=== O QUE ELA DISSE (verbatim, 10/12/2026) ===
+Eu preciso que você vá no chat do ajuste fiscal. Eu quero um chat novo. Queria um chat novo, ajuste fiscal. 1, 2 e 3, né? Fala para eles olharem todos os resources, dá uma olhada na transcrição de todos os resources, ver se eles deixaram alguma coisa importante para trás, para cada parte. Dá uma olhada no news, ver se eles estão todos up to date, se eles estão muito desatualizados. Se teria um novo ângulo, talvez, que a gente deveria ver ali, já que a matéria tá ficando velha. Para ficar fácil de entender, mas a gente tem que tentar não ficar indo muito para basics, mas fazer conexão, né, com o que tá acontecendo agora, com o ajuste fiscal anterior, o que mudou, entendeu? Coisas, detalhes que às vezes tem que falar numa frase curta, não, né, enfim. E aí agora, por exemplo, vou te dar um exemplo de um conteúdo que focou na educação, né, mas eu não gosto muito de conteúdo que foca em um assunto só e não fala dos outros, porque eu acho que tudo também nos ajustes fiscal é compromising, né? Então, às vezes, eles apertam aqui, uma coisa aqui, uma ali, para fazer a outra coisa passar. Mas, de qualquer maneira, eu não tô falando que esse vídeo é isso, tá? Tô só me adiantando. Quero que vocês olhem, porque eu tô vendo que eles estão indo para uma maneira mais explicativa e didática, que é o que eu também quero fazer. Quero que as pessoas entendam. Eu quero pensar o que talvez elas não estão entendendo desses vídeos, e aqui elas entendam. https://www.instagram.com/reel/Dgu5jWUhdpM/ Só que eu não espero mais muitas visualizações, porque a gente tá demorando muito pra postar. Então, muita gente já postou o meu vídeo, muita gente vai passar agora. Entendeu? Então, a gente tem que ter um diferencial, porque esse vídeo já tá ficando velho. Então, pra pessoa assistir, também você tem que ter um hook que faz. Eu sei que você já... Não é que você fala isso, né? Mas assim, tem que ter alguma coisa diferente no começo, porque senão não vão assistir.
+
+=== O QUE O CLAUDE ENTENDEU ===
+Revisar as 3 peças da série Ajuste fiscal (Parte 1 'De onde dá pra tirar', feita pro ajuste de novembro PLP 299; Parte 2 'Quem paga a conta', pacote de 7/12; Parte 3 'Chamada pra ação', corte de 30% das emendas), listar o que ficou de fora dos resources, atualizar com as notícias de 9 e 10/12, propor ângulo e gancho novos porque o assunto tem mais de 24 horas, mostrar as TROCAS (não um assunto só), ligar o ajuste de novembro ao de dezembro, e entregar a primeira peça revisada. A primeira peça virou 'A troca'.
+
+=== REGRAS DELA QUE VALEM ===
+- Página @tentandochegaratevoce, público leigo e com viés de confirmação; dizer a conclusão em voz alta; mostrar os dois lados com peso, sem falso empate; toda pessoa na tela com nome, partido e chip de ideologia do partido (azul direita, vermelho esquerda); toda afirmação tem dono; sem rótulo acusatório.
+- O mais importante no primeiro minuto; os 10 primeiros segundos ensinam algo; alvo abaixo de 3 min; um assunto por bloco; nada duplicado; sem frase que só anuncia; termo técnico com explicação simples; sigla apresentada.
+- Se uma afirmação sobre político saiu em reportagem, pode entrar; só fala do próprio político, não.
+- Idade da notícia: passou de 24 horas, precisa de ângulo novo e gancho diferente.
+- CTA do ajuste fiscal: só 'comenta LISTA' e 'segue o Tentando Chegar Até Você'.
+
+=== REVISÃO DA SÉRIE FEITA PELO CLAUDE (posição cega, selada antes da sua resposta) ===
+IDADE: anúncio (7/12) mais de 72 h; acordo das emendas 30% pra 10% (9/12 tarde) ~20 h; PL 6.155 aprovado na Câmara 361 a 122 (9/12 noite) ~13 h; LDO 2027 na comissão (9/12 noite) ~14 h; PEC 26 no Senado votando hoje 10/12 desde 10h de Brasília; Fundeb retirado da PEC (madrugada 10/12) menos de 10 h. As 3 peças passaram de 24 h e estão desatualizadas.
+O QUE MUDOU: novembro PLP 299 virou lei (Senado 45 a 31, Câmara 353 a 128), sem bancos e sem emendas. Dezembro em duas portas: PEC 26 (cortes, Senado primeiro, relator Camilo Santana PT-CE) e PL 6.155 (impostos, Câmara primeiro, autor Paulo Pimenta PT-RS, relator Cláudio Cajado PP-BA). PL 6.155: CSLL bancos 20 pra 25%; Cide-Digital 5% big techs; IR 5% na fonte em LCI/LCA/CRI/CRA/LIG só títulos novos a partir de 2027; Cajado tirou o IR mínimo do agro (6 bi em 2027, 25,4 bi até 2030); vapes incluídos por Cajado e derrubados por destaque do PSB. PEC 26: emendas 30 pra 10% (17,2 pra 5,7 bi); fundo partidário fora; eleitoral 30%; doação de empresa até o valor cortado do fundo eleitoral (sugestão atribuída a Alcolumbre, 1 fonte); Fundeb retirado (~7 bi/ano); 1,8% para todos os Poderes; salários pela inflação (emenda de Rogerio Marinho PL-RN); Zona Franca fora do corte de benefícios; urgência 52 a 23. LDO 2027: meta 73,2 bi; até 57,5 bi em emendas; 'emendas protegidas' é meia verdade (relator Eduardo Gomes PL-TO recuou da blindagem total; individuais e de bancada protegidas só de bloqueio extra; comissão sem proteção; não reeleito pode indicar emenda de 2027).
+DESATUALIZADO Parte 1: '8 bi da saúde e estados' (PLP 299, já lei); CSLL +2 (governo pôs +5); LCI/LCA 'relator do PT tirou em 2025' (voltou); emendas sem corte (agora 10%). Ainda vale: JCP (checar), supersalários, militares, fortunas, mordomias, dívidas rurais.
+DESATUALIZADO Parte 2: 17 bi emendas (agora 5,7); agro 6 bi (saiu); LCI/LCA via IOF (virou IR 5% só título novo); Fundeb 7,5 (saiu); 78+22 bi (conta antiga). Ainda vale: 16 bi INSS (checar), precatórios 15, 1,8%, BPC.
+DESATUALIZADO Parte 3: o eixo inteiro era corte de 30% das emendas; abaixo-assinado pede 30%; Magno Malta como apoio fraco.
+FICOU DE FORA: Lindbergh (PT) pediu em novembro CSLL dos bancos e LCI/LCA, e Talíria Petrone (PSOL) perguntou por que não cortar emendas; os três entraram agora (fio novembro x dezembro). Parte 2: print de comentário pedido como foco; R5 Tamir: 16 bi incluem benefício tributário; comentário do R3 contestando 'aumento do Fundeb'; contribuinte legal x quem paga de fato. Parte 3: ponte pro vídeo 2 e mostrar o que vai na DM. R8 Jones Manoel (9/12): só Fundeb; a parte de merenda e transporte saiu; dúvida aberta: o tempo integral 4% pra 8% ficou?
+O QUE AS PESSOAS NÃO ENTENDEM: duas portas em Casas diferentes; corte condicional ao gatilho da dívida; 1,8% é limite de crescimento e não corte; LCI/LCA antigas seguem isentas; o Fundeb de ontem já saiu; cada coisa que sai tem preço.
+ÂNGULO: 'A troca', 4 trocas da semana + elo com novembro. Gancho principal: 'Em três dias, o corte nas emendas encolheu de 17 bilhões pra menos de 6.' Alternativos: (a) 'O vídeo do Fundeb que você viu ontem já tá velho: essa parte saiu do texto.' (b) 'Se você tem LCI, calma. Mas se vai aplicar em 2027, isso muda.' (c) 'Pra passar o imposto dos bancos, alguém teve que sair do pacote. Adivinha quem.'
+PLANO: Peça 1 A TROCA (hoje). Peça 2 QUEM PAGA A CONTA versão dezembro (banco e repasse, big tech, LCI com conta de 5% do rendimento, INSS 16 bi com 'inclui benefício tributário', precatórios, gatilho e 1,8%). Peça 3 O QUE AINDA DÁ PRA MUDAR (funde Partes 1 e 3: PL vai pro Senado, PEC vai pra Câmara; o que da lista de novembro não entrou; um pedido só, comenta LISTA).
+
+=== PEÇA 1 'A TROCA' · NARRAÇÃO v1 (voz grátis Thalita, cerca de 1:55) ===
+1. [c1] Em três dias, o corte nas emendas, o dinheiro que cada deputado e senador indica pra cidade dele, encolheu de dezessete bilhões pra menos de seis.
+2. [c2] E não foi a única coisa que saiu do ajuste fiscal. Ajuste é troca: aperta aqui pra outra coisa passar. Essa semana teve quatro trocas.
+3. [c3] Antes, entenda as duas portas. Imposto vai num projeto de lei: a Câmara aprovou ontem, e agora vai pro Senado. Corte de gasto vai na Constituição: o Senado tá votando hoje, e depois vai pra Câmara.
+4. [c4] Troca um. O governo queria cobrar o imposto mínimo de quem ganha mais de seiscentos mil por ano com o agro. O relator na Câmara, Cláudio Cajado, tirou. Eram seis bilhões só em dois mil e vinte e sete. E o projeto passou com folga.
+5. [c5] Troca dois. Pra ter voto no Senado, o corte nas emendas caiu de trinta pra dez por cento. E mesmo esse corte só vale se a dívida do governo estiver subindo.
+6. [c6] Troca três. No mesmo texto, voltou a doação de empresa pra campanha, até o valor que for cortado do fundo eleitoral. O Supremo tinha proibido isso em dois mil e quinze.
+7. [c7] Troca quatro, essa a favor da escola. Se você viu ontem que o governo ia usar o Fundeb, o fundo da escola pública, pra pagar merenda e transporte: essa parte saiu do texto no Senado. Só que são uns sete bilhões a menos de economia.
+8. [c8] E aqui entra o ajuste de novembro. Ele tirou desconto de imposto de empresa e deixou de fora banco, LCI e LCA, e emendas. Agora os três entraram. Os dois primeiros passaram na Câmara. O terceiro encolheu.
+9. [c9] E se você tem LCI ou LCA, calma: o que você já tem continua sem imposto. Os cinco por cento valem pra aplicação feita a partir de dois mil e vinte e sete.
+10. [c10] Então, quem cedeu? O agro, o Congresso nas emendas, e o governo no Fundeb. Quem continua pagando: banco, big tech, e quem investir em LCI daqui pra frente.
+11. [c11] Comenta LISTA que eu te mando os contatos pra cobrar cada voto. E segue o Tentando Chegar Até Você.
+
+=== O QUE APARECE EM CADA CENA (prévia v1) ===
+c1 papel; foto do Congresso; título CORTE NAS EMENDAS; R$ 17 BI riscado; R$ 5,7 BI. Letra miúda: proposta 7/12 30% = 17,2 bi; acordo Senado 9/12 10% = 5,7 bi.
+c2 AJUSTE É TROCA; balança que inclina; APERTA AQUI / PASSA LÁ; bolinhas 1 2 3 4.
+c3 DUAS PORTAS: IMPOSTOS (PL 6.155, Câmara 361 a 122, agora vai pro Senado) | CORTES (PEC, Senado vota hoje, depois Câmara).
+c4 foto de colheita; TROCA 1 AGRO; IMPOSTO MÍNIMO DO AGRO SAIU; quem ganha mais de R$ 600 mil por ano; chip Cláudio Cajado PP-BA direita (foto pendente); – R$ 6 bi em 2027.
+c5 foto do Congresso; TROCA 2 EMENDAS; barra 30% que encolhe pra 10%; 'do corte proposto sobrou um terço'; SÓ VALE SE A DÍVIDA ESTIVER SUBINDO. Letra miúda sobre a LDO 2027.
+c6 foto de Davi Alcolumbre; TROCA 3 CAMPANHA; DOAÇÃO DE EMPRESA VOLTA; chip Alcolumbre União-AP centro-direita; 'até o valor cortado do fundo eleitoral'; selo STF proibiu em 2015.
+c7 fundo verde; TROCA 4 ESCOLA; O FUNDEB FICA; ícones merenda e transporte; – R$ 7 bi de economia.
+c8 NOVEMBRO x DEZEMBRO: novembro ✓ desconto de imposto de empresa, ✗ banco, ✗ LCI e LCA, ✗ emendas | dezembro ✓ banco, ✓ LCI e LCA (Câmara), ↓ emendas encolheu.
+c9 foto de dinheiro; SE VOCÊ TEM LCI OU LCA: o que você já tem continua sem imposto | aplicação nova a partir de 2027: 5% de imposto no rendimento.
+c10 PLACAR DA SEMANA: QUEM CEDEU (agro; Congresso nas emendas; governo no Fundeb) | QUEM PAGA (bancos; big techs; LCI nova).
+c11 fundo amarelo; COMENTA LISTA; contatos pra cobrar cada voto; segue @tentandochegaratevoce.
+
+=== FONTES QUE O CLAUDE USOU (pesquise sozinho primeiro, depois confira, sem se limitar a elas) ===
+O Globo via Tribuna do Sertão 9/12 (acordo das emendas); Times Brasil 10/12 (tabela proposta x texto da PEC 26); InfoMoney/Estadão 10/12 (PL 6.155); Itatiaia 7/12 (IR mínimo do agro); Agência Senado e Correio Braziliense 9/12 (LDO 2027); Agência Senado 10/12 (votação retomada); Congresso em Foco e Brasil de Fato (PLP 299 353 a 128); STF ADI 4650; reels R8 Jones Manoel, R3 Isadora Brizola, R5 Tamir Felipe; transcrições de novembro (Lindbergh e Talíria).
+
+=== TAREFAS ===
+1. GAP CHECK: o que ela pediu e sumiu, foi suavizado ou foi adicionado. As trocas aparecem? A conexão novembro x dezembro está clara? O gancho é diferente do que todo mundo postou?
+2. FATOS: só o que está errado ou desatualizado agora (frase, problema, correção, fonte com link). Inclua o resultado da votação da PEC 26 no Senado em 10/12 se já existir, e se a doação de empresas e o fim do uso do Fundeb ficaram no texto aprovado. Diga se o tempo integral do Fundeb (4% pra 8%) saiu e se a meta de 16 bi em revisão de benefícios do INSS continua.
+3. EQUILÍBRIO entre os lados: algum lado vai dizer com razão que foi poupado? O relator que baixou as emendas é do PT; está claro o suficiente?
+4. ALCANCE: palavras que podem cortar alcance no Instagram.
+5. CLAREZA: avó, adolescente e quem não entende de política entendem cada cena? Onde travam?
+6. PARTES 2 e 3: para cada uma, o que está desatualizado e o que manter; o plano de reorganizar a série faz sentido?
+7. GANCHO: qual dos ganchos prende mais e por quê.
+8. Critério de aceite: o que precisa mudar para a Peça 1 ir ao ar hoje.
+Não reescreva o conteúdo. Se tiver uma versão sua, ponha no fim sob o título VERSÃO CHATGPT.
+Se nada material: NO MATERIAL GAP.

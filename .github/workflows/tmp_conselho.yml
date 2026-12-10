@@ -1,0 +1,49 @@
+name: tmp-conselho
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['council/PACKET.txt']
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: revisar
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          MODELS: "gpt-6-sol,gpt-5.6-terra,gpt-5.6,gpt-5.5,gpt-5"
+        run: |
+          mkdir -p council_out
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          key=os.environ["OPENAI_API_KEY"]; packet=open("council/PACKET.txt").read()
+          log=[]; result=None
+          for m in [x.strip() for x in os.environ["MODELS"].split(",") if x.strip()]:
+              for tools in (True, False):
+                  body={"model":m,"input":packet}
+                  if tools: body["tools"]=[{"type":"web_search"}]
+                  try:
+                      req=urllib.request.Request("https://api.openai.com/v1/responses",data=json.dumps(body).encode(),headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
+                      with urllib.request.urlopen(req,timeout=1200) as r: j=json.load(r)
+                      text="".join(c.get("text","") for o in j.get("output",[]) if o.get("type")=="message" for c in o.get("content",[]))
+                      if text.strip(): result=(m,tools,text,j.get("usage")); break
+                      log.append(f"{m} tools={tools}: vazio")
+                  except urllib.error.HTTPError as e: log.append(f"{m} tools={tools}: HTTP {e.code} {e.read().decode()[:300]}")
+                  except Exception as e: log.append(f"{m} tools={tools}: {e}")
+              if result: break
+          with open("council_out/review.md","w") as f:
+              if result: f.write(f"MODELO: {result[0]} | busca na web: {result[1]} | uso: {json.dumps(result[3])}\n\n{result[2]}\n")
+              f.write("\n\n--- LOG DE TENTATIVAS ---\n"+"\n".join(log)+"\n")
+          PY
+      - name: gravar
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add council_out
+          git commit -m "council out"
+          for i in 1 2 3 4; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 7; done
