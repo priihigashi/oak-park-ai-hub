@@ -1,0 +1,12 @@
+uploader: Newsmax
+uploader_id: 1234899211
+channel: newsmax
+upload_date: 20261209
+timestamp: 1796842299
+duration: None
+like_count: 1015
+comment_count: 61
+webpage_url: https://www.instagram.com/reel/DgvQ1hBuV9W/
+
+CAPTION:
+Rubio on Venezuela: "The involvement of Western companies, particularly American companies, is going to help Venezuela make money for their people and produce more oil."
