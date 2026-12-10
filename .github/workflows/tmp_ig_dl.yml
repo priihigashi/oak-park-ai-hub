@@ -1,0 +1,58 @@
+name: tmp_ig_dl
+on:
+  push:
+    branches: [tmp/debunk-dgvy]
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    env:
+      URL: "https://www.instagram.com/reel/DgvYUMfinG2/"
+      TAG: "r1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U yt-dlp faster-whisper
+      - name: download
+        run: |
+          mkdir -p ig_out
+          yt-dlp --write-info-json -o "ig_out/${TAG}.%(ext)s" "$URL" || echo DLFAIL > ig_out/${TAG}_error.txt
+      - name: transcribe
+        run: |
+          python - <<'EOF'
+          import json,glob,os
+          tag=os.environ['TAG']
+          vids=[f for f in glob.glob(f'ig_out/{tag}.*') if not f.endswith('.json')]
+          if not vids: raise SystemExit(0)
+          v=vids[0]
+          from faster_whisper import WhisperModel
+          m=WhisperModel('small',compute_type='int8')
+          segs,info=m.transcribe(v)
+          with open(f'ig_out/{tag}_tx.txt','w') as f:
+            f.write(f'LANG {info.language}\n')
+            for s in segs: f.write(f'[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n')
+          j=glob.glob(f'ig_out/{tag}*.info.json')
+          if j:
+            d=json.load(open(j[0]))
+            with open(f'ig_out/{tag}_meta.txt','w') as f:
+              for k in ['uploader','uploader_id','channel','upload_date','timestamp','duration','like_count','comment_count','webpage_url']:
+                f.write(f'{k}: {d.get(k)}\n')
+              f.write('\nCAPTION:\n'+str(d.get('description'))+'\n')
+            os.remove(j[0])
+          dur=float(os.popen(f'ffprobe -v error -show_entries format=duration -of csv=p=0 "{v}"').read().strip() or 60)
+          os.makedirs(f'ig_out/{tag}_frames',exist_ok=True)
+          for i in range(20):
+            t=dur*(i+0.5)/20
+            os.system(f'ffmpeg -loglevel error -ss {t:.2f} -i "{v}" -frames:v 1 -vf scale=300:-1 ig_out/{tag}_frames/f{i:02d}.jpg')
+          os.system(f'ffmpeg -loglevel error -i "{v}" -vf scale=-2:720 -c:v libx264 -crf 30 -preset veryfast -c:a aac -b:a 96k ig_out/{tag}_video.mp4')
+          os.remove(v)
+          EOF
+      - name: commit
+        run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add ig_out; git commit -m "ig_out r1" || exit 0
+          git push || (git pull --rebase && git push)
