@@ -1,0 +1,52 @@
+name: tmp-tts
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['tts/linhas.json']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: voz gratis
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts
+          mkdir -p tts_out
+          python3 - <<'PY'
+          import json, asyncio, edge_tts, subprocess, os
+          VOICE = os.environ.get("VOICE", "pt-BR-ThalitaMultilingualNeural")
+          RATE = "+8%"
+          linhas = json.load(open("tts/linhas.json"))
+          async def one(i, t):
+              c = edge_tts.Communicate(t, VOICE, rate=RATE, boundary="WordBoundary")
+              words = []
+              with open(f"tts_out/l{i:02d}.mp3", "wb") as f:
+                  async for ch in c.stream():
+                      if ch["type"] == "audio": f.write(ch["data"])
+                      elif ch["type"] == "WordBoundary":
+                          words.append({"w": ch["text"], "s": ch["offset"]/1e7, "d": ch["duration"]/1e7})
+              return words
+          out = []; t0 = 0.0; lst = open("tts_out/list.txt", "w")
+          for i, l in enumerate(linhas):
+              ws = asyncio.run(one(i, l["fala"]))
+              dur = float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f"tts_out/l{i:02d}.mp3"]).decode())
+              out.append({"id": l["id"], "start": round(t0,3), "end": round(t0+dur,3), "words": [{"w":w["w"],"s":round(t0+w["s"],3),"e":round(t0+w["s"]+w["d"],3)} for w in ws]})
+              lst.write(f"file 'l{i:02d}.mp3'\n"); t0 += dur
+          lst.close()
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-f","concat","-safe","0","-i","tts_out/list.txt","-c:a","libmp3lame","-b:a","96k","tts_out/voz.mp3"],check=True)
+          json.dump({"voice":VOICE,"rate":RATE,"total":round(t0,3),"cenas":out}, open("tts_out/words.json","w"), ensure_ascii=False)
+          for f in os.listdir("tts_out"):
+              if f.startswith("l") and f.endswith(".mp3"): os.remove("tts_out/"+f)
+          os.remove("tts_out/list.txt"); print("total", t0)
+          PY
+      - name: gravar
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add tts_out
+          git commit -m "tts out"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
