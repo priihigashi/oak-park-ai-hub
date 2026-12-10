@@ -1,0 +1,12 @@
+uploader: Newsmax
+uploader_id: 1234899211
+channel: newsmax
+upload_date: 20261209
+timestamp: 1796846229
+duration: None
+like_count: 15492
+comment_count: 927
+webpage_url: https://www.instagram.com/reel/DgvYUMfinG2/
+
+CAPTION:
+Rubio: "I challenge anyone to find a single Marxist country in the history of the world that has worked."
