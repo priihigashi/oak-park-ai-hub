@@ -1,0 +1,26 @@
+[   0.0-   6.4] A nova PAC do ajuste fiscal promete preservar os pisos da educação, mas, na prática, ela
+[   6.4-   9.0] pode deixar as escolas com menos dinheiro.
+[   9.0-  10.0] Vamos entender.
+[  10.0-  14.9] O FUNDEB é o principal fundo que financia a educação básica no Brasil.
+[  14.9-  23.4] A União complementa esse fundo e essa ajuda subiu de 10% em 2020 para 23% em 2026.
+[  23.4-  29.0] A alimentação escolar pelo PENAI e o transporte escolar pelo PENAT tem dinheiro próprio
+[  29.0-  31.5] no orçamento federal, fora do FUNDEB.
+[  31.5-  33.4] O tempo integral também tinha.
+[  33.4-  38.2] O PAT, Programa Escola em Tempo Integral, assumia parte dos custos.
+[  38.2-  42.3] Mas o ajuste fiscal de 2024 já começou a mudar isso.
+[  42.3-  48.6] Desde então, 4% do FUNDEB ficaram vinculados à ampliação das matrículas em tempo integral.
+[  48.6-  50.3] A nova PAC vai além.
+[  50.3-  56.9] A União poderá usar até 10% da sua complementação ao FUNDEB para pagar o PENAI e o PENAT.
+[  56.9-  66.0] E a fatia do tempo integral dobra, de 4% para 8%, de 12,8% para 25,9 bilhões de reais por
+[  66.0-  67.0] ano.
+[  67.0-  68.0] É como trocar de bolsos.
+[  68.0-  72.6] O governo federal deixa de pagar com as suas próprias contas e passa a usar um dinheiro
+[  72.6-  74.2] que já era da educação.
+[  74.2-  81.6] A economia prevista é de 7,5 bilhões em 2027 e de 32 bilhões até 2030.
+[  81.6-  85.0] Imagine um município que recebe 100 milhões do FUNDEB.
+[  85.0-  89.4] Pelo menos 70 milhões precisam ir para a remuneração dos profissionais.
+[  89.4-  95.6] O tempo integral que exigia 4 milhões passa a exigir 8, sobra menos para todo o resto.
+[  95.6- 101.8] Resultado, menos margem para o reajuste do piso, as carreiras, as progressões e os concursos.
+[ 101.8- 106.7] E os municípios mais pobres que dependem das transferências são os que mais sentem.
+[ 106.7- 112.3] Os pisos continuam no papel, mas preservar o piso não é preservar o financiamento.
+[ 112.3- 115.8] A economia da União pode virar aperto nas redes municipais.
