@@ -1,0 +1,34 @@
+name: tmp ig dl diss2
+on:
+  push:
+    branches: ['tmp/ig-marina-diss2']
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U yt-dlp faster-whisper requests numpy
+      - run: |
+          mkdir -p ig_out/f /tmp/d
+          for k in 1 2 3; do yt-dlp --extractor-retries 5 --write-info-json -o '/tmp/d/r1.%(ext)s' 'https://www.instagram.com/reel/C0Oj0-4L_xj/' > ig_out/log.txt 2>&1 && break; sleep 20; done || true
+          V=$(ls /tmp/d/*.mp4 | head -1) || true
+          if [ -n "$V" ]; then
+          ffmpeg -loglevel error -i "$V" -vf 'fps=1/8,scale=300:-2' ig_out/f/%02d.jpg
+          ffmpeg -loglevel error -i "$V" -vf 'scale=288:-2,fps=20' -crf 33 -pix_fmt yuv420p -b:a 32k -ac 1 -movflags +faststart ig_out/r3_leve.mp4
+          ffmpeg -loglevel error -i "$V" -ac 1 -ar 16000 -f f32le /tmp/a.raw
+          python3 -c "import json;d=json.load(open('/tmp/d/r1.info.json'));open('ig_out/meta.txt','w').write('\n'.join(str(d.get(k)) for k in ['uploader','channel','upload_date','duration','description']))"
+          cat > /tmp/t.py <<'E'
+          import numpy as np
+          from faster_whisper import WhisperModel
+          s,_=WhisperModel('small',compute_type='int8').transcribe(np.fromfile('/tmp/a.raw',dtype=np.float32),language='pt')
+          open('ig_out/tx.txt','w').write('\n'.join(f'[{x.start:.1f}] {x.text}' for x in s))
+          E
+          python3 /tmp/t.py > ig_out/log3.txt 2>&1 || true
+          fi
+          echo fim > ig_out/fim.txt
+          git config user.name github-actions; git config user.email actions@github.com
+          git add ig_out; git commit -m 'reel'; git push
