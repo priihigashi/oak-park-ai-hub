@@ -1,0 +1,55 @@
+name: tmp-reel-ajuda
+on:
+  push:
+    branches: [tmp-reel-ajuda]
+    paths: ['.github/workflows/tmp_ig_dl_ajuda.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      URL: https://www.instagram.com/reel/Dg9zm1FxFiL/
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -U yt-dlp faster-whisper
+      - name: download
+        run: |
+          mkdir -p ig_out/r1_frames
+          yt-dlp --write-info-json -o "ig_out/r1.%(ext)s" "$URL" 2>&1 | tee ig_out/r1_log.txt || true
+      - name: process
+        run: |
+          cat > /tmp/p.py <<'EOF'
+          import json,glob,os,subprocess
+          j='ig_out/r1.info.json'
+          if os.path.exists(j):
+              d=json.load(open(j))
+              keys=['uploader','channel','uploader_id','upload_date','timestamp','duration','like_count','comment_count','title','description']
+              with open('ig_out/r1_meta.txt','w') as f:
+                  for k in keys: f.write(f'{k}: {d.get(k)}\n')
+                  for c in (d.get('comments') or [])[:40]: f.write('COMMENT '+str(c.get('author'))+': '+str(c.get('text'))+'\n')
+              os.remove(j)
+          v=[x for x in glob.glob('ig_out/r1.*') if x.endswith(('.mp4','.webm','.mkv'))]
+          if v:
+              v=v[0]
+              dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v]))
+              for i in range(20):
+                  subprocess.run(['ffmpeg','-y','-v','error','-ss',str(dur*(i+.5)/20),'-i',v,'-frames:v','1','-vf','scale=400:-2',f'ig_out/r1_frames/f{i:02d}.jpg'])
+              subprocess.run(['ffmpeg','-y','-v','error','-i',v,'-vf','scale=720:-2','-c:v','libx264','-crf','30','-preset','medium','-c:a','aac','-b:a','64k','ig_out/r1_video.mp4'])
+              from faster_whisper import WhisperModel
+              m=WhisperModel('small',compute_type='int8')
+              s,info=m.transcribe(v)
+              with open('ig_out/r1_tx.txt','w') as f:
+                  f.write(f'lang {info.language} dur {dur}\n')
+                  for x in s: f.write(f'[{x.start:.1f}-{x.end:.1f}] {x.text.strip()}\n')
+              os.remove(v)
+          EOF
+          python /tmp/p.py
+      - run: |
+          git config user.email bot@x; git config user.name bot
+          git add ig_out; git commit -qm "out [skip ci]" || true
+          git pull -q --rebase origin tmp-reel-ajuda; git push
