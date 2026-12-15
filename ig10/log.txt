@@ -1,0 +1,8 @@
+WARNING: [Instagram] There is no video in this post
+WARNING: No video formats found!
+WARNING: Requested format is not available
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/p/Dgso2RVnWoe/
+[Instagram] Dgso2RVnWoe: Checking post accessibility
+[Instagram] Dgso2RVnWoe: Downloading webpage
+ERROR: [Instagram] Dgso2RVnWoe: There is no video in this post
