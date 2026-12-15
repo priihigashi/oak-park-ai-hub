@@ -13,19 +13,19 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q -U edge-tts
       - run: |
-          mkdir -p voz8
+          mkdir -p voz9
           python3 - <<'E'
           import asyncio,edge_tts,json
-          P={10:'E pro presidente não ignorar o nosso pedido, comenta aqui, queremos Marina ministra, que eu te mando os abaixo-assinados. E marca o Lula, o Alckmin, a Janja e a Marina.'}
+          P={3:'Em 2008, já ministra, ela tinha derrubado mais da metade do desmatamento em três anos. Aí, dentro do próprio governo, veio a pressão pra facilitar crédito pra quem desmatou sem licença. Ela avisou, perco o pescoço, mas não perco o juízo, e entregou o cargo. Em 2023 ela voltou, pegou o ministério desmontado, e derrubou o desmatamento de novo.'}
           async def m():
               for i,t in P.items():
                   c=edge_tts.Communicate(t,'pt-BR-ThalitaMultilingualNeural',rate='+8%',boundary='WordBoundary')
-                  w=[];f=open(f'voz8/p{i}.mp3','wb')
+                  w=[];f=open(f'voz9/p{i}.mp3','wb')
                   async for x in c.stream():
                       if x['type']=='audio':f.write(x['data'])
                       elif x['type']=='WordBoundary':w.append([x['offset']/1e7,x['duration']/1e7,x['text']])
-                  f.close();json.dump(w,open(f'voz8/p{i}.json','w'),ensure_ascii=False)
+                  f.close();json.dump(w,open(f'voz9/p{i}.json','w'),ensure_ascii=False)
           asyncio.run(m())
           E
           git config user.name github-actions; git config user.email actions@github.com
-          git add voz8; git commit -m 'voz8'; git push
+          git add voz9; git commit -m 'voz9'; git push
