@@ -13,20 +13,23 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q -U edge-tts
       - run: |
-          mkdir -p voz3
+          mkdir -p voz4
           python3 - <<'E'
           import asyncio,edge_tts,json
-          P={2:'Ela nasceu num seringal no Acre, aprendeu a ler aos 16 anos e lutou do lado do Chico Mendes. Foi amiga do cacique Raoni por mais de 30 anos, e quando ela foi atacada no Senado, ele saiu em defesa dela.',
-          3:'Em 2008, já ministra, ela tinha derrubado mais da metade do desmatamento em três anos. Aí, dentro do próprio governo, veio a pressão pra facilitar crédito pra quem desmatou sem licença. Ela avisou, perco o pescoço, mas não perco o juízo, e entregou o cargo. Em 2023 ela voltou, e derrubou o desmatamento de novo.'}
+          P={4:'E quem não quer a volta dela? Segundo a imprensa, governadores do Norte, que querem mais estrada, e uma ala do governo que quer petróleo na Amazônia. E o PT pediu o ministério pro partido.',
+          5:'Dizem que ela trava tudo. Mas a licença da Petrobras na Foz do Amazonas saiu com ela no ministério, depois de muita exigência.',
+          6:'Então não é a hora de tirar a Marina pra agradar quem não quer regra. O Brasil pode crescer, sim, mas enfrentando quem desmata ilegal e os políticos que protegem isso. Como ela mesma diz.',
+          7:'É por isso que a gente quer Marina, ministra do Meio Ambiente.',
+          8:'E pro presidente não ignorar o nosso pedido, comenta aqui, queremos Marina ministra, que eu te mando o abaixo-assinado. E marca o Lula, o Alckmin, a Janja e a Marina.'}
           async def m():
               for i,t in P.items():
                   c=edge_tts.Communicate(t,'pt-BR-ThalitaMultilingualNeural',rate='+8%',boundary='WordBoundary')
-                  w=[];f=open(f'voz3/p{i}.mp3','wb')
+                  w=[];f=open(f'voz4/p{i}.mp3','wb')
                   async for x in c.stream():
                       if x['type']=='audio':f.write(x['data'])
                       elif x['type']=='WordBoundary':w.append([x['offset']/1e7,x['duration']/1e7,x['text']])
-                  f.close();json.dump(w,open(f'voz3/p{i}.json','w'),ensure_ascii=False)
+                  f.close();json.dump(w,open(f'voz4/p{i}.json','w'),ensure_ascii=False)
           asyncio.run(m())
           E
           git config user.name github-actions; git config user.email actions@github.com
-          git add voz3; git commit -m 'voz3'; git push
+          git add voz4; git commit -m 'voz4'; git push
