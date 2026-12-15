@@ -11,17 +11,13 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U yt-dlp faster-whisper
+      - run: pip install -q -U faster-whisper requests
       - run: |
-          mkdir -p ig_out/f /tmp/d
-          set +e
-          yt-dlp --extractor-retries 5 --retry-sleep 'extractor:exp=10:60' --write-info-json -o '/tmp/d/r1.%(ext)s' 'https://www.instagram.com/reel/Dg-ZElCRWXI/' > ig_out/log.txt 2>&1
-          V=$(ls /tmp/d/* | grep -v json | head -1)
-          if [ -n "$V" ]; then
-          ffmpeg -loglevel error -i "$V" -vf 'fps=1/9,scale=300:-2' ig_out/f/%02d.jpg
-          ffmpeg -loglevel error -i "$V" -vf 'scale=480:-2' -crf 30 -pix_fmt yuv420p -b:a 64k -movflags +faststart ig_out/r1_video.mp4
-          python3 -c "import json;d=json.load(open('/tmp/d/r1.info.json'));open('ig_out/meta.txt','w').write('\n'.join(str(d.get(k)) for k in ['uploader','channel','upload_date','duration','description']))"
-          python3 -c "import sys;from faster_whisper import WhisperModel;s,_=WhisperModel('small',compute_type='int8').transcribe(sys.argv[1],language='pt');open('ig_out/tx.txt','w').write('\n'.join(f'[{x.start:.1f}] {x.text}' for x in s))" "$V"
-          fi
+          cat > /tmp/t.py <<'E'
+          from faster_whisper import WhisperModel
+          s,_=WhisperModel('small',compute_type='int8').transcribe('ig_out/r1_video.mp4',language='pt')
+          open('ig_out/tx.txt','w').write('\n'.join(f'[{x.start:.1f}] {x.text}' for x in s))
+          E
+          python3 /tmp/t.py > ig_out/log2.txt 2>&1 || true
           git config user.name github-actions; git config user.email actions@github.com
-          git add ig_out; git commit -m 'reel marina'; git push
+          git add ig_out; git commit -m 'tx'; git push
