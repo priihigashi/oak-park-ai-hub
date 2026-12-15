@@ -15,22 +15,23 @@ jobs:
           cat > /tmp/c.py <<'EOF'
           import requests,os,json,re,time
           H={'User-Agent':'TentandoChegar/1.0 (contact priihigashi on github)'}
-          os.makedirs('commons',exist_ok=True)
+          os.makedirs('commons2',exist_ok=True)
           seen={};n=0
-          for q in ['Parque Estadual Sete Salões','Sete Salões Resplendor','Resplendor Minas Gerais Rio Doce','Rio Doce Aimorés Minas Gerais','Conselheiro Pena Rio Doce','Rio Doce lama Mariana 2015','Pedra do Krenak','Ministério da Justiça Brasília Palácio da Justiça']:
-              r=requests.get('https://commons.wikimedia.org/w/api.php',headers=H,params={'action':'query','format':'json','generator':'search','gsrsearch':q+' filetype:bitmap','gsrnamespace':6,'gsrlimit':8,'prop':'imageinfo','iiprop':'url|extmetadata|size','iiurlwidth':1600}).json()
+          for q in ['"Sete Salões"','Resplendor Minas Gerais','"Rio Doce" Minas Gerais','"Rio Doce" Aimorés','"Conselheiro Pena"','Krenak','"Vale do Rio Doce" serra','Itueta']:
+              r=requests.get('https://commons.wikimedia.org/w/api.php',headers=H,params={'action':'query','format':'json','generator':'search','gsrsearch':q,'gsrnamespace':6,'gsrlimit':9,'prop':'imageinfo','iiprop':'url|extmetadata|size|mime','iiurlwidth':1600}).json()
               for p in (r.get('query') or {}).get('pages',{}).values():
-                  if p['title'] in seen: continue
-                  i=p['imageinfo'][0];m=i['extmetadata']
+                  i=p['imageinfo'][0]
+                  if p['title'] in seen or 'jpeg' not in i['mime']: continue
+                  m=i['extmetadata']
                   g=lambda k: re.sub('<[^>]+>','',m.get(k,{}).get('value',''))[:200]
-                  fn=f'c{n:02d}.jpg'
+                  fn=f'd{n:02d}.jpg'
                   d=requests.get(i.get('thumburl') or i['url'],headers=H)
                   if d.status_code!=200: continue
-                  open('commons/'+fn,'wb').write(d.content)
+                  open('commons2/'+fn,'wb').write(d.content)
                   seen[p['title']]={'file':fn,'q':q,'artist':g('Artist'),'license':g('LicenseShortName'),'desc':g('ImageDescription'),'date':g('DateTimeOriginal'),'url':i['descriptionurl']}
-                  n+=1;time.sleep(.5)
-          json.dump(seen,open('commons/index.json','w'),ensure_ascii=False,indent=1)
+                  n+=1;time.sleep(.4)
+          json.dump(seen,open('commons2/index.json','w'),ensure_ascii=False,indent=1)
           EOF
           pip install -q requests; python /tmp/c.py
           git config user.email bot@x; git config user.name bot
-          git add commons; git commit -qm "commons [skip ci]"; git pull -q --rebase origin tmp-reel-ajuda; git push
+          git add commons2; git commit -qm "commons [skip ci]"; git pull -q --rebase origin tmp-reel-ajuda; git push
