@@ -11,16 +11,12 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U faster-whisper requests numpy
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U yt-dlp
       - run: |
-          ffmpeg -loglevel error -i ig_out/r1_video.mp4 -ac 1 -ar 16000 -f f32le /tmp/a.raw
-          cat > /tmp/t.py <<'E'
-          import numpy as np
-          from faster_whisper import WhisperModel
-          s,_=WhisperModel('small',compute_type='int8').transcribe(np.fromfile('/tmp/a.raw',dtype=np.float32),language='pt')
-          open('ig_out/tx.txt','w').write('\n'.join(f'[{x.start:.1f}] {x.text}' for x in s))
-          E
-          python3 /tmp/t.py > ig_out/log3.txt 2>&1 || true
-          echo fim >> ig_out/log3.txt
+          mkdir -p ig_out/hd /tmp/d
+          for k in 1 2 3; do yt-dlp --extractor-retries 5 -o '/tmp/d/r1.%(ext)s' 'https://www.instagram.com/reel/Dg-ZElCRWXI/' > ig_out/log4.txt 2>&1 && break; sleep 20; done || true
+          V=$(ls /tmp/d/*.mp4 | head -1)
+          [ -n "$V" ] && ffmpeg -loglevel error -ss 30 -i "$V" -t 66 -vf fps=1 -q:v 2 ig_out/hd/%03d.jpg
+          echo fim >> ig_out/log4.txt
           git config user.name github-actions; git config user.email actions@github.com
-          git add ig_out; git commit -m 'tx'; git push
+          git add ig_out; git commit -m 'hd'; git push
