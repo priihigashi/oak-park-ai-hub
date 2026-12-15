@@ -11,13 +11,16 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q -U faster-whisper requests
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U faster-whisper requests numpy
       - run: |
+          ffmpeg -loglevel error -i ig_out/r1_video.mp4 -ac 1 -ar 16000 -f f32le /tmp/a.raw
           cat > /tmp/t.py <<'E'
+          import numpy as np
           from faster_whisper import WhisperModel
-          s,_=WhisperModel('small',compute_type='int8').transcribe('ig_out/r1_video.mp4',language='pt')
+          s,_=WhisperModel('small',compute_type='int8').transcribe(np.fromfile('/tmp/a.raw',dtype=np.float32),language='pt')
           open('ig_out/tx.txt','w').write('\n'.join(f'[{x.start:.1f}] {x.text}' for x in s))
           E
-          python3 /tmp/t.py > ig_out/log2.txt 2>&1 || true
+          python3 /tmp/t.py > ig_out/log3.txt 2>&1 || true
+          echo fim >> ig_out/log3.txt
           git config user.name github-actions; git config user.email actions@github.com
           git add ig_out; git commit -m 'tx'; git push
