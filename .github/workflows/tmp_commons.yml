@@ -1,0 +1,36 @@
+name: tmp-commons
+on:
+  push:
+    branches: [tmp-reel-ajuda]
+    paths: ['.github/workflows/tmp_commons.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat > /tmp/c.py <<'EOF'
+          import requests,os,json,re,time
+          H={'User-Agent':'TentandoChegar/1.0 (contact priihigashi on github)'}
+          os.makedirs('commons',exist_ok=True)
+          seen={};n=0
+          for q in ['Parque Estadual Sete Salões','Sete Salões Resplendor','Resplendor Minas Gerais Rio Doce','Rio Doce Aimorés Minas Gerais','Conselheiro Pena Rio Doce','Rio Doce lama Mariana 2015','Pedra do Krenak','Ministério da Justiça Brasília Palácio da Justiça']:
+              r=requests.get('https://commons.wikimedia.org/w/api.php',headers=H,params={'action':'query','format':'json','generator':'search','gsrsearch':q+' filetype:bitmap','gsrnamespace':6,'gsrlimit':8,'prop':'imageinfo','iiprop':'url|extmetadata|size','iiurlwidth':1600}).json()
+              for p in (r.get('query') or {}).get('pages',{}).values():
+                  if p['title'] in seen: continue
+                  i=p['imageinfo'][0];m=i['extmetadata']
+                  g=lambda k: re.sub('<[^>]+>','',m.get(k,{}).get('value',''))[:200]
+                  fn=f'c{n:02d}.jpg'
+                  d=requests.get(i.get('thumburl') or i['url'],headers=H)
+                  if d.status_code!=200: continue
+                  open('commons/'+fn,'wb').write(d.content)
+                  seen[p['title']]={'file':fn,'q':q,'artist':g('Artist'),'license':g('LicenseShortName'),'desc':g('ImageDescription'),'date':g('DateTimeOriginal'),'url':i['descriptionurl']}
+                  n+=1;time.sleep(.5)
+          json.dump(seen,open('commons/index.json','w'),ensure_ascii=False,indent=1)
+          EOF
+          pip install -q requests; python /tmp/c.py
+          git config user.email bot@x; git config user.name bot
+          git add commons; git commit -qm "commons [skip ci]"; git pull -q --rebase origin tmp-reel-ajuda; git push
