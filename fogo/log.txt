@@ -1,0 +1,54 @@
+[out#0/image2 @ 0x5e894bd60980] Output file does not contain any stream
+Error opening output file fogo/cm164359426_0.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x56e9d3fc4980] Output file does not contain any stream
+Error opening output file fogo/cm164359426_1.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5f365174f980] Output file does not contain any stream
+Error opening output file fogo/cm164283299_0.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x593351d42980] Output file does not contain any stream
+Error opening output file fogo/cm164283299_1.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x619593f23980] Output file does not contain any stream
+Error opening output file fogo/pb216402_0.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5bfddd78a980] Output file does not contain any stream
+Error opening output file fogo/pb216402_1.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x613a60652980] Output file does not contain any stream
+Error opening output file fogo/pb216057_0.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x602ec0241980] Output file does not contain any stream
+Error opening output file fogo/pb216057_1.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5bcea08f6980] Output file does not contain any stream
+Error opening output file fogo/pb223852_0.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5e7e45126980] Output file does not contain any stream
+Error opening output file fogo/pb223852_1.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5ab05dfb2980] Output file does not contain any stream
+Error opening output file fogo/pb197995_0.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5ea42a23b980] Output file does not contain any stream
+Error opening output file fogo/pb197995_1.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5fea87198980] Output file does not contain any stream
+Error opening output file fogo/pb311526_0.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5614213e7980] Output file does not contain any stream
+Error opening output file fogo/pb311526_1.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x602f913ef980] Output file does not contain any stream
+Error opening output file fogo/pb349409_0.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5c42f0d99980] Output file does not contain any stream
+Error opening output file fogo/pb349409_1.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x61950f500980] Output file does not contain any stream
+Error opening output file fogo/pb271701_0.jpg.
+Error opening output files: Invalid argument
+[out#0/image2 @ 0x5a7bad7c6980] Output file does not contain any stream
+Error opening output file fogo/pb271701_1.jpg.
+Error opening output files: Invalid argument
