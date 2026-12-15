@@ -8,14 +8,22 @@ permissions:
 jobs:
   dl:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q -U yt-dlp
+      - run: pip install -q -U yt-dlp faster-whisper
       - run: |
-          mkdir -p ig9
-          yt-dlp --skip-download --ignore-no-formats-error --dump-single-json 'https://www.instagram.com/p/Dg-Mm8HEVio/' > /tmp/j.json 2> ig9/log.txt || true
-          python3 -c "import json;d=json.load(open('/tmp/j.json'));open('ig9/meta.txt','w').write('\n'.join(str(d.get(k)) for k in ['uploader','channel','upload_date','title','description']))" || true
-          echo fim > ig9/fim.txt
+          mkdir -p ig10/f
+          U='https://www.instagram.com/p/Dgso2RVnWoe/'
+          yt-dlp --skip-download --ignore-no-formats-error --dump-single-json "$U" > /tmp/j.json 2> ig10/log.txt || true
+          python3 -c "import json;d=json.load(open('/tmp/j.json'));open('ig10/meta.txt','w').write('\n'.join(str(d.get(k)) for k in ['uploader','channel','upload_date','title','description','duration','playlist_count']))" || true
+          yt-dlp -o '/tmp/v_%(autonumber)s.%(ext)s' --merge-output-format mp4 "$U" >> ig10/log.txt 2>&1 || true
+          V=$(ls /tmp/v_*.mp4 2>/dev/null | head -1)
+          if [ -n "$V" ]; then
+            sudo apt-get install -y -q ffmpeg > /dev/null 2>&1 || true
+            python3 -c "import sys;from faster_whisper import WhisperModel as W;s,_=W('small',compute_type='int8').transcribe('$V',language='pt');open('ig10/tx.txt','w').write('\n'.join(f'{x.start:.1f} {x.text}' for x in s))" || true
+            ffmpeg -v error -i "$V" -vf "fps=1/6,scale=360:-1" -frames:v 20 ig10/f/%02d.jpg || true
+          fi
+          echo fim > ig10/fim.txt
           git config user.name github-actions; git config user.email actions@github.com
-          git add ig9; git commit -m 'ig9'; git push
+          git add ig10; git commit -m 'ig10'; git pull --rebase; git push
