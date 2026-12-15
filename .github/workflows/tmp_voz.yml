@@ -13,19 +13,26 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q -U edge-tts
       - run: |
-          mkdir -p voz9
+          mkdir -p voz10
           python3 - <<'E'
           import asyncio,edge_tts,json
-          P={3:'Em 2008, já ministra, ela tinha derrubado mais da metade do desmatamento em três anos. Aí, dentro do próprio governo, veio a pressão pra facilitar crédito pra quem desmatou sem licença. Ela avisou, perco o pescoço, mas não perco o juízo, e entregou o cargo. Em 2023 ela voltou, pegou o ministério desmontado, e derrubou o desmatamento de novo.'}
+          P={1:'Olha só a Amazônia. Em 2022, derrubaram cerca de 11 mil e 600 quilômetros quadrados de floresta. Esse ano, caiu pra cerca de 3 mil e 300. É o menor número desde que começaram a medir, lá em 1988, e quase toda essa queda foi com a Marina de ministra.',
+          2:'Ela nasceu num seringal lá no Acre, só aprendeu a ler com 16 anos, e lutou do lado do Chico Mendes. Era amiga do cacique Raoni há mais de 30 anos, e quando atacaram ela no Senado, ele foi lá e defendeu.',
+          3:'Em 2008 ela já era ministra, e em três anos o desmatamento tinha caído mais da metade. Aí, dentro do próprio governo, começou a pressão pra dar crédito fácil pra quem desmatou sem licença. Ela falou, perco o pescoço, mas não perco o juízo, e saiu. Em 2023 ela voltou, pegou o ministério todo desmontado, e o desmatamento caiu de novo.',
+          4:'Em 2024 teve muita queimada, porque o El Niño deixou a seca bem pior, e tem gente que se aproveita disso pra botar fogo. Agora tão fazendo de novo, e o Ministério Público fala que a maioria dos incêndios no Pará é criminosa.',
+          5:'E quem não quer que ela volte? Pelo que saiu na imprensa, governadores do Norte, que querem mais estrada, e uma parte do governo que quer petróleo na Amazônia. E tem gente do PT querendo colocar outro nome.',
+          6:'Um é o Márcio Macêdo, que quando era ministro teve que explicar servidor que foi pro carnaval com dinheiro público, e depois devolveram. O outro é o Nilto Tatto, que assinou um projeto pra explorar petróleo lá na mesma região.',
+          7:'Então agora não é hora de deixar a Marina de fora só pra agradar quem não gosta de regra. Como ela mesma diz.',
+          9:'E é batendo de frente com essa minoria, e com os políticos que protegem ela, que o Brasil cresce. Por isso a gente quer a Marina de ministra do Meio Ambiente.'}
           async def m():
               for i,t in P.items():
                   c=edge_tts.Communicate(t,'pt-BR-ThalitaMultilingualNeural',rate='+8%',boundary='WordBoundary')
-                  w=[];f=open(f'voz9/p{i}.mp3','wb')
+                  w=[];f=open(f'voz10/p{i}.mp3','wb')
                   async for x in c.stream():
                       if x['type']=='audio':f.write(x['data'])
                       elif x['type']=='WordBoundary':w.append([x['offset']/1e7,x['duration']/1e7,x['text']])
-                  f.close();json.dump(w,open(f'voz9/p{i}.json','w'),ensure_ascii=False)
+                  f.close();json.dump(w,open(f'voz10/p{i}.json','w'),ensure_ascii=False)
           asyncio.run(m())
           E
           git config user.name github-actions; git config user.email actions@github.com
-          git add voz9; git commit -m 'voz9'; git push
+          git add voz10; git commit -m 'voz10'; git push
