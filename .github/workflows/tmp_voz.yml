@@ -1,0 +1,31 @@
+name: tmp-voz
+on:
+  push:
+    branches: [tmp-reel-ajuda]
+    paths: ['.github/workflows/tmp_voz.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q edge-tts
+          mkdir -p voz
+          cat > /tmp/v.py <<'EOF'
+          import asyncio,json,edge_tts
+          T='''A Justiça mandou demarcar a terra dos Krenak, e até hoje o papel não foi assinado. Só que a reunião no Ministério da Justiça é hoje, e em um minuto você consegue ajudar. Em abril de 2023, a Funai marcou onde começa e onde termina Sete Salões, a terra dos Krenak em Minas Gerais, e três meses depois fez a mesma coisa com a terra do cacique Raoni. A do Raoni foi assinada agora em novembro, vinte e cinco dias antes dele morrer, e a dos Krenak, que entrou na fila antes, continua esperando. E esse povo já esperou demais, porque na ditadura fizeram um presídio dentro da terra deles, com tortura e morte, depois levaram os Krenak embora à força, e em 2015 a lama da barragem de Mariana acabou com o rio deles. Agora falta a portaria, que é o papel em que o ministro da Justiça reconhece que aquela terra é dos Krenak. E se você tá com medo de alguém perder a casa, a maior parte dessa área já é parque estadual. Então comenta agora, no último post do Ministério da Justiça, queremos a demarcação imediata da Terra Indígena Krenak de Sete Salões. Escreve a frase inteira, porque só marcação não basta, marca o Ministério, marca a Funai, e manda esse vídeo nos seus grupos. A do Raoni saiu, e a dos Krenak também pode sair. Copia o link, curte, reposta aqui e nos stories, e segue a página pra não perder o próximo.'''
+          async def go(v,n):
+              c=edge_tts.Communicate(T,v,rate='+5%',boundary='WordBoundary');w=[]
+              with open(f'voz/{n}.mp3','wb') as f:
+                  async for x in c.stream():
+                      if x['type']=='audio': f.write(x['data'])
+                      elif x['type']=='WordBoundary': w.append([round(x['offset']/1e7,3),round((x['offset']+x['duration'])/1e7,3),x['text']])
+              json.dump(w,open(f'voz/{n}.json','w'),ensure_ascii=False)
+          asyncio.run(go('pt-BR-ThalitaMultilingualNeural','thalita'))
+          EOF
+          python /tmp/v.py
+          git config user.email bot@x; git config user.name bot
+          git add voz; git commit -qm "voz [skip ci]"; git pull -q --rebase origin tmp-reel-ajuda; git push
