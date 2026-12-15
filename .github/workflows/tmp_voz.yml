@@ -15,7 +15,7 @@ jobs:
           pip install -q edge-tts
           cat > /tmp/v.py <<'EOF'
           import asyncio,json,edge_tts
-          T=open('voz/texto6.txt',encoding='utf-8').read().strip()
+          T=open('voz/texto7.txt',encoding='utf-8').read().strip()
           async def go(v,n):
               c=edge_tts.Communicate(T,v,rate='+5%',boundary='WordBoundary');w=[]
               with open(f'voz/{n}.mp3','wb') as f:
@@ -23,8 +23,8 @@ jobs:
                       if x['type']=='audio': f.write(x['data'])
                       elif x['type']=='WordBoundary': w.append([round(x['offset']/1e7,3),round((x['offset']+x['duration'])/1e7,3),x['text']])
               json.dump(w,open(f'voz/{n}.json','w'),ensure_ascii=False)
-          asyncio.run(go('pt-BR-ThalitaMultilingualNeural','thalita6'))
+          asyncio.run(go('pt-BR-ThalitaMultilingualNeural','thalita7'))
           EOF
           python /tmp/v.py
           git config user.email bot@x; git config user.name bot
-          git add voz; git commit -qm "voz6 [skip ci]"; git pull -q --rebase origin tmp-reel-ajuda; git push
+          git add voz; git commit -qm "voz7 [skip ci]"; git pull -q --rebase origin tmp-reel-ajuda; git push
