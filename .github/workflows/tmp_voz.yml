@@ -1,0 +1,37 @@
+name: tmp voz marina
+on:
+  push:
+    branches: ['tmp/voz-marina']
+    paths: ['.github/workflows/tmp_voz.yml']
+permissions:
+  contents: write
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -U edge-tts
+      - run: |
+          mkdir -p voz
+          python3 - <<'E'
+          import asyncio,edge_tts,json
+          P=['Queremos a Marina Silva de volta no Ministério do Meio Ambiente. E tem que ser agora, porque o presidente Lula tá voltando de viagem e disse que anuncia os ministros ainda essa semana.',
+          'Olha a Amazônia. Em 2022, foram cerca de 11 mil e 600 quilômetros quadrados desmatados. Em 2026, caiu pra cerca de 3 mil e 300. É o menor número desde que a medição começou, em 1988, e a Marina foi ministra na maior parte desse tempo.',
+          'Ela nasceu num seringal no Acre, aprendeu a ler aos 16 anos e lutou do lado do Chico Mendes. Em 2008, já era ministra e pediu pra sair, porque disse que faltava apoio pra defender a floresta.',
+          'E quem não quer a volta dela? Segundo a imprensa, governadores do Norte, que querem mais estrada, e uma ala do governo que quer petróleo na Amazônia. E o PT pediu o ministério pro partido, com o Márcio Macêdo ou o Nilto Tatto.',
+          'Ela também é cobrada pelas queimadas de 2024, um ano de seca extrema. Só que o desmatamento continuou caindo.',
+          'Mais de 200 organizações já pediram a volta dela, e agora é a nossa vez. Comenta aqui, queremos Marina ministra, e marca o Lula e a Janja. Marca a Marina também, pra ela ver quanta gente tá com ela.',
+          'Depois assina o abaixo-assinado, que tá na legenda, copia o link, reposta nos stories e segue a página.']
+          async def m():
+              for i,t in enumerate(P):
+                  c=edge_tts.Communicate(t,'pt-BR-ThalitaMultilingualNeural',rate='+8%',boundary='WordBoundary')
+                  w=[];f=open(f'voz/p{i}.mp3','wb')
+                  async for x in c.stream():
+                      if x['type']=='audio':f.write(x['data'])
+                      elif x['type']=='WordBoundary':w.append([x['offset']/1e7,x['duration']/1e7,x['text']])
+                  f.close();json.dump(w,open(f'voz/p{i}.json','w'),ensure_ascii=False)
+          asyncio.run(m())
+          E
+          git config user.name github-actions; git config user.email actions@github.com
+          git add voz; git commit -m 'voz'; git push
