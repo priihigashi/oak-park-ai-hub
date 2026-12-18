@@ -1,0 +1,21 @@
+name: tmp-tts
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_tts.yml']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q edge-tts && python3 dub/tts_gerar.py && ls dub/out | wc -l
+      - run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add dub/out
+          git commit -m "tts torta v2"
+          git pull --rebase || true
+          git push
