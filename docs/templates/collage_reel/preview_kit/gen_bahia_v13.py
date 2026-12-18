@@ -236,10 +236,10 @@ H.append(scene(s, rail(2)+f'''
   {row(f'NE · DIREITA', '29,4', 1, '#5B7CFF', W(s,'direita',1), sub=f'AL · MDB {DIR}<br>PE · SE · PSD {DIR}')}</div>
 <div class="el note" data-flow="m:3" data-gap="16" data-a="fade" data-t="{W(s,'direita',1,.3)}" style="left:60px">MÉDIA SIMPLES DOS ESTADOS · CÁLCULO NOSSO COM DADOS DO FBSP</div>
 <div class="el rows" data-flow="m:4" data-gap="40" data-a="fade" data-t="{W(s,'melhor',1,-.2)}" style="left:60px">
-  {row('PIAUÍ', '17,1', None, '#fff', 0, sub=f'MENOR TAXA DO NE · PT {ESQ}', fade=W(s,'piauí',0,-.2))}
+  {row('PIAUÍ', '17,1', None, '#fff', 0, sub=f'MENOR TAXA DO NE HOJE · PT {ESQ}<br>MAS SUBIU DESDE 2007', fade=W(s,'piauí',0,-.2))}
   {row('BAHIA', '36,8', None, R, 0, sub=f'MAIOR TAXA DO NE · PT {ESQ}', fade=W(s,'bahia',0,-.2))}</div>
 <div class="el fine" data-flow="m:5" data-gap="24" data-a="fade" data-t="{W(s,'bahia',0,.4)}" style="left:60px">DESDE QUANDO: BA PT DESDE 2007 · CE PT DESDE 2015 · PI PT DESDE 2015 (E 2003–10) · RN PT DESDE 2019 · PB PSB DESDE 2011 · MA PCDOB/PSB DESDE 2015 · AL MDB DESDE 2015 · SE MDB/PSD DESDE 2013 (ANTES PT) · PE PSD DESDE 2023 (ANTES PSB, 2007–22). A GAZETA DO POVO USA OUTRA BASE (MJ, SÓ HOMICÍDIOS).</div>
-''', 'i09', 'FBSP, ANUÁRIO 2026 · PODER360 E GAZETA DO POVO, 2026 · ' + IDS, kbo='70% 60%'))
+''', 'i09', 'FBSP, ANUÁRIO 2026 · PODER360 E GAZETA DO POVO, 2026 · PIAUÍ: 12,5 EM 2007 → 20,6 EM 2024 (IPEA, HOMICÍDIOS) · ' + IDS, kbo='70% 60%'))
 
 s = 'v06'; CUR['s'] = s
 H.append(scene(s, rail(3)+f'''
