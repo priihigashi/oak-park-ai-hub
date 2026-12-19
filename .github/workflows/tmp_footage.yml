@@ -1,0 +1,52 @@
+name: tmp-footage
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_footage.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: baixar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          mkdir -p ft
+          for p in https://oceanexplorer.noaa.gov/edu/themes/vents-and-volcanoes/media/video/multimedia-hydrothermal.html \
+                   https://oceanexplorer.noaa.gov/explorations/12fire/logs/sept20/media/video/black-smokers.html \
+                   https://oceanexplorer.noaa.gov/explorations/12fire/logs/sept18/media/video/black-smoker.html \
+                   https://oceanexplorer.noaa.gov/okeanos/explorations/ex1605/logs/may2/media/1605activevent.html \
+                   https://oceanexplorer.noaa.gov/explorations/12fire/logs/sept18/media/video/smoky-fluids.html; do
+            echo "== $p" >> ft/links.txt
+            curl -sL "$p" | grep -oiE '(href|src)="[^"]+\.(mp4|mov|m4v)"' | sed -E 's/^(href|src)="//; s/"$//' | sort -u >> ft/links.txt
+          done
+          cat ft/links.txt
+          i=0
+          python3 - <<'PY'
+          import re,urllib.parse,subprocess
+          cur=None;n=0
+          for line in open('ft/links.txt'):
+              line=line.strip()
+              if line.startswith('== '): cur=line[3:]; continue
+              if not line: continue
+              u=urllib.parse.urljoin(cur,line); n+=1
+              out=f"ft/raw{n}.mp4"
+              r=subprocess.run(["curl","-sL","--max-filesize","200000000","-o",out,u])
+              # 720x1280 vertical crop, 12s, no audio
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-i",out,"-t","14","-vf","scale=-2:1280,crop=720:1280","-an","-c:v","libx264","-crf","23","-preset","veryfast",f"ft/v{n}.mp4"])
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-ss","3","-i",out,"-frames:v","1","-vf","scale=360:-1",f"ft/v{n}.jpg"])
+              open('ft/src.txt','a').write(f"v{n}: {u}\n")
+              import os; os.remove(out)
+          PY
+          ls -la ft
+      - name: commit
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add ft
+          git commit -m "footage"
+          git pull --rebase || true
+          git push
