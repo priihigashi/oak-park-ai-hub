@@ -14,26 +14,34 @@ jobs:
       - name: baixar
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q -U yt-dlp
-          mkdir -p ft; rm -f ft/links.txt
-          n=0
-          for p in https://oceanexplorer.noaa.gov/edu/themes/vents-and-volcanoes/media/video/multimedia-hydrothermal.html \
-                   https://oceanexplorer.noaa.gov/explorations/12fire/logs/sept20/media/video/black-smokers.html \
-                   https://oceanexplorer.noaa.gov/okeanos/explorations/ex1605/logs/may2/media/1605activevent.html \
-                   https://oceanexplorer.noaa.gov/explorations/12fire/logs/sept18/media/video/smoky-fluids.html; do
-            n=$((n+1))
-            curl -sL "$p" | grep -oiE "[^\"' ]*\.(mp4|mov|m4v|webm)[^\"' ]*" | head -5 > ft/grep$n.txt || true
-            yt-dlp -q -f "best[height<=1080]/best" -o "ft/raw$n.%(ext)s" "$p" || true
-            f=$(ls ft/raw$n.* 2>/dev/null | head -1)
-            if [ -z "$f" ] && [ -s ft/grep$n.txt ]; then u=$(python3 -c "import urllib.parse,sys;print(urllib.parse.urljoin(sys.argv[1],open('ft/grep$n.txt').readline().strip()))" "$p"); curl -sL -o ft/raw$n.mp4 "$u"; f=ft/raw$n.mp4; fi
-            echo "v$n: $p -> $f" >> ft/src.txt
-            if [ -n "$f" ] && [ -s "$f" ]; then
-              ffprobe -v error -show_entries format=duration:stream=width,height -of compact "$f" >> ft/src.txt
-              ffmpeg -loglevel error -y -i "$f" -t 40 -vf "scale=-2:1280,crop=720:1280" -an -c:v libx264 -crf 22 -preset veryfast ft/v$n.mp4 || true
-              for t in 2 8 15 25; do ffmpeg -loglevel error -y -ss $t -i "$f" -frames:v 1 -vf scale=360:-1 ft/v${n}_$t.jpg || true; done
-              rm -f "$f"
-            fi
-          done
+          mkdir -p ft; rm -f ft/*
+          python3 - <<'PY2'
+          import json,urllib.request,urllib.parse,subprocess,os
+          UA={'User-Agent':'reel-footage-bot/1.0 (research)'}
+          def get(u): return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA)))
+          seen=[];n=0
+          for q in ['hydrothermal vent video','black smoker hydrothermal','tube worms hydrothermal vent','deep sea vent Riftia','Lost City hydrothermal']:
+              api='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode({'action':'query','generator':'search','gsrsearch':q+' filetype:video','gsrnamespace':6,'gsrlimit':8,'prop':'imageinfo','iiprop':'url|size|extmetadata|mediatype','format':'json'})
+              try: d=get(api)
+              except Exception as e: print('ERR',e); continue
+              for pg in (d.get('query',{}).get('pages',{}) or {}).values():
+                  t=pg['title']
+                  if t in seen: continue
+                  seen.append(t); ii=pg['imageinfo'][0]; m=ii.get('extmetadata',{})
+                  lic=m.get('LicenseShortName',{}).get('value',''); art=m.get('Artist',{}).get('value','')[:200]
+                  dur=ii.get('duration'); sz=ii.get('size')
+                  open('ft/src.txt','a').write(f"{t} | {lic} | {art} | {ii['url']} | {sz} | {ii.get('width')}x{ii.get('height')} | {ii.get('descriptionurl')}\n")
+                  if n>=8 or (sz and sz>300e6): continue
+                  n+=1; raw=f'ft/raw{n}'
+                  try:
+                      urllib.request.urlretrieve(ii['url'],raw) if False else open(raw,'wb').write(urllib.request.urlopen(urllib.request.Request(ii['url'],headers=UA)).read())
+                  except Exception as e: print('DL ERR',e); continue
+                  open('ft/map.txt','a').write(f"v{n} = {t} | {lic}\n")
+                  subprocess.run(['ffmpeg','-loglevel','error','-y','-i',raw,'-t','40','-vf','scale=-2:1280,crop=720:1280','-an','-c:v','libx264','-crf','22','-preset','veryfast',f'ft/v{n}.mp4'])
+                  for tt in [1,5,12]:
+                      subprocess.run(['ffmpeg','-loglevel','error','-y','-ss',str(tt),'-i',raw,'-frames:v','1','-vf','scale=360:-1',f'ft/v{n}_{tt}.jpg'])
+                  os.remove(raw)
+          PY2
           ls -la ft
       - name: commit
         run: |
