@@ -1,0 +1,25 @@
+[   0.0-   2.1] O que você achou do resultado das eleições?
+[   2.1-   3.8] Eu fiquei muito triste, muito.
+[   3.8-   4.3] Por quê?
+[   4.3-   7.3] Porque eu não esperava, realmente a gente esperava outro resultado,
+[   7.3-  10.5] porque esse governo que tá aí realmente tá muito ruim, muito ruim.
+[  10.5-  12.0] E qual o futuro do Brasil?
+[  12.0-  15.2] Eu acho que com esse governo, a nossa esperança aqui vai mudar, né?
+[  15.2-  16.5] Ele não vai ficar pra sempre, né?
+[  16.5-  20.2] E se caso outro lado tivesse ganho, o que você acha que aconteceria com o Brasil?
+[  20.2-  27.0] Eu acho que a gente não estaria sendo tão achacados com impostos, taxas, com burocracia,
+[  27.1-  29.7] eu me preocupo, por exemplo, a minha diarista coitada,
+[  29.7-  33.3] ela não tem nem computador em casa, ela vai ter que fazer um mei pra ela,
+[  33.3-  37.2] vai ter que fazer uma nota fiscal pra cada uma das casas que ela trabalha.
+[  37.2-  39.6] Isso é cruel com a pessoa mais humilde, né?
+[  39.6-  42.1] Eu acho que esse governo tá sendo muito cruel com a população,
+[  42.1-  44.0] especialmente com os menos favorecidos.
+[  44.0-  46.8] As pessoas dizem que o governo de esquerda é um governo para os pobres.
+[  46.8-  47.8] O que você acha disso?
+[  47.8-  49.5] Eu acho que na teoria é muito lindo.
+[  49.5-  51.4] Eu mesmo seria super-escredista.
+[  51.4-  53.1] Eu acho que a teoria é maravilhosa.
+[  53.1-  57.5] Eu acho que agora, do jeito que tá com corrupção, com impostos, impostos, impostos,
+[  57.5-  60.1] né, como eu te citei agora pouco da minha diarista,
+[  60.1-  62.4] isso aí não se faz com a população mais carente.
+[  62.4-  67.2] Então eu acho que na minha visão, eles não fazem o que a teoria prega, infelizmente.
