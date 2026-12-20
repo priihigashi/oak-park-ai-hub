@@ -1,0 +1,6 @@
+[   0.0-   5.0] This is how to build any app in 30 seconds without having to write a single line of code.
+[   5.0-  11.0] This is the app factory where it takes bugs features requests, gives it to agents, and they will do all the work.
+[  11.0-  15.5] Then you have a review gate to make sure all the work is complete and meets your standards.
+[  15.5-  20.0] Then you have a second brain so that every AI agent gets smarter every day.
+[  20.0-  24.5] This is the cheat code how to get more work done without burning tons of tokens.
+[  24.5-  27.5] Comment, clod, and I'll send you the link for the blueprint.

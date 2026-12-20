@@ -1,0 +1,7 @@
+link: https://www.instagram.com/reel/DgwefMTBwSY/
+autor: Jonathan Acuña - Doctor AI
+data_postagem: 20261210
+idioma: en
+legenda: How to build any app using App Factory
+
+#Claude
