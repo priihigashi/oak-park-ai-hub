@@ -1,0 +1,73 @@
+name: tmp-ig-dl
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include:
+          - {TAG: "r1_littlefox", URL: "https://www.youtube.com/watch?v=b-L-eY7boWA", LANG_TX: "en"}
+          - {TAG: "r2_superbook", URL: "https://www.youtube.com/watch?v=jdMq3YAfmO0", LANG_TX: "en"}
+          - {TAG: "r3_fabulingua", URL: "https://www.youtube.com/watch?v=deaB_PfIS8w", LANG_TX: ""}
+          - {TAG: "r4_rocknlearn", URL: "https://www.youtube.com/watch?v=Ww9cL_7ZRh4", LANG_TX: ""}
+          - {TAG: "r5_bookbox", URL: "https://www.youtube.com/watch?v=REQMWDU3V2E", LANG_TX: "pt"}
+          - {TAG: "r6_secretdoor", URL: "https://www.youtube.com/watch?v=vyhFImGmNIs", LANG_TX: "en"}
+    env:
+      URL: ${{ matrix.URL }}
+      LANG_TX: ${{ matrix.LANG_TX }}
+      TAG: ${{ matrix.TAG }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U yt-dlp faster-whisper
+      - name: baixar
+        run: |
+          mkdir -p ig_out
+          ok=0
+          for c in "" "--extractor-args youtube:player_client=web_safari" "--extractor-args youtube:player_client=android" "--extractor-args youtube:player_client=tv"; do
+            if yt-dlp $c -f "bv*[height<=480]+ba/b[height<=480]/b" --merge-output-format mp4 --write-info-json -o "ig_out/$TAG.%(ext)s" "$URL"; then ok=1; break; fi
+          done
+          if [ "$ok" != "1" ]; then echo "FALHOU download $URL" > "ig_out/${TAG}_ERRO.txt"; fi
+      - name: transcrever e quadros
+        run: |
+          python3 - <<'PY'
+          import os, glob, json, subprocess
+          tag = os.environ["TAG"]; lang = os.environ.get("LANG_TX") or None
+          vids = [f for f in glob.glob(f"ig_out/{tag}.*") if not f.endswith(".json")]
+          if not vids: raise SystemExit(0)
+          vid = vids[0]
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-vf","scale=-2:360","-c:v","libx264","-preset","veryfast","-crf","32","-c:a","aac","-b:a","64k","-ac","1",f"ig_out/{tag}_video.mp4"],check=True)
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-ac","1","-ar","16000","-f","s16le","ig_out/a.raw"],check=True)
+          import numpy as np
+          from faster_whisper import WhisperModel
+          audio = np.fromfile("ig_out/a.raw", np.int16).astype(np.float32) / 32768.0; os.remove("ig_out/a.raw")
+          segs, info = WhisperModel("small", compute_type="int8").transcribe(audio, language=lang)
+          with open(f"ig_out/{tag}_tx.txt", "w") as o:
+              for s in segs:
+                  o.write(f"[{s.start:7.1f}-{s.end:7.1f}] {s.text.strip()}\n")
+          meta = json.load(open(f"ig_out/{tag}.info.json"))
+          with open(f"ig_out/{tag}_meta.txt", "w") as o:
+              o.write(f"link: {os.environ['URL']}\ntitulo: {meta.get('title')}\ncanal: {meta.get('channel') or meta.get('uploader')}\ninscritos: {meta.get('channel_follower_count')}\nviews: {meta.get('view_count')}\nlikes: {meta.get('like_count')}\nduracao_s: {meta.get('duration')}\ndata_postagem: {meta.get('upload_date')}\nidioma_detectado: {info.language}\ndescricao: {meta.get('description')}\n")
+          os.makedirs(f"ig_out/{tag}_frames", exist_ok=True)
+          dur = float(meta.get("duration") or 30)
+          for i in range(24):
+              subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", str(dur * (i + 0.5) / 24), "-i", vid, "-frames:v", "1", "-vf", "scale=480:-1", f"ig_out/{tag}_frames/{i:02d}.jpg"])
+          os.remove(f"ig_out/{tag}.info.json"); os.remove(vid)
+          PY
+      - name: gravar resultado na branch
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add ig_out
+          git commit -m "out $TAG" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((RANDOM % 10 + 3)); done
