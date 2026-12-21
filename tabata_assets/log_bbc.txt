@@ -1,0 +1,5 @@
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/DhLVlh2AROK/
+[Instagram] DhLVlh2AROK: Checking post accessibility
+[Instagram] DhLVlh2AROK: Downloading webpage
+ERROR: [Instagram] DhLVlh2AROK: Requested format is not available. Use --list-formats for a list of available formats
