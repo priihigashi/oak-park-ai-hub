@@ -14,7 +14,7 @@ jobs:
       - name: deps
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q -U yt-dlp "mediapipe==0.10.14" opencv-python-headless numpy
+          pip install -q -U yt-dlp "mediapipe==0.10.35" opencv-python-headless numpy
       - name: baixar fundos (YouTube) e o reel da BBC
         run: |
           mkdir -p assets
@@ -27,6 +27,7 @@ jobs:
           dl berlim    "https://www.youtube.com/watch?v=8SUln5weESQ"
           ls -la assets
       - name: tratar fundos e recortar a Tabata
+        continue-on-error: true
         run: |
           python3 - <<'PY'
           import os, glob, subprocess, cv2, numpy as np
@@ -46,12 +47,17 @@ jobs:
               fps = cap.get(cv2.CAP_PROP_FPS) or 30
               w = int(cap.get(3)); h = int(cap.get(4))
               out = cv2.VideoWriter("assets/out/mask_raw.avi", cv2.VideoWriter_fourcc(*"MJPG"), fps, (w,h), False)
-              seg = mp.solutions.selfie_segmentation.SelfieSegmentation(model_selection=0)
+              import urllib.request
+              urllib.request.urlretrieve("https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/float16/latest/selfie_segmenter.tflite","seg.tflite")
+              from mediapipe.tasks.python import vision, BaseOptions
+              seg = vision.ImageSegmenter.create_from_options(vision.ImageSegmenterOptions(base_options=BaseOptions(model_asset_path="seg.tflite"), output_confidence_masks=True))
               prev = None
               while True:
                   ok, fr = cap.read()
                   if not ok: break
-                  m = seg.process(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)).segmentation_mask
+                  img = mp.Image(image_format=mp.ImageFormat.SRGB, data=cv2.cvtColor(fr, cv2.COLOR_BGR2RGB))
+                  m = seg.segment(img).confidence_masks[0].numpy_view().astype(np.float32)
+                  if m.ndim == 3: m = m[...,0]
                   m = cv2.GaussianBlur(m, (0,0), 2)
                   if prev is not None: m = 0.6*m + 0.4*prev
                   prev = m
@@ -66,13 +72,12 @@ jobs:
           for f in glob.glob("assets/out/bg_*.mp4"):
               subprocess.run(["ffmpeg","-loglevel","error","-y","-ss","8","-i",f,"-frames:v","1","-vf","scale=360:-2",f[:-4]+"_q.jpg"])
           PY
-          rm -f assets/raw_*
-          mkdir -p tabata_assets && mv assets/out/* assets/status.txt assets/log_*.txt tabata_assets/ 2>/dev/null; ls -la tabata_assets
       - name: gravar na branch
         run: |
+          rm -f assets/raw_*
+          mkdir -p tabata_assets; mv assets/out/* assets/status.txt assets/log_*.txt tabata_assets/ 2>/dev/null || true; ls -la tabata_assets
           git config user.name github-actions
           git config user.email actions@github.com
           git add tabata_assets
           git commit -m "assets tabata" || true
-          git pull --rebase || true
-          git push
+          for i in 1 2 3 4; do git pull --rebase && git push && break; sleep 7; done
