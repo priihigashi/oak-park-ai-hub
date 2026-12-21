@@ -1,0 +1,35 @@
+OK b1_01_nyse
+OK b1_02_grafico
+OK b1_03_dinheiro
+OK b1_04_consumo
+OK b1_05_blackfriday
+ERROR: [generic] IntheSub1957: Unable to download webpage: HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) (caused by <HTTPError 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde)>)
+OK b1_07_anos50
+OK b2_14_feira_rio
+OK b2_15_favela_comercio
+OK b2_17_loja_abre
+OK b2_19_pagamento_feira
+OK b2_20_preco
+OK b2_22_fabrica
+OK b2_23_contrato
+OK b2_25_loja_online
+OK b2_26_maquininha
+total 21352
+drwxr-xr-x  2 runner runner    4096 Dec 21 03:22 .
+drwxr-xr-x 15 runner runner    4096 Dec 21 03:21 ..
+-rw-r--r--  1 runner runner 1427945 Dec 21 03:21 b1_01_nyse.mp4
+-rw-r--r--  1 runner runner 1323220 Dec 21 03:21 b1_02_grafico.mp4
+-rw-r--r--  1 runner runner  114896 Dec 21 03:21 b1_03_dinheiro.mp4
+-rw-r--r--  1 runner runner 1737934 Dec 21 03:21 b1_04_consumo.mp4
+-rw-r--r--  1 runner runner  913226 Dec 21 03:21 b1_05_blackfriday.mp4
+-rw-r--r--  1 runner runner 1885233 Dec 21 03:21 b1_07_anos50.mp4
+-rw-r--r--  1 runner runner 1056135 Dec 21 03:22 b2_14_feira_rio.mp4
+-rw-r--r--  1 runner runner 3541627 Dec 21 03:22 b2_15_favela_comercio.mp4
+-rw-r--r--  1 runner runner 1466872 Dec 21 03:22 b2_17_loja_abre.mp4
+-rw-r--r--  1 runner runner 1823690 Dec 21 03:22 b2_19_pagamento_feira.mp4
+-rw-r--r--  1 runner runner 1754144 Dec 21 03:22 b2_20_preco.mp4
+-rw-r--r--  1 runner runner 1810574 Dec 21 03:22 b2_22_fabrica.mp4
+-rw-r--r--  1 runner runner 1056281 Dec 21 03:22 b2_23_contrato.mp4
+-rw-r--r--  1 runner runner  763887 Dec 21 03:22 b2_25_loja_online.mp4
+-rw-r--r--  1 runner runner 1140775 Dec 21 03:22 b2_26_maquininha.mp4
+-rw-r--r--  1 runner runner     804 Dec 21 03:22 log.txt
