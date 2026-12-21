@@ -1,0 +1,34 @@
+name: tmp-voz
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_voz.yml', 'voz_in/roteiro.txt']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q edge-tts
+      - name: gerar
+        run: |
+          mkdir -p voz_out
+          python3 - <<'PY'
+          import asyncio, json, edge_tts
+          txt=open("voz_in/roteiro.txt").read().strip().replace("\n"," ")
+          async def main():
+              c=edge_tts.Communicate(txt,"pt-BR-ThalitaMultilingualNeural",rate="+8%",boundary="WordBoundary")
+              words=[]
+              with open("voz_out/voz.mp3","wb") as f:
+                  async for ch in c.stream():
+                      if ch["type"]=="audio": f.write(ch["data"])
+                      elif ch["type"]=="WordBoundary":
+                          words.append({"w":ch["text"],"t":ch["offset"]/1e7,"d":ch["duration"]/1e7})
+              json.dump(words,open("voz_out/palavras.json","w"),ensure_ascii=False)
+          asyncio.run(main())
+          PY
+      - run: |
+          git config user.name github-actions; git config user.email actions@github.com
+          git add voz_out; git commit -m "voz"; git pull --rebase || true; git push
