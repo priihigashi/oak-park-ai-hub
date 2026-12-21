@@ -1,0 +1,5 @@
+gaza_resgate ok
+gaza_ataque ok
+gaza_rua ok
+protesto_paris ok
+protesto_dc ok
