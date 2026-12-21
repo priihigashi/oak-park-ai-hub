@@ -1,0 +1,62 @@
+REVIEWER RULES: you are an independent auditor; read-only; answer in Portuguese; do not invoke skills, commands, agents or tools other than web search; verdict APPROVE / APPROVE WITH CHANGES / REJECT with numbered concrete findings only. Nesta rodada você também entrega a sua própria versão (VERSÃO CHATGPT), feita às cegas: você NÃO recebe a versão do Claude, de propósito. É uma competição: depois as duas são comparadas e a melhor parte de cada uma vira a final.
+
+USAGE RECEIPT: UNAVAILABLE, qualitative guard only.
+
+=== O QUE ELA DISSE ===
+"Eu quero 2 aqui. Um é em português, aí eu não sei se eu vou usar ela. A gente pode, por enquanto, usar. A gente vê como que fica, mas eu quero que a explicação... Vamos ver. Depois qualquer coisa substitui. Mas eu quero que você rode, não corte muito cedo. Roda um clipe, e aí eu trocaria a voz dela por uma voz em português, alinhada com dublagem. E aí eu faria pausa e explicasse o que ela tá querendo dizer com isso. Porque, tipo, tem gente que não vai entender a parte do bail out, the banks. E aí seria bom, tipo, dar um exemplo. Eu quero fazer isso tanto no português quanto no inglês. Então, no português a gente vai usar algum exemplo nacional e no inglês a gente vai usar internacional. Quando que isso aconteceu, em qual momento, né? Eu quero pedir inicialmente, você pode investigar, mas eu quero que você me dê um prompt para eu mandar para o ChatGPT investigar assim que você fizer a transcrição desse vídeo. Trouxer lá, aí eu quero que ele rode também uma pesquisa bem detalhada sobre cada ponto que tá lá. Eu não acho que você precisa indicar quais pontos. Você só dá alguns exemplos, mas fala, lê lá, acha os pontos, né? Eu não quero que você corte muito curtinho cada frase que ela fala, porque senão não vai dar pra entender o contexto, entendeu? Então, ambos vão ter que analisar onde que vocês acham que é a melhor. E aí isso é uma competição, pra ver quem entende, quem faz melhor, entendeu? Porque daí você vê as partes dele, ele vê as partes suas, e aí depois a gente compara e cria um."
+"Já adiciona no tracker, já adiciona no... Já cria pasta, tudo, né?"
+Depois ela chamou [o Conselho] pra rodar a sua parte por trás.
+
+=== O QUE O CLAUDE ENTENDEU ===
+Dois reels do mesmo clipe. PT (página @tentandochegaratevoce, público brasileiro): voz da Louisa dublada em português, com pausas que explicam o que ela quer dizer, usando exemplos BRASILEIROS com data/ano. EN (página @tryingtoreach.you, público dos EUA): voz original, pausas com exemplos INTERNACIONAIS (EUA/Reino Unido) com data. Os cortes não podem ser frase a frase: cada bloco precisa manter o contexto.
+
+=== REGRAS DELA QUE VALEM AQUI ===
+- Explicar como se fosse pra criança; avó, adolescente e quem não entende de política têm que entender. Termo técnico (ex.: "bailout") é ensinado pelo nome e logo explicado com uma imagem concreta.
+- Os primeiros 10 s precisam ensinar algo do tema; o mais importante dentro do 1º minuto (o clipe sozinho tem ~50 s, então pausas curtas).
+- Números grandes arredondados na fala ("cerca de"); anos exatos. Sem travessão.
+- Red-team: pra cada ponto, o que a direita vai responder; antecipar em letra miúda, sem dar argumento novo que eles não usam.
+- Não suavizar e não "equilibrar" com informação fraca. Comparar igual com igual (mesmo período, mesma métrica).
+- Dizer a conclusão em voz alta, sem rótulo acusatório. Se existe estudo sobre o tema, apresentar.
+- Toda pessoa na tela: nome + partido/ideologia quando for político.
+
+=== CONTEÚDO EM REVISÃO (transcrição do clipe, com tempos) ===
+Fonte: reel https://www.instagram.com/reel/DgcmmQ4qj8o/ postado por @vanshdesx (podcast de Vansh Deswal) em 02/12/2026. Fala: Louisa Munch (Reino Unido). Legenda do post: "Louisa Munch speaks on the public money always being used to bail out the private sector. Do you agree?" O vídeo tem legenda queimada em inglês, palavra por palavra, no meio da tela.
+1 [0.0-4.0] The public money is always there to bail out the private sector.
+2 [4.3-7.8] When banks fail, there's always a pot there to save them.
+3 [7.9-10.5] What happens when the public sector is failing?
+4 [10.6-11.7] We don't go to the banks.
+5 [11.8-15.2] We don't go to the rich billionaires and say the NHS is in crisis.
+6 [15.6-16.8] We don't have any council houses.
+7 [17.1-19.2] People are falling into dire poverty.
+8 [19.6-22.0] We're just going to, without asking, just take all your money
+9 [22.0-24.7] and put it into the public sector because people need to survive.
+10 [24.8-26.3] But they did that with the banks.
+11 [26.4-28.6] They said, look, the banks need to survive.
+12 [28.8-29.3] Sorry, guys.
+13 [29.3-31.0] You don't have child benefit anymore.
+14 [31.3-32.9] You don't have all these community centres.
+15 [33.1-34.1] We're going to have to sell off the hospitals.
+16 [34.5-35.2] That money is ours.
+17 [35.4-39.5] The wealth tax is simply that movement that needs to happen
+18 [39.5-41.8] from the very wealthy, from the private sector,
+19 [41.9-43.5] from people who have loads and loads of money
+20 [43.5-46.8] to bail out what has been done by a neoliberal economy
+21 [46.8-49.6] that has squeezed out wealth from normal working people.
+
+=== FONTES ===
+Pesquise sozinho primeiro. Não vou te passar as fontes que o Claude achou, pra não contaminar a competição. Prefira fonte primária (órgão oficial, auditoria, lei, estudo) e imprensa dos dois lados.
+
+=== TAREFAS ===
+(1) GAP CHECK: liste o que ela pediu (dois idiomas, dublagem, pausas, exemplo com data, não cortar curto) e diga como a sua versão cumpre cada item.
+(2) FATOS: ache você mesmo TODOS os pontos/afirmações do clipe. Pra cada um: o que é fato, o que é opinião dela, o que é exagero ou impreciso; com fonte (link) e data. Exemplos de pontos (não se limite a eles): o que é bailout e quando aconteceu; se os cortes de benefícios vieram por causa do socorro aos bancos; o que são NHS, council houses e child benefit; imposto sobre fortunas; "economia neoliberal"; quem é Louisa Munch.
+(3) EQUILÍBRIO: o que a direita vai responder a cada ponto e como antecipar em letra miúda.
+(4) ALCANCE: palavras que cortam alcance no Instagram e a troca segura.
+(5) CLAREZA: avó, adolescente e quem não entende de política entendem cada pausa?
+(6) CRITÉRIO DE ACEITE: como saber que os dois reels estão bons.
+
+Não reescreva o clipe. No fim, sob o título VERSÃO CHATGPT, entregue:
+A) Versão PT (Brasil): os blocos de corte com tempo de início e fim (nada de cortar frase a frase); pra cada pausa, a narração falada pronta em português (conversa corrida, não pergunta-pausa-resposta), com UM exemplo brasileiro concreto (ano, governo, valor, quem pagou) e o que aparece na tela; o fecho com a conclusão dita em voz alta.
+B) Versão EN (EUA): mesmos blocos (ou outros, se achar melhor), narração em inglês com exemplos internacionais (EUA/Reino Unido) com data e valor; fecho.
+C) O que fazer com a legenda queimada em inglês na versão dublada.
+
+Se nada material: NO MATERIAL GAP.
