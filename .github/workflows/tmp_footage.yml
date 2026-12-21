@@ -1,0 +1,58 @@
+name: tmp-footage
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_footage.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U yt-dlp
+      - name: baixar
+        run: |
+          mkdir -p footage_out raw
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+          get() { # tag url start dur
+            tag=$1; url=$2; ss=${3:-0}; d=${4:-6}
+            f=raw/$tag
+            yt-dlp -q -f "bv*[height<=1920]+ba/b" -o "$f.%(ext)s" "$url" 2>>footage_out/log.txt || true
+            if ! ls $f.* >/dev/null 2>&1; then
+              curl -sfL -A "$UA" -o "$f.mp4" "$url" || echo "FAIL $tag $url" >> footage_out/log.txt
+            fi
+            src=$(ls $f.* 2>/dev/null | head -1)
+            if [ -n "$src" ] && [ -s "$src" ]; then
+              ffmpeg -loglevel error -y -ss $ss -i "$src" -t $d -an -vf "scale=-2:1080" -c:v libx264 -crf 24 -preset veryfast footage_out/$tag.mp4 && echo "OK $tag" >> footage_out/log.txt || echo "FFFAIL $tag" >> footage_out/log.txt
+            fi
+          }
+          P=https://www.pexels.com/download/video
+          get b1_01_nyse $P/4319342/
+          get b1_02_grafico $P/38698434/
+          get b1_03_dinheiro $P/5909909/
+          get b1_04_consumo $P/3303323/
+          get b1_05_blackfriday $P/5889738/
+          get b1_07_anos50 https://commons.wikimedia.org/wiki/Special:FilePath/IntheSub1957.webm 30 12
+          get b2_14_feira_rio $P/37545353/
+          get b2_15_favela_comercio $P/37545029/
+          get b2_17_loja_abre $P/8465746/
+          get b2_19_pagamento_feira $P/8540430/
+          get b2_20_preco $P/8540437/
+          get b2_22_fabrica $P/15459709/
+          get b2_23_contrato $P/5439079/
+          get b2_25_loja_online $P/7856115/
+          get b2_26_maquininha $P/8830802/
+          ls -la footage_out >> footage_out/log.txt
+      - name: gravar
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add footage_out
+          git commit -m "footage capitalismo"
+          git pull --rebase || true
+          git push
