@@ -1,5 +1,1 @@
-bbc exit 1
-gaza_ap exit 1
-gaza_gdn exit 1
-cisj_ap exit 1
-berlim exit 1
+bbc exit 0
