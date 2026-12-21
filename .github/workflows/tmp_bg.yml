@@ -1,0 +1,34 @@
+name: tmp-bg-tabata
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_bg.yml']
+permissions:
+  contents: write
+jobs:
+  bg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: baixar e tratar fundos
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          mkdir -p bg_out
+          UA="reel-research-bot/1.0 (https://github.com/priihigashi)"
+          get () { curl -sSL -A "$UA" -o "raw_$1.webm" "$2" && echo "$1 ok" >> bg_out/status.txt || echo "$1 FALHOU" >> bg_out/status.txt; }
+          get gaza_resgate "https://upload.wikimedia.org/wikipedia/commons/5/5d/Gaza_Rescue_Team_Conducts_Operations_to_Find_the_Bodies_of_117_Martyrs_of_a_Palestinian_Family.webm"
+          get gaza_ataque "https://upload.wikimedia.org/wikipedia/commons/7/70/Tasnim_News_Agency_-_Footage_from_Israeli_airstrikes_levelling_Gazan_buildings.webm"
+          get gaza_rua "https://upload.wikimedia.org/wikipedia/commons/c/c7/Tasnim_News_Agency_-_Report_from_the_Gaza_Strip_on_Operation_al-Aqsa_Flood.webm"
+          get protesto_paris "https://upload.wikimedia.org/wikipedia/commons/2/26/Manif_Palestine_%C3%A0_Paris_pour_Gaza_%22Isra%C3%ABl_casse-toi%2C_la_Palestine_n%27est_pas_%C3%A0_toi%22.webm"
+          get protesto_dc "https://upload.wikimedia.org/wikipedia/commons/5/5f/Anti-war_protesters_gather_at_US_Capitol_as_Netanyahu_addresses_Congress_%E2%80%93_VOA_News.webm"
+          for f in raw_*.webm; do t=${f#raw_}; t=${t%.webm}
+            ffmpeg -loglevel error -y -i "$f" -t 90 -an -vf "scale=-2:720,format=yuv420p" -c:v libx264 -preset veryfast -crf 26 -movflags +faststart "bg_out/bg_$t.mp4"
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "bg_out/bg_$t.mp4"); i=0
+            for p in 0.1 0.3 0.5 0.7 0.9; do ffmpeg -loglevel error -y -ss $(python3 -c "print($d*$p)") -i "bg_out/bg_$t.mp4" -frames:v 1 -vf scale=320:-2 "bg_out/q_${t}_$i.jpg"; i=$((i+1)); done
+          done
+          rm -f raw_*.webm; ls -la bg_out
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add bg_out && git commit -m "fundos tabata" || true
+          for i in 1 2 3 4; do git pull --rebase && git push && break; sleep 7; done
