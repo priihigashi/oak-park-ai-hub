@@ -20,11 +20,34 @@ jobs:
           mkdir -p assets
           set +e
           dl () { yt-dlp -f "bv*[height<=720]+ba/b[height<=720]" --merge-output-format mp4 -o "assets/raw_$1.%(ext)s" "$2" > "assets/log_$1.txt" 2>&1; echo "$1 exit $?" >> assets/status.txt; }
-          dl bbc   "https://www.instagram.com/reel/DhLVlh2AROK/"
-          dl gaza_ap   "https://www.youtube.com/watch?v=Pl1jiFgot5o"
-          dl gaza_gdn  "https://www.youtube.com/watch?v=bU-_wIkRbR4"
-          dl cisj_ap   "https://www.youtube.com/watch?v=_jrxCrKj0Kg"
-          dl berlim    "https://www.youtube.com/watch?v=8SUln5weESQ"
+          yt-dlp -o "assets/raw_bbc.%(ext)s" "https://www.instagram.com/reel/DhLVlh2AROK/" > assets/log_bbc.txt 2>&1; echo "bbc exit $?" >> assets/status.txt
+          python3 - <<'PY2'
+          import json, urllib.request, urllib.parse
+          UA={"User-Agent":"reel-research-bot/1.0 (https://github.com/priihigashi)"}
+          def api(params):
+              u="https://commons.wikimedia.org/w/api.php?"+urllib.parse.urlencode(params)
+              return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA)))
+          qs={"gaza":"Gaza destruction","gaza2":"Gaza rubble","cisj":"West Bank checkpoint","protesto":"pro-Palestinian protest police"}
+          rows=[]
+          for tag,q in qs.items():
+              r=api({"action":"query","format":"json","list":"search","srsearch":q+" filetype:video","srnamespace":6,"srlimit":6})
+              n=0
+              for it in r["query"]["search"]:
+                  t=it["title"]
+                  info=api({"action":"query","format":"json","titles":t,"prop":"imageinfo","iiprop":"url|size|extmetadata"})
+                  p=list(info["query"]["pages"].values())[0]["imageinfo"][0]
+                  md=p.get("extmetadata",{})
+                  lic=md.get("LicenseShortName",{}).get("value",""); art=md.get("Artist",{}).get("value","")[:120]
+                  fn=f"assets/raw_{tag}{n}.vid"
+                  try:
+                      open(fn,"wb").write(urllib.request.urlopen(urllib.request.Request(p["url"],headers=UA),timeout=120).read())
+                  except Exception as ex:
+                      rows.append(f"{tag}{n}\tFALHOU\t{t}\t{ex}"); continue
+                  rows.append(f"{tag}{n}\t{lic}\t{t}\t{art}\t{p['descriptionurl']}")
+                  n+=1
+                  if n>=3: break
+          open("assets/creditos.tsv","w").write("\n".join(rows))
+          PY2
           ls -la assets
       - name: tratar fundos e recortar a Tabata
         continue-on-error: true
@@ -34,10 +57,9 @@ jobs:
           import mediapipe as mp
           os.makedirs("assets/out", exist_ok=True)
           # fundos: 720p, sem audio, ate 60 s, H.264 leve
-          for f in glob.glob("assets/raw_*.mp4"):
+          for f in glob.glob("assets/raw_*.vid"):
               tag = os.path.basename(f)[4:-4]
-              if tag == "bbc": continue
-              subprocess.run(["ffmpeg","-loglevel","error","-y","-i",f,"-t","60","-an","-vf","scale=-2:720","-c:v","libx264","-preset","veryfast","-crf","24","-movflags","+faststart",f"assets/out/bg_{tag}.mp4"])
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-i",f,"-t","60","-an","-vf","scale=-2:720,format=yuv420p","-c:v","libx264","-preset","veryfast","-crf","24","-movflags","+faststart",f"assets/out/bg_{tag}.mp4"])
           # BBC: copia em boa qualidade + mascara da pessoa (branco = pessoa)
           src = glob.glob("assets/raw_bbc.*")
           if src:
@@ -75,7 +97,7 @@ jobs:
       - name: gravar na branch
         run: |
           rm -f assets/raw_*
-          mkdir -p tabata_assets; mv assets/out/* assets/status.txt assets/log_*.txt tabata_assets/ 2>/dev/null || true; ls -la tabata_assets
+          mkdir -p tabata_assets; mv assets/out/* assets/status.txt assets/log_*.txt assets/creditos.tsv tabata_assets/ 2>/dev/null || true; ls -la tabata_assets
           git config user.name github-actions
           git config user.email actions@github.com
           git add tabata_assets
