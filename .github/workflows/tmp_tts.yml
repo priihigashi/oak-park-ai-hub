@@ -1,0 +1,21 @@
+name: tmp-tts
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_tts.yml','ig_out/tts/segs.json']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q edge-tts && python3 ig_out/tts/tts.py
+      - run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add ig_out/tts
+          git commit -m "tts"
+          git pull --rebase || true
+          git push
