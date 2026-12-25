@@ -1,0 +1,446 @@
+{
+"abraco": [
+[
+"3f8d461f830a",
+"en-US-AnaNeural",
+"A hug.",
+"Pahag"
+],
+[
+"c74029a49f10",
+"en-US-AnaNeural",
+"It got out! How do you mail a hug?",
+"It got out. How do you mail a hug?"
+],
+[
+"a349cdcf8c62",
+"dora",
+"Caixa!",
+"Caixa"
+],
+[
+"fb6a96e8f202",
+"en-US-AnaNeural",
+"Look! A hug.",
+"Look, a hug."
+],
+[
+"ef3f428607b7",
+"en-US-AnaNeural",
+"Now we fold it, and put it in the... uh-oh.",
+"Now we fold it and put it in the O."
+],
+[
+"627857368be5",
+"en-US-AnaNeural",
+"Shhh! You'll wake him up!",
+"Sure. You'll wake him up."
+],
+[
+"80e3519ab98e",
+"en-US-AnaNeural",
+"Wait. He loves that word! Say it like me.",
+"Wait. He lost that word. Say it like me."
+],
+[
+"6a75d6d4f30e",
+"en-US-AnaNeural",
+"I'll write hug on it!",
+"All right, how about it?"
+],
+[
+"1e3e5b41cbfe",
+"en-US-AnaNeural",
+"So many sleeps. Did our hug get there?",
+"So many sleeps. Did our hug get there?"
+],
+[
+"4b38031bd064",
+"dora",
+"Caixa!",
+"Caixa"
+],
+[
+"832775ff489f",
+"en-US-AnaNeural",
+"Grandma knitted a hug! And it's so long!",
+"Grandma knitted a hug, and it's so long."
+]
+],
+"menino-novo": [
+[
+"004a3341de3c",
+"en-US-AnaNeural",
+"Oh! You came, too?",
+"Oh, you came, too?"
+],
+[
+"2e7c3508303c",
+"dora",
+"Oi! Eu sou o Beto!",
+"Oi, eu sou o Beto."
+],
+[
+"f01cbd400644",
+"en-US-AnaNeural",
+"Cool! Hi, Beto!",
+"Cool. Hi, Beto."
+],
+[
+"0e5205448e76",
+"dora",
+"Oi, gato! Oi, bola! Oi, sapato!",
+"Oi gato, oi bola, oi sapato."
+],
+[
+"9cd99a140ad6",
+"en-US-AnaNeural",
+"He's saying hi to his shoe!",
+"He's saying hi to his shoe."
+],
+[
+"46030cd6a8df",
+"en-US-AnaNeural",
+"Uh-oh. He's so quiet.",
+"Oh, he's so quiet."
+]
+],
+"telefone-de-copo": [
+[
+"77cfa2ac71a9",
+"en-US-AnaNeural",
+"Shhh! Not that word! The cat eats it all!",
+"Sure. Not that word. The cat eats it all."
+],
+[
+"28cde783d586",
+"dora",
+"Pão.",
+"Pão."
+],
+[
+"9c874f8d942e",
+"dora",
+"Mão!",
+"Mão."
+],
+[
+"9d067dd2448e",
+"en-US-AnaNeural",
+"Ta-da! The biggest hand in the kitchen!",
+"Ta-da! The biggest hand in the kitchen."
+],
+[
+"267e7381eb8e",
+"en-US-AnaNeural",
+"And you hear...",
+"And you here."
+],
+[
+"c29b4d964df0",
+"dora",
+"Mão!",
+"Não."
+],
+[
+"2d49c2544414",
+"dora",
+"Mão? Ou pão?",
+"Mão ou pão."
+],
+[
+"45697d3b7e95",
+"en-US-AnaNeural",
+"Bread! Oops. Shhh.",
+"Bread. Boots. Sure."
+],
+[
+"168ba590f357",
+"dora",
+"Pão!",
+"Pão"
+],
+[
+"33fd5ed78f1c",
+"dora",
+"Pão na mão!",
+"Pão na mão."
+],
+[
+"6978a7e325a3",
+"dora",
+"Pão na mão!",
+"Pão na mão."
+],
+[
+"d41fe32e0d5b",
+"dora",
+"Pão na mão!",
+"Pão na mão."
+],
+[
+"fea2d667976b",
+"en-US-AnaNeural",
+"Uh-oh. Now he knows the secret word.",
+"Oh. Now he knows the secret word."
+],
+[
+"2c03eccfcc1e",
+"dora",
+"Pão na mão.",
+"Pão na mão."
+]
+],
+"variantes": [
+[
+"0-dora70",
+"Mão.",
+"Não."
+],
+[
+"0-dora80",
+"Mão.",
+"Não."
+],
+[
+"0-dora90",
+"Mão.",
+"Uma mão."
+],
+[
+"0-francisca",
+"Mão.",
+"Mão"
+],
+[
+"0-antonio",
+"Mão.",
+"MÃO"
+],
+[
+"1-dora70",
+"Mão!",
+"Não."
+],
+[
+"1-dora80",
+"Mão!",
+"Não."
+],
+[
+"1-dora90",
+"Mão!",
+"Não."
+],
+[
+"1-francisca",
+"Mão!",
+"Mão"
+],
+[
+"1-antonio",
+"Mão!",
+"Mão"
+],
+[
+"2-dora70",
+"Pão.",
+"Bom."
+],
+[
+"2-dora80",
+"Pão.",
+"Pão."
+],
+[
+"2-dora90",
+"Pão.",
+"Pão."
+],
+[
+"2-francisca",
+"Pão.",
+"Pão"
+],
+[
+"2-antonio",
+"Pão.",
+"Bom."
+],
+[
+"3-dora70",
+"Pão!",
+"Pão."
+],
+[
+"3-dora80",
+"Pão!",
+"Pão."
+],
+[
+"3-dora90",
+"Pão!",
+"Pão"
+],
+[
+"3-francisca",
+"Pão!",
+"Pão."
+],
+[
+"3-antonio",
+"Pão!",
+"Pão."
+],
+[
+"4-dora70",
+"Pão na mão!",
+"Pão na mão."
+],
+[
+"4-dora80",
+"Pão na mão!",
+"Pão na mão."
+],
+[
+"4-dora90",
+"Pão na mão!",
+"Pão na mão."
+],
+[
+"4-francisca",
+"Pão na mão!",
+"Pão na mão."
+],
+[
+"4-antonio",
+"Pão na mão!",
+"Põe na mão."
+],
+[
+"5-dora70",
+"Pão na mão.",
+"Pão na mão."
+],
+[
+"5-dora80",
+"Pão na mão.",
+"Pão na mão."
+],
+[
+"5-dora90",
+"Pão na mão.",
+"Pão na mão."
+],
+[
+"5-francisca",
+"Pão na mão.",
+"Pão na mão."
+],
+[
+"5-antonio",
+"Pão na mão.",
+"Pão na mão."
+],
+[
+"6-dora70",
+"Mão? Ou pão?",
+"Mão ou pão."
+],
+[
+"6-dora80",
+"Mão? Ou pão?",
+"Mão ou pão?"
+],
+[
+"6-dora90",
+"Mão? Ou pão?",
+"Mão ou pão."
+],
+[
+"6-francisca",
+"Mão? Ou pão?",
+"Mão ou pão."
+],
+[
+"6-antonio",
+"Mão? Ou pão?",
+"Mão ou pão?"
+],
+[
+"7-dora70",
+"Caixa!",
+"Caixa"
+],
+[
+"7-dora80",
+"Caixa!",
+"Caixa"
+],
+[
+"7-dora90",
+"Caixa!",
+"Caixa"
+],
+[
+"7-francisca",
+"Caixa!",
+"Caixa"
+],
+[
+"7-antonio",
+"Caixa!",
+"Caixa"
+],
+[
+"8-dora70",
+"Caixa.",
+"Caixa"
+],
+[
+"8-dora80",
+"Caixa.",
+"Caixa"
+],
+[
+"8-dora90",
+"Caixa.",
+"Caixa"
+],
+[
+"8-francisca",
+"Caixa.",
+"Caixa"
+],
+[
+"8-antonio",
+"Caixa.",
+"Caixa"
+],
+[
+"9-dora70",
+"Oi, gato! Oi, bola! Oi, sapato!",
+"Oi gato, oi bola, oi sapato."
+],
+[
+"9-dora80",
+"Oi, gato! Oi, bola! Oi, sapato!",
+"Oi gato, oi bola, oi sapato."
+],
+[
+"9-dora90",
+"Oi, gato! Oi, bola! Oi, sapato!",
+"Oi gato, oi bola, oi sapato."
+],
+[
+"9-francisca",
+"Oi, gato! Oi, bola! Oi, sapato!",
+"Oi gato, oi bola, oi sapato."
+],
+[
+"9-antonio",
+"Oi, gato! Oi, bola! Oi, sapato!",
+"Oi, gato. Oi, bola. Oi, sapato."
+]
+]
+}
