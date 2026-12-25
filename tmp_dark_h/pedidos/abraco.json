@@ -180,14 +180,14 @@
 "en"
 ],
 [
-"b321b4eb8b63",
+"dacc86e262d4",
 [
-"en-US-AnaNeural",
-"-4%",
-"-25Hz"
+"dora",
+"-8%",
+"+22Hz"
 ],
-"A hug!",
-"en"
+"Abraço!",
+"pt"
 ],
 [
 "ef3f428607b7",
@@ -230,13 +230,13 @@
 "en"
 ],
 [
-"c468a1716992",
+"80e3519ab98e",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Wait. He loves that word! Say it with me. Box!",
+"Wait. He loves that word! Say it like me.",
 "en"
 ],
 [
@@ -310,13 +310,23 @@
 "pt"
 ],
 [
-"8016f492258c",
+"1e3e5b41cbfe",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"One week. Two weeks. Do you think she felt it?",
+"So many sleeps. Did our hug get there?",
+"en"
+],
+[
+"bf522f688c8b",
+[
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"Did you see it?",
 "en"
 ],
 [

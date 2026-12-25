@@ -12,6 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: tmp/canal-dark-h, fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
       - run: |
           (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg) >/dev/null 2>&1 &
           pip install -q edge-tts==7.3.1 "kokoro-onnx==0.6.1" faster-whisper numpy

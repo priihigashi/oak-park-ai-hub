@@ -110,23 +110,23 @@
 "pt"
 ],
 [
-"eda8c9a572de",
+"04c648e2b82f",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"Hand? She wants a hand?",
+"That's not our word. That's hand!",
 "en"
 ],
 [
-"4d1284b35503",
+"183d556e7f66",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"Here you go! One hand!",
+"Okay... here you go! One hand!",
 "en"
 ],
 [
@@ -190,33 +190,13 @@
 "en"
 ],
 [
-"dcda181db4bf",
+"e7c7b51ca11c",
 [
 "en-US-AnaNeural",
-"-4%",
-"-25Hz"
-],
-"I heard you!",
-"en"
-],
-[
-"c0032e24cfb6",
-[
-"en-US-AnaNeural",
-"-4%",
-"-25Hz"
-],
-"Mom has two!",
-"en"
-],
-[
-"8daaa23902fb",
-[
-"en-US-AvaNeural",
-"-8%",
+"-6%",
 "+0Hz"
 ],
-"Um... hello?",
+"You said it right! So who's changing my word?",
 "en"
 ],
 [
@@ -370,23 +350,13 @@
 "en"
 ],
 [
-"215a524ec87e",
+"e819f1a1e81e",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"It works better when I can see you.",
-"en"
-],
-[
-"17764c102ece",
-[
-"en-US-AnaNeural",
-"-4%",
-"-25Hz"
-],
-"Can I have more?",
+"It works better when I can see you. Can I have more?",
 "en"
 ],
 [

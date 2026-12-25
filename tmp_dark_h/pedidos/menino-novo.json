@@ -30,13 +30,13 @@
 "en"
 ],
 [
-"902f3360020a",
+"073c19b4b72d",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"The new kid hasn't said a word. Not one!",
+"The new kid hasn't said a word.",
 "en"
 ],
 [
@@ -100,13 +100,13 @@
 "en"
 ],
 [
-"eb4ca9917f28",
+"cebc9064b581",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"Call him in Portuguese! Like we talk at home.",
+"He doesn't know come! We speak Portuguese at home.",
 "en"
 ],
 [
@@ -280,43 +280,13 @@
 "pt"
 ],
 [
-"0e5205448e76",
-[
-"dora",
-"-6%",
-"+36Hz"
-],
-"Oi, gato! Oi, bola! Oi, sapato!",
-"pt"
-],
-[
-"3653c6268a10",
-[
-"en-US-AnaNeural",
-"-4%",
-"-25Hz"
-],
-"He's saying hi to his shoe.",
-"en"
-],
-[
-"3d962f2cfc50",
-[
-"en-US-AnaNeural",
-"-6%",
-"+0Hz"
-],
-"He's saying hi to everything!",
-"en"
-],
-[
-"42611979946b",
+"f01cbd400644",
 [
 "en-US-AnaNeural",
 "+2%",
 "+32Hz"
 ],
-"Hi, Beto!",
+"Cool! Hi, Beto!",
 "en"
 ],
 [
@@ -338,6 +308,26 @@
 ],
 "Oi!",
 "pt"
+],
+[
+"0e5205448e76",
+[
+"dora",
+"-6%",
+"+36Hz"
+],
+"Oi, gato! Oi, bola! Oi, sapato!",
+"pt"
+],
+[
+"9cd99a140ad6",
+[
+"en-US-AnaNeural",
+"-4%",
+"-25Hz"
+],
+"He's saying hi to his shoe!",
+"en"
 ],
 [
 "c6d079112819",
@@ -440,13 +430,13 @@
 "en"
 ],
 [
-"42cd224f42ac",
+"03c8adbdbe92",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Tomorrow, find a kid who's all alone. Any language works.",
+"Tomorrow, if you see a kid all alone, you know what to say.",
 "en"
 ],
 [
