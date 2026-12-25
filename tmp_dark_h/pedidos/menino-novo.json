@@ -30,13 +30,13 @@
 "en"
 ],
 [
-"110797b4f342",
+"902f3360020a",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"The new kid doesn't talk. Not one word.",
+"The new kid hasn't said a word. Not one!",
 "en"
 ],
 [
@@ -60,13 +60,13 @@
 "en"
 ],
 [
-"91ac8c23d84a",
+"183622283bd5",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"How do you play with a kid who doesn't talk?",
+"How do you play with a kid who's so quiet?",
 "en"
 ],
 [
@@ -100,23 +100,23 @@
 "en"
 ],
 [
-"6d9e91f7cae3",
+"eb4ca9917f28",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"He only comes when you call him in Portuguese.",
+"Call him in Portuguese! Like we talk at home.",
 "en"
 ],
 [
-"3bf87c711630",
+"1b58bf4c6470",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"I know. But everybody's going to hear me.",
+"But nobody here talks like that. Everybody's going to look at me.",
 "en"
 ],
 [
@@ -220,16 +220,6 @@
 "pt"
 ],
 [
-"0928f1b0cbd8",
-[
-"en-US-AnaNeural",
-"-4%",
-"-25Hz"
-],
-"He talked!",
-"en"
-],
-[
 "d9986519bfbc",
 [
 "en-US-AnaNeural",
@@ -240,13 +230,13 @@
 "en"
 ],
 [
-"eefa08c33500",
+"2d6b0634b47c",
 [
 "en-US-AnaNeural",
-"-6%",
-"+0Hz"
+"-4%",
+"-25Hz"
 ],
-"He knows my word!",
+"He talks like us! Like we talk at home!",
 "en"
 ],
 [
@@ -280,13 +270,13 @@
 "pt"
 ],
 [
-"803739c1db76",
+"2e7c3508303c",
 [
 "dora",
 "-6%",
 "+36Hz"
 ],
-"Oi!",
+"Oi! Eu sou o Beto!",
 "pt"
 ],
 [
@@ -320,13 +310,13 @@
 "en"
 ],
 [
-"363d832b2288",
+"42611979946b",
 [
 "en-US-AnaNeural",
 "+2%",
 "+32Hz"
 ],
-"Hi, new kid!",
+"Hi, Beto!",
 "en"
 ],
 [
@@ -390,13 +380,23 @@
 "en"
 ],
 [
-"44495b42a6cc",
+"02ce99aa4a68",
+[
+"en-US-AvaNeural",
+"-6%",
+"+8Hz"
+],
+"That's Beto's dad. He's new here, too.",
+"en"
+],
+[
+"46030cd6a8df",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"Look. That's his dad. He doesn't talk, either.",
+"Uh-oh. He's so quiet.",
 "en"
 ],
 [
@@ -430,23 +430,23 @@
 "pt"
 ],
 [
-"17048bb914f5",
+"e3a3b04209b0",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Now I know where he gets it.",
+"They're exactly the same.",
 "en"
 ],
 [
-"801da47e336e",
+"42cd224f42ac",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Tomorrow, find a kid who's all alone. And say it.",
+"Tomorrow, find a kid who's all alone. Any language works.",
 "en"
 ],
 [

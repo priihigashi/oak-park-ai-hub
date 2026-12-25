@@ -10,23 +10,23 @@
 "en"
 ],
 [
-"147647f8532d",
+"7f028ba7fa6c",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"This is the kitchen! What do you want?",
+"This is the kitchen!",
 "en"
 ],
 [
-"fc627596411f",
+"3799b2f7b1a3",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Bread, please!",
+"Bread, please! Hurry, while it's warm!",
 "en"
 ],
 [
@@ -200,6 +200,16 @@
 "en"
 ],
 [
+"c0032e24cfb6",
+[
+"en-US-AnaNeural",
+"-4%",
+"-25Hz"
+],
+"Mom has two!",
+"en"
+],
+[
 "8daaa23902fb",
 [
 "en-US-AvaNeural",
@@ -210,14 +220,34 @@
 "en"
 ],
 [
-"15f83ddbc181",
+"8b567acf9dcb",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Wait. It's not you. It's the cat!",
+"It's the cat! I say...",
 "en"
+],
+[
+"267e7381eb8e",
+[
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"And you hear...",
+"en"
+],
+[
+"c29b4d964df0",
+[
+"dora",
+"-8%",
+"+48Hz"
+],
+"Mão!",
+"pt"
 ],
 [
 "02297207bb07",
@@ -250,13 +280,13 @@
 "pt"
 ],
 [
-"a8941cc64c19",
+"45697d3b7e95",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"Bread!",
+"Bread! Oops. Shhh.",
 "en"
 ],
 [
@@ -268,16 +298,6 @@
 ],
 "Pão!",
 "pt"
-],
-[
-"adb6ee6a3344",
-[
-"en-US-AnaNeural",
-"-4%",
-"-25Hz"
-],
-"You want bread!",
-"en"
 ],
 [
 "0004595ec2a4",
@@ -320,21 +340,21 @@
 "pt"
 ],
 [
-"461b3d5d2b32",
-[
-"en-US-AnaNeural",
-"-4%",
-"-25Hz"
-],
-"That rhymes!",
-"en"
-],
-[
 "6978a7e325a3",
 [
 "dora",
 "-8%",
 "+22Hz"
+],
+"Pão na mão!",
+"pt"
+],
+[
+"d41fe32e0d5b",
+[
+"dora",
+"-10%",
+"+0Hz"
 ],
 "Pão na mão!",
 "pt"
@@ -348,16 +368,6 @@
 ],
 "Now you! Show me your hand.",
 "en"
-],
-[
-"c29b4d964df0",
-[
-"dora",
-"-8%",
-"+48Hz"
-],
-"Mão!",
-"pt"
 ],
 [
 "215a524ec87e",

@@ -30,13 +30,13 @@
 "en"
 ],
 [
-"a4f11b50affd",
+"56c046d906d4",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"It's for Grandma. She lives far, far away.",
+"It's for Grandma. She lives far, far away. And I miss her hugs.",
 "en"
 ],
 [
@@ -60,13 +60,13 @@
 "en"
 ],
 [
-"324bf6b1c255",
+"21d860c66255",
 [
 "en-US-AvaNeural",
 "-8%",
 "+0Hz"
 ],
-"First, you need a good box. A box.",
+"Maybe it needs a bigger box!",
 "en"
 ],
 [
@@ -220,23 +220,23 @@
 "pt"
 ],
 [
-"38417c0959ec",
+"627857368be5",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Shhh! He knows that word!",
+"Shhh! You'll wake him up!",
 "en"
 ],
 [
-"6aaef15db8d6",
+"c468a1716992",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Let's call him! Say it with me. Box!",
+"Wait. He loves that word! Say it with me. Box!",
 "en"
 ],
 [
@@ -260,33 +260,33 @@
 "en"
 ],
 [
-"9408bddaa25a",
+"6a75d6d4f30e",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"Let's write hug on it!",
+"I'll write hug on it!",
 "en"
 ],
 [
-"1961a603db07",
+"654dea414add",
 [
 "en-US-AvaNeural",
 "-8%",
 "+0Hz"
 ],
-"Grandma only reads Portuguese.",
+"Grandma speaks Portuguese. Let's write it her way!",
 "en"
 ],
 [
-"846c12959608",
+"d0284bba5796",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Then we write...",
+"I know!",
 "en"
 ],
 [
@@ -300,13 +300,23 @@
 "pt"
 ],
 [
-"a4995d1c665c",
+"733bbf263035",
+[
+"dora",
+"-14%",
+"-14Hz"
+],
+"Um abraço!",
+"pt"
+],
+[
+"8016f492258c",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"One day. Two days. Three days. Did she get it?",
+"One week. Two weeks. Do you think she felt it?",
 "en"
 ],
 [
@@ -388,16 +398,6 @@
 ],
 "That's exactly how she hugs.",
 "en"
-],
-[
-"b84d46a4170e",
-[
-"dora",
-"-10%",
-"+0Hz"
-],
-"Um abraço!",
-"pt"
 ],
 [
 "1ac55fd0e4fb",
