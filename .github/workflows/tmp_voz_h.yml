@@ -1,0 +1,22 @@
+name: tmp-voz-h
+on:
+  push:
+    branches: [tmp/canal-dark-h]
+    paths: ['tmp_dark_h/pedidos/**', 'tmp_dark_h/*.py']
+permissions: {contents: write}
+concurrency: {group: tmp-voz-h, cancel-in-progress: false}
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: tmp/canal-dark-h, fetch-depth: 1}
+      - run: |
+          (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg) >/dev/null 2>&1 &
+          pip install -q edge-tts==7.3.1 kokoro-onnx faster-whisper numpy
+          wait; ffmpeg -version | head -1
+      - run: python3 tmp_dark_h/grava.py
+      - run: |
+          git config user.name tmp-bot; git config user.email tmp-bot@users.noreply.github.com
+          git add tmp_dark_h/out; git commit -q -m "voz gravada" || exit 0; git pull -q --rebase origin tmp/canal-dark-h; git push -q
