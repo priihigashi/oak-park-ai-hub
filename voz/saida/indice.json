@@ -4899,5 +4899,718 @@
 ]
 ],
 "ouvido": "Boa noite, mala."
+},
+"e6499f528de9": {
+"voz": [
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"texto": "We need the sun to come back.",
+"lingua": "en",
+"palavras": [
+[
+0.103208,
+0.199458,
+"We"
+],
+[
+0.315958,
+0.27925,
+"need"
+],
+[
+0.6085,
+0.106375,
+"the"
+],
+[
+0.728208,
+0.385625,
+"sun"
+],
+[
+1.127125,
+0.132958,
+"to"
+],
+[
+1.273416,
+0.305833,
+"come"
+],
+[
+1.592541,
+0.452125,
+"back"
+]
+],
+"ouvido": "We need the sun to come back."
+},
+"085d8273fa64": {
+"voz": [
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"texto": "Gifts first. A cup for Grandma.",
+"lingua": "en",
+"palavras": [
+[
+0.103208,
+0.478708,
+"Gifts"
+],
+[
+0.595208,
+0.625,
+"first"
+],
+[
+2.140958,
+0.119666,
+"A"
+],
+[
+2.273916,
+0.319166,
+"cup"
+],
+[
+2.606375,
+0.21275,
+"for"
+],
+[
+2.832458,
+0.598416,
+"Grandma"
+]
+],
+"ouvido": "Gifts first. A cup for grandma."
+},
+"73e5ba5b82dd": {
+"voz": [
+"en-US-AnaNeural",
+"-4%",
+"-45Hz"
+],
+"texto": "Cats hate the rain, right?",
+"lingua": "en",
+"palavras": [
+[
+0.102083,
+0.377625,
+"Cats"
+],
+[
+0.492708,
+0.3125,
+"hate"
+],
+[
+0.81825,
+0.117208,
+"the"
+],
+[
+0.948458,
+0.377625,
+"rain"
+],
+[
+1.6125,
+0.364583,
+"right"
+]
+],
+"ouvido": "Cats hate the rain, right?"
+},
+"336255254f83": {
+"voz": [
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"texto": "Let's call my backpack! Say it with me!",
+"lingua": "en",
+"palavras": [
+[
+0.103208,
+0.34575,
+"Let's"
+],
+[
+0.46225,
+0.292541,
+"call"
+],
+[
+0.768083,
+0.172875,
+"my"
+],
+[
+0.95425,
+0.797875,
+"backpack"
+],
+[
+2.672875,
+0.372333,
+"Say"
+],
+[
+3.0585,
+0.159583,
+"it"
+],
+[
+3.231375,
+0.252666,
+"with"
+],
+[
+3.497333,
+0.34575,
+"me"
+]
+],
+"ouvido": "Let's call my backpack. Say it with me."
+},
+"0fe717b8ab1a": {
+"voz": [
+"en-US-AnaNeural",
+"-4%",
+"-45Hz"
+],
+"texto": "It came from Brazil. In Portuguese, backpack is...",
+"lingua": "en",
+"palavras": [
+[
+0.102083,
+0.195333,
+"It"
+],
+[
+0.310416,
+0.338541,
+"came"
+],
+[
+0.662,
+0.273458,
+"from"
+],
+[
+0.948458,
+0.612,
+"Brazil"
+],
+[
+2.460958,
+0.208333,
+"In"
+],
+[
+2.682291,
+0.846375,
+"Portuguese"
+],
+[
+3.802083,
+0.638041,
+"backpack"
+],
+[
+4.453125,
+0.429708,
+"is"
+]
+],
+"ouvido": "It came from Brazil. In Portuguese, backpack is..."
+},
+"7ce60b181fab": {
+"voz": [
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"texto": "Look! Our suitcase!",
+"lingua": "en",
+"palavras": [
+[
+0.103208,
+0.452125,
+"Look"
+],
+[
+1.46275,
+0.239375,
+"Our"
+],
+[
+1.715416,
+0.864375,
+"suitcase"
+]
+],
+"ouvido": "Look, our suitcase."
+},
+"9411e1b91698": {
+"voz": [
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"texto": "You fit, too!",
+"lingua": "en",
+"palavras": [
+[
+0.103208,
+0.252666,
+"You"
+],
+[
+0.369166,
+0.372333,
+"fit"
+],
+[
+0.914375,
+0.41225,
+"too"
+]
+],
+"ouvido": "You fit too!"
+},
+"c5f249226567": {
+"voz": [
+"en-US-AnaNeural",
+"-4%",
+"-45Hz"
+],
+"texto": "The cat has a gift, too. One old sock.",
+"lingua": "en",
+"palavras": [
+[
+0.102083,
+0.169291,
+"The"
+],
+[
+0.284375,
+0.351583,
+"cat"
+],
+[
+0.648958,
+0.273458,
+"has"
+],
+[
+0.935416,
+0.078125,
+"a"
+],
+[
+1.026583,
+0.46875,
+"gift"
+],
+[
+1.703666,
+0.390625,
+"too"
+],
+[
+2.994791,
+0.338541,
+"One"
+],
+[
+3.346375,
+0.2995,
+"old"
+],
+[
+3.658875,
+0.494791,
+"sock"
+]
+],
+"ouvido": "The cat has a gift, too. One old sock."
+},
+"4f53cf44a87a": {
+"voz": [
+"en-US-AvaNeural",
+"-16%",
+"-22Hz"
+],
+"texto": "But... where are your clothes?",
+"lingua": "en",
+"palavras": [
+[
+0.1,
+0.476208,
+"But"
+],
+[
+1.06725,
+0.267875,
+"where"
+],
+[
+1.35,
+0.104166,
+"are"
+],
+[
+1.469041,
+0.119041,
+"your"
+],
+[
+1.602958,
+0.729166,
+"clothes"
+]
+],
+"ouvido": "But where are your clothes?"
+},
+"8ed6836577e8": {
+"voz": [
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"texto": "Out you go! Cats need air and room to play. A backpack is for books!",
+"lingua": "en",
+"palavras": [
+[
+0.103208,
+0.265958,
+"Out"
+],
+[
+0.382458,
+0.159583,
+"you"
+],
+[
+0.555333,
+0.398916,
+"go"
+],
+[
+1.875,
+0.41225,
+"Cats"
+],
+[
+2.300541,
+0.319166,
+"need"
+],
+[
+2.632958,
+0.359041,
+"air"
+],
+[
+3.005333,
+0.226083,
+"and"
+],
+[
+3.244666,
+0.34575,
+"room"
+],
+[
+3.603708,
+0.132958,
+"to"
+],
+[
+3.75,
+0.452125,
+"play"
+],
+[
+5.119666,
+0.132958,
+"A"
+],
+[
+5.265958,
+0.704791,
+"backpack"
+],
+[
+5.984041,
+0.199458,
+"is"
+],
+[
+6.196791,
+0.199458,
+"for"
+],
+[
+6.409583,
+0.585125,
+"books"
+]
+],
+"ouvido": "Out you go. Cats need air and room to play. A backpack is for books."
+},
+"558ecf29709d": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Sol!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.328,
+"Sol!"
+]
+],
+"ouvido": "Sol."
+},
+"5ad4f259d2bb": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Chuva.",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.516,
+"Chuva."
+]
+],
+"ouvido": "Chuva!"
+},
+"a27a503171b2": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Chuva!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.465,
+"Chuva!"
+]
+],
+"ouvido": "Chuva!"
+},
+"6c6662078f80": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "sol.",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.357,
+"sol."
+]
+],
+"ouvido": "Sol."
+},
+"5b55e6a5c0c2": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Mochila!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.766,
+"Mochila!"
+]
+],
+"ouvido": "Mochila"
+},
+"b9572e86478a": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Pesada!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.606,
+"Pesada!"
+]
+],
+"ouvido": "pesada"
+},
+"e63384efc223": {
+"voz": [
+"dora",
+"-8%",
+"+22Hz"
+],
+"texto": "mochila!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.74,
+"mochila!"
+]
+],
+"ouvido": "Mochila"
+},
+"39605ca446e8": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Mochila?",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.723,
+"Mochila?"
+]
+],
+"ouvido": "Mochila"
+},
+"bb443c2cba0d": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Pesada?",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.591,
+"Pesada?"
+]
+],
+"ouvido": "pesada"
+},
+"df798ada4164": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Não cabe!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.134,
+"Não"
+],
+[
+0.419,
+0.522,
+"cabe!"
+]
+],
+"ouvido": "Mas não cabe!"
+},
+"6a489989a75c": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Cabe?",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.37,
+"Cabe?"
+]
+],
+"ouvido": "Cabe!"
+},
+"f3c7ea06046a": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Tchau, mala!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.227,
+"Tchau,"
+],
+[
+0.506,
+0.432,
+"mala!"
+]
+],
+"ouvido": "Tchau, Mala."
+},
+"2759a50d553f": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Mala!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.353,
+"Mala!"
+]
+],
+"ouvido": "Malé."
+},
+"9d3e75f3d15f": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "Cabe!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.361,
+"Cabe!"
+]
+],
+"ouvido": "Cabe!"
 }
 }
