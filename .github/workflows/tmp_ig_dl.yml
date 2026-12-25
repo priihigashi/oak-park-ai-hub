@@ -1,0 +1,50 @@
+name: tmp-ig-dl
+on:
+  push:
+    branches: ['tmp/gerente-reels-20261225']
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U yt-dlp faster-whisper
+      - name: ouvir
+        run: |
+          mkdir -p ig_out
+          python3 - <<'PY'
+          import os, glob, json, subprocess, numpy as np
+          from faster_whisper import WhisperModel
+          urls = {"r1":"https://www.instagram.com/reel/DdYCkygSBgO/","r2":"https://www.instagram.com/reel/DcU_8S3s5rf/"}
+          model = WhisperModel("small", compute_type="int8")
+          for tag,u in urls.items():
+              p = subprocess.run(["yt-dlp","--write-info-json","-o",f"ig_out/{tag}.%(ext)s",u],capture_output=True,text=True)
+              vids=[f for f in glob.glob(f"ig_out/{tag}.*") if not f.endswith(".json")]
+              if not vids:
+                  open(f"ig_out/{tag}_erro.txt","w").write((p.stderr or p.stdout)[-1500:]); continue
+              vid=vids[0]
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-ac","1","-ar","16000","-f","s16le","ig_out/a.raw"],check=True)
+              audio=np.fromfile("ig_out/a.raw",np.int16).astype(np.float32)/32768.0; os.remove("ig_out/a.raw")
+              segs,info=model.transcribe(audio,word_timestamps=False)
+              with open(f"ig_out/{tag}_tx.txt","w") as o:
+                  for s in segs: o.write(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n")
+              m=json.load(open(f"ig_out/{tag}.info.json"))
+              cuts=subprocess.run(["ffmpeg","-i",vid,"-vf","select='gt(scene,0.3)',showinfo","-f","null","-"],capture_output=True,text=True).stderr.count("pts_time")
+              with open(f"ig_out/{tag}_meta.txt","w") as o:
+                  o.write(f"link: {u}\nautor: {m.get('uploader')} / {m.get('channel')}\ndata_postagem: {m.get('upload_date')}\nduracao: {m.get('duration')}\ntamanho: {m.get('width')}x{m.get('height')}\nidioma: {info.language}\ncurtidas: {m.get('like_count')}\nviews: {m.get('view_count')}\ncomentarios: {m.get('comment_count')}\ncortes_detectados: {cuts}\nlegenda: {m.get('description')}\n")
+              os.remove(f"ig_out/{tag}.info.json"); os.remove(vid)
+          PY
+      - name: gravar
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add ig_out
+          git commit -m "transcricao"
+          git pull --rebase || true
+          git push
