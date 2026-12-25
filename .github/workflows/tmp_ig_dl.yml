@@ -20,4 +20,4 @@ jobs:
           git config user.name github-actions
           git config user.email actions@github.com
           git add lote_out && git commit -q -m "lote" || true
-          git push
+          git push || (git fetch -q --depth 5 origin $GITHUB_REF_NAME && git rebase -q origin/$GITHUB_REF_NAME && git push)
