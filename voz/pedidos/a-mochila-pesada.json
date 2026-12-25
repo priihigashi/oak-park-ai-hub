@@ -113,7 +113,7 @@
 "-6%",
 "+0Hz"
 ],
-"No time! Take things out!",
+"Not now! It's too heavy! Take things out!",
 "en"
 ],
 [
@@ -185,7 +185,7 @@
 "-6%",
 "+0Hz"
 ],
-"Hello, backpack?",
+"Hello? Who's in there?",
 "en"
 ],
 [
@@ -196,6 +196,15 @@
 ],
 "It came from Brazil. Try Portuguese!",
 "en"
+],
+[
+[
+"dora",
+"-8%",
+"+22Hz"
+],
+"Mochila!",
+"pt"
 ],
 [
 [
@@ -239,7 +248,7 @@
 "-6%",
 "+0Hz"
 ],
-"Call it with me!",
+"What's inside my backpack? Say it with me!",
 "en"
 ],
 [
@@ -266,7 +275,7 @@
 "-6%",
 "+0Hz"
 ],
-"That's not my backpack. That's our cat!",
+"A talking backpack? No! That's our cat!",
 "en"
 ],
 [
@@ -446,34 +455,16 @@
 "-10%",
 "+48Hz"
 ],
-"Mochila.",
+"Mochila!",
 "pt"
 ],
 [
 [
 "en-US-AnaNeural",
-"-18%",
-"+30Hz"
-],
-"Meow.",
-"en"
-],
-[
-[
-"en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Perfect.",
-"en"
-],
-[
-[
-"en-US-AnaNeural",
-"-6%",
-"+0Hz"
-],
-"Is it heavy?",
+"Uh-oh. Heavy!",
 "en"
 ],
 [
@@ -482,7 +473,7 @@
 "-10%",
 "+48Hz"
 ],
-"Pesada?",
+"Pesada!",
 "pt"
 ],
 [
@@ -491,17 +482,8 @@
 "-6%",
 "+0Hz"
 ],
-"Nope. Good night...",
+"Good job, class.",
 "en"
-],
-[
-[
-"dora",
-"-10%",
-"+48Hz"
-],
-"mochila.",
-"pt"
 ],
 [
 [

@@ -167,7 +167,7 @@
 "-6%",
 "+0Hz"
 ],
-"When it pops open, shout with me!",
+"If it pops, we yell! Try it with me!",
 "en"
 ],
 [
@@ -230,7 +230,7 @@
 "-8%",
 "+0Hz"
 ],
-"Bedtime in five minutes! Is the suitcase ready?",
+"Bedtime in five minutes! Where's our suitcase?",
 "en"
 ],
 [
@@ -267,6 +267,15 @@
 "+0Hz"
 ],
 "Grandma can't hug a T-shirt. Out!",
+"en"
+],
+[
+[
+"en-US-AvaNeural",
+"-8%",
+"+0Hz"
+],
+"Suitcases are for things. Not for kids. Not for cats!",
 "en"
 ],
 [
@@ -401,7 +410,7 @@
 "-6%",
 "+0Hz"
 ],
-"Open the suitcase!",
+"Look, our suitcase!",
 "en"
 ],
 [
@@ -446,7 +455,7 @@
 "-16%",
 "-22Hz"
 ],
-"Good thing I have a suitcase, too.",
+"No clothes? No problem! I have a suitcase, too.",
 "en"
 ],
 [
