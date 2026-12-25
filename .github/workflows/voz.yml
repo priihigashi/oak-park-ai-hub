@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg librubberband2 >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q edge-tts==7.3.1 kokoro-onnx faster-whisper numpy
           python3 voz/grava.py
       - if: always()

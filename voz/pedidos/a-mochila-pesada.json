@@ -5,7 +5,7 @@
 "-6%",
 "+0Hz"
 ],
-"First day of school! Hair, good. Shoes, good. Backpack... It won't move!",
+"First day of school! Shoes on! Backpack on! Backpack... won't move!",
 "en"
 ],
 [
@@ -23,7 +23,7 @@
 "-6%",
 "+0Hz"
 ],
-"No! It's just my backpack.",
+"No! It's just my backpack from Grandma, in Brazil.",
 "en"
 ],
 [
@@ -49,6 +49,24 @@
 "dora",
 "-8%",
 "+22Hz"
+],
+"Pesada!",
+"pt"
+],
+[
+[
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"So, so heavy!",
+"en"
+],
+[
+[
+"dora",
+"-10%",
+"+48Hz"
 ],
 "Pesada!",
 "pt"
@@ -95,7 +113,7 @@
 "-6%",
 "+0Hz"
 ],
-"No time! Books out!",
+"No time! Take things out!",
 "en"
 ],
 [
@@ -104,25 +122,7 @@
 "-6%",
 "+0Hz"
 ],
-"And now? Still heavy!",
-"en"
-],
-[
-[
-"dora",
-"-10%",
-"+48Hz"
-],
-"Pesada!",
-"pt"
-],
-[
-[
-"en-US-AnaNeural",
-"-4%",
-"-45Hz"
-],
-"Jacket out! Pencils out! Say it with me!",
+"Books out! How about now?",
 "en"
 ],
 [
@@ -130,6 +130,24 @@
 "dora",
 "-8%",
 "+22Hz"
+],
+"Pesada!",
+"pt"
+],
+[
+[
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"Jacket out! Still heavy! Say it with me!",
+"en"
+],
+[
+[
+"dora",
+"-10%",
+"+48Hz"
 ],
 "Pesada!",
 "pt"
@@ -176,7 +194,7 @@
 "-4%",
 "-45Hz"
 ],
-"Grandma sent it from Brazil. Try Portuguese.",
+"It came from Brazil. Try Portuguese!",
 "en"
 ],
 [
@@ -254,10 +272,10 @@
 [
 [
 "en-US-AnaNeural",
-"-6%",
-"+0Hz"
+"-4%",
+"-45Hz"
 ],
-"Wait. He packed a pencil. He wants to go to school.",
+"Wait. He packed a pencil.",
 "en"
 ],
 [
@@ -266,7 +284,7 @@
 "-6%",
 "+0Hz"
 ],
-"Cats can't go to school. But I can bring school home. Deal?",
+"He wants to go to school.",
 "en"
 ],
 [
@@ -275,7 +293,34 @@
 "-6%",
 "+0Hz"
 ],
-"Out you go! Is it heavy?",
+"Cats can't go to school. But after school, I'll be your teacher. Deal?",
+"en"
+],
+[
+[
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"Out you go! A backpack is for books, not for cats.",
+"en"
+],
+[
+[
+"dora",
+"-10%",
+"+48Hz"
+],
+"Mochila!",
+"pt"
+],
+[
+[
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"Is my backpack heavy now?",
 "en"
 ],
 [
@@ -383,7 +428,7 @@
 "-8%",
 "+0Hz"
 ],
-"I've got him. Go, go, go!",
+"I've got him! And here's a new banana. Walk, don't run!",
 "en"
 ],
 [
@@ -392,7 +437,7 @@
 "-6%",
 "+0Hz"
 ],
-"Sit down, class! Today's word...",
+"Sit down, class! Today's word... backpack.",
 "en"
 ],
 [
@@ -457,33 +502,6 @@
 ],
 "mochila.",
 "pt"
-],
-[
-[
-"en-US-AvaNeural",
-"-8%",
-"+0Hz"
-],
-"Tomorrow, pick up your bag. Is it heavy?",
-"en"
-],
-[
-[
-"dora",
-"-10%",
-"+0Hz"
-],
-"Pesada?",
-"pt"
-],
-[
-[
-"en-US-AvaNeural",
-"-8%",
-"+0Hz"
-],
-"Look inside. It might say...",
-"en"
 ],
 [
 [

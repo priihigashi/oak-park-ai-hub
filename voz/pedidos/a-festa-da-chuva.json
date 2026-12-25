@@ -14,16 +14,7 @@
 "-4%",
 "-45Hz"
 ],
-"Uh-oh. Something is coming.",
-"en"
-],
-[
-[
-"en-US-AnaNeural",
-"-4%",
-"-45Hz"
-],
-"Rain!",
+"Rain! Mommy calls it...",
 "en"
 ],
 [
@@ -32,7 +23,7 @@
 "-8%",
 "+22Hz"
 ],
-"Chuva!",
+"chuva!",
 "pt"
 ],
 [
@@ -77,17 +68,8 @@
 "-6%",
 "+0Hz"
 ],
-"We need the sun back. The sun!",
+"We need the sun back.",
 "en"
-],
-[
-[
-"dora",
-"-10%",
-"+48Hz"
-],
-"O sol!",
-"pt"
 ],
 [
 [
@@ -104,8 +86,17 @@
 "-8%",
 "+0Hz"
 ],
-"When I was little, in Brazil, we called the sun in Portuguese.",
+"Maybe the sun speaks Portuguese. Try...",
 "en"
+],
+[
+[
+"dora",
+"-10%",
+"+0Hz"
+],
+"sol!",
+"pt"
 ],
 [
 [
@@ -113,7 +104,7 @@
 "-6%",
 "+0Hz"
 ],
-"In Portuguese? Okay...",
+"Okay... Sun!",
 "en"
 ],
 [
@@ -140,7 +131,7 @@
 "-6%",
 "+0Hz"
 ],
-"It needs more voices. Say it with me!",
+"One more time! Say it with me!",
 "en"
 ],
 [
@@ -167,7 +158,7 @@
 "-4%",
 "-45Hz"
 ],
-"It's coming! It's coming!",
+"Here it comes!",
 "en"
 ],
 [
@@ -194,7 +185,7 @@
 "-6%",
 "+0Hz"
 ],
-"Fine. We'll make our own sun.",
+"Fine. One yellow napkin... one sun!",
 "en"
 ],
 [
@@ -203,7 +194,7 @@
 "-10%",
 "+48Hz"
 ],
-"Um sol!",
+"Sol!",
 "pt"
 ],
 [
@@ -244,6 +235,15 @@
 ],
 [
 [
+"en-US-AvaNeural",
+"-8%",
+"+0Hz"
+],
+"No thunder? Good. Boots first!",
+"en"
+],
+[
+[
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
@@ -253,18 +253,9 @@
 ],
 [
 [
-"en-US-AvaNeural",
-"-8%",
-"+0Hz"
-],
-"Wait! Boots first!",
-"en"
-],
-[
-[
 "en-US-AnaNeural",
-"-6%",
-"+0Hz"
+"-4%",
+"-45Hz"
 ],
 "It's a rain party!",
 "en"
@@ -311,7 +302,7 @@
 "-6%",
 "+0Hz"
 ],
-"Someone is missing from our party. Who?",
+"Okay, sun.",
 "en"
 ],
 [
@@ -320,17 +311,26 @@
 "-10%",
 "+48Hz"
 ],
-"Sol?",
+"Sol!",
 "pt"
 ],
 [
 [
-"dora",
-"-8%",
-"+22Hz"
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
 ],
-"Chuva?",
-"pt"
+"You can dance, too.",
+"en"
+],
+[
+[
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"But someone is missing from our party. Who?",
+"en"
 ],
 [
 [
@@ -383,7 +383,7 @@
 "-6%",
 "+0Hz"
 ],
-"Best picnic ever.",
+"But we saved the watermelon!",
 "en"
 ],
 [
@@ -428,7 +428,7 @@
 "-8%",
 "+0Hz"
 ],
-"Tomorrow, look out your window. Who came to play?",
+"Tomorrow, look out your window. Who came to play? The sun?",
 "en"
 ],
 [
@@ -446,7 +446,7 @@
 "-8%",
 "+0Hz"
 ],
-"Or rain?",
+"Or the rain?",
 "en"
 ],
 [

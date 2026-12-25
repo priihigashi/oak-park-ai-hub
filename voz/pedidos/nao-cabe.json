@@ -32,7 +32,7 @@
 "-8%",
 "+0Hz"
 ],
-"Remember, one suitcase for everybody.",
+"One suitcase for all of us! One...",
 "en"
 ],
 [
@@ -41,7 +41,7 @@
 "-10%",
 "+0Hz"
 ],
-"Uma mala!",
+"mala!",
 "pt"
 ],
 [
@@ -77,7 +77,7 @@
 "-6%",
 "+0Hz"
 ],
-"A book for Grandma.",
+"A book.",
 "en"
 ],
 [
@@ -104,7 +104,7 @@
 "-6%",
 "+0Hz"
 ],
-"And a flamingo for Grandma!",
+"And... a flamingo!",
 "en"
 ],
 [
@@ -154,12 +154,12 @@
 ],
 [
 [
-"dora",
-"-10%",
-"+48Hz"
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
 ],
-"Não cabe!",
-"pt"
+"Nope!",
+"en"
 ],
 [
 [
@@ -167,7 +167,7 @@
 "-6%",
 "+0Hz"
 ],
-"When it pops out, shout with me!",
+"When it pops open, shout with me!",
 "en"
 ],
 [
@@ -208,6 +208,24 @@
 ],
 [
 [
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"It doesn't fit!",
+"en"
+],
+[
+[
+"dora",
+"-10%",
+"+48Hz"
+],
+"Não cabe!",
+"pt"
+],
+[
+[
 "en-US-AvaNeural",
 "-8%",
 "+0Hz"
@@ -221,7 +239,7 @@
 "-10%",
 "+0Hz"
 ],
-"A mala?",
+"Mala?",
 "pt"
 ],
 [
@@ -248,7 +266,7 @@
 "-6%",
 "+0Hz"
 ],
-"Grandma can't hug a sweater. Out!",
+"Grandma can't hug a T-shirt. Out!",
 "en"
 ],
 [
@@ -257,7 +275,7 @@
 "-6%",
 "+0Hz"
 ],
-"The flamingo, the ball, the sock. Does it fit?",
+"Now the flamingo can lie down. Does it fit?",
 "en"
 ],
 [
@@ -289,18 +307,36 @@
 ],
 [
 [
-"en-US-AnaNeural",
-"-4%",
-"-45Hz"
+"en-US-AvaNeural",
+"-8%",
+"+0Hz"
 ],
-"Bye, suitcase!",
+"Just in time!",
+"en"
+],
+[
+[
+"en-US-AvaNeural",
+"-8%",
+"+0Hz"
+],
+"You packed your clothes, right?",
+"en"
+],
+[
+[
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"Um... Bye, suitcase!",
 "en"
 ],
 [
 [
 "dora",
-"-8%",
-"+22Hz"
+"-10%",
+"+48Hz"
 ],
 "Tchau, mala!",
 "pt"
@@ -320,7 +356,7 @@
 "-4%",
 "-45Hz"
 ],
-"Ours has a sock. Which one?",
+"Find the sock! Where's our suitcase?",
 "en"
 ],
 [
@@ -329,7 +365,7 @@
 "-8%",
 "+22Hz"
 ],
-"A mala?",
+"Mala?",
 "pt"
 ],
 [
@@ -347,7 +383,7 @@
 "-10%",
 "+48Hz"
 ],
-"A mala!",
+"Mala!",
 "pt"
 ],
 [
@@ -365,7 +401,7 @@
 "-6%",
 "+0Hz"
 ],
-"Open the suitcase, Grandma!",
+"Open the suitcase!",
 "en"
 ],
 [
@@ -374,7 +410,7 @@
 "-10%",
 "+48Hz"
 ],
-"A mala!",
+"Mala!",
 "pt"
 ],
 [
@@ -383,7 +419,7 @@
 "-16%",
 "-22Hz"
 ],
-"A cup! A book! A... flamingo!",
+"A cup! A book! Your best ball! And a... flamingo!",
 "en"
 ],
 [
@@ -419,7 +455,7 @@
 "-14%",
 "-18Hz"
 ],
-"Uma mala!",
+"Mala!",
 "pt"
 ],
 [
@@ -437,7 +473,7 @@
 "-4%",
 "-45Hz"
 ],
-"Is there room for me?",
+"Do I fit, too?",
 "en"
 ],
 [
@@ -448,6 +484,15 @@
 ],
 "Cabe?",
 "pt"
+],
+[
+[
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"You fit!",
+"en"
 ],
 [
 [
@@ -482,7 +527,7 @@
 "-4%",
 "-45Hz"
 ],
-"Grandma, is there room in your lap?",
+"Grandma, do we fit in your lap?",
 "en"
 ],
 [
@@ -491,7 +536,7 @@
 "-16%",
 "-22Hz"
 ],
-"Always.",
+"You always fit.",
 "en"
 ],
 [
@@ -509,25 +554,7 @@
 "-16%",
 "-22Hz"
 ],
-"Tomorrow, find a box and a toy. Then ask...",
-"en"
-],
-[
-[
-"dora",
-"-14%",
-"-18Hz"
-],
-"Cabe?",
-"pt"
-],
-[
-[
-"en-US-AvaNeural",
-"-16%",
-"-22Hz"
-],
-"Good night, suitcase.",
+"Good night, my babies. Good night, suitcase.",
 "en"
 ],
 [
