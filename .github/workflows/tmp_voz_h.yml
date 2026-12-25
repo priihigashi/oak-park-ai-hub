@@ -19,7 +19,6 @@ jobs:
           pip install -q edge-tts==7.3.1 "kokoro-onnx==0.6.1" faster-whisper numpy
           wait; ffmpeg -version | head -1
       - run: python3 tmp_dark_h/grava.py
-      - run: python3 tmp_dark_h/teste3.py
       - run: |
           git config user.name tmp-bot; git config user.email tmp-bot@users.noreply.github.com
           git add tmp_dark_h/out; git commit -q -m "voz gravada" || exit 0; git pull -q --rebase origin tmp/canal-dark-h; git push -q
