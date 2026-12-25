@@ -1,65 +1,23 @@
-name: tmp-ig-dl
+name: tmp-lote
 on:
   push:
     branches: ['tmp/**']
-    paths: ['.github/workflows/tmp_ig_dl.yml']
+    paths: ['tmp_dark/lista.txt']
 permissions:
   contents: write
 jobs:
   dl:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-    env:
-      URL: "https://www.instagram.com/reel/DetcYAashxY/"
-      LANG_TX: ""
-      TAG: "r1"
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: deps
-        run: |
+      - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q -U yt-dlp faster-whisper
-      - name: baixar e transcrever
-        run: |
-          mkdir -p ig_out
-          yt-dlp --write-info-json --write-comments -o "ig_out/$TAG.%(ext)s" "$URL" || yt-dlp --write-info-json -o "ig_out/$TAG.%(ext)s" "$URL"
-          python3 - <<'PY'
-          import os, glob, json, subprocess
-          from faster_whisper import WhisperModel
-          tag = os.environ["TAG"]; lang = os.environ.get("LANG_TX") or None
-          vid = [f for f in glob.glob(f"ig_out/{tag}.*") if not f.endswith(".json")][0]
-          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-ac","1","-ar","16000","-f","s16le","ig_out/a.raw"],check=True)
-          import numpy as np
-          audio = np.fromfile("ig_out/a.raw", np.int16).astype(np.float32) / 32768.0; os.remove("ig_out/a.raw")
-          M = WhisperModel("small", compute_type="int8")
-          for nome, kw in (("tx", dict(language=lang)), ("tx_multi", dict(language=lang, multilingual=True))):
-              segs, info = M.transcribe(audio, word_timestamps=True, **kw)
-              with open(f"ig_out/{tag}_{nome}.txt", "w") as o:
-                  o.write(f"idioma detectado: {info.language} ({info.language_probability:.2f})\n")
-                  for s in segs:
-                      o.write(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n")
-                      o.write("    " + " ".join(f"{w.word.strip()}@{w.start:.2f}" for w in (s.words or [])) + "\n")
-          m = json.load(open(f"ig_out/{tag}.info.json"))
-          keep = ["id","title","uploader","uploader_id","channel","channel_id","uploader_url","upload_date","timestamp","duration","view_count","like_count","comment_count","width","height","fps","description","webpage_url"]
-          d = {k: m.get(k) for k in keep}
-          d["comentarios"] = [{"texto": c.get("text"), "likes": c.get("like_count")} for c in (m.get("comments") or [])[:40]]
-          json.dump(d, open(f"ig_out/{tag}_meta.json","w"), ensure_ascii=False, indent=1)
-          os.makedirs(f"ig_out/{tag}_frames", exist_ok=True)
-          dur = float(m.get("duration") or 0) or len(audio)/16000
-          ts = [i*0.25 for i in range(16)] + [4 + i*0.5 for i in range(int((dur-4)/0.5))]
-          for t in ts[:200]:
-              subprocess.run(["ffmpeg","-loglevel","error","-ss",f"{t:.2f}","-i",vid,"-frames:v","1","-vf","scale=360:-1","-q:v","4",f"ig_out/{tag}_frames/{t:06.2f}.jpg"])
-          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-vf","scale='min(720,iw)':-2","-c:v","libx264","-crf","28","-preset","veryfast","-c:a","aac","-b:a","96k",f"ig_out/{tag}_video.mp4"])
-          subprocess.run(f"ffmpeg -hide_banner -i '{vid}' -vf \"select='gt(scene,0.25)',showinfo\" -f null - 2>&1 | grep -o 'pts_time:[0-9.]*' > ig_out/{tag}_cortes.txt", shell=True)
-          subprocess.run(f"ffmpeg -hide_banner -i '{vid}' -af silencedetect=noise=-35dB:d=0.4 -f null - 2>&1 | grep silence_ > ig_out/{tag}_silencios.txt", shell=True)
-          os.remove(f"ig_out/{tag}.info.json"); os.remove(vid)
-          PY
-      - name: gravar resultado na branch
-        if: always()
+          pip install -q -U "yt-dlp[default,curl-cffi]" faster-whisper pillow
+          python3 tmp_dark/lote.py
+      - if: always()
         run: |
           git config user.name github-actions
           git config user.email actions@github.com
-          git add ig_out
-          git commit -m "out $TAG" || true
-          git pull --rebase || true
+          git add lote_out && git commit -q -m "lote" || true
           git push
