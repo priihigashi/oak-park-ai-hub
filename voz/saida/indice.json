@@ -5612,5 +5612,27 @@
 ]
 ],
 "ouvido": "Cabe!"
+},
+"3ef8ef21a22d": {
+"voz": [
+"dora",
+"-14%",
+"+34Hz"
+],
+"texto": "A mala!",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.05,
+"A"
+],
+[
+0.309,
+0.485,
+"mala!"
+]
+],
+"ouvido": "Amala."
 }
 }
