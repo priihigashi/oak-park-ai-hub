@@ -1,0 +1,20 @@
+name: tmp-voz-dark-g
+on:
+  push:
+    branches: [tmp/dark-g-criancas]
+    paths: ['voz/pedidos/*.json', 'voz/grava.py']
+permissions: {contents: write}
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg librubberband2 >/dev/null
+          pip install -q edge-tts==7.3.1 kokoro-onnx faster-whisper numpy
+          python3 voz/grava.py
+      - if: always()
+        run: |
+          git config user.name tmp-bot; git config user.email tmp-bot@users.noreply.github.com
+          git add voz/saida; git commit -q -m "voz gravada" || true; git pull -q --rebase origin tmp/dark-g-criancas; git push -q
