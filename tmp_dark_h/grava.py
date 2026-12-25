@@ -17,7 +17,7 @@ async def ms(S, v, t):
         raise Exception('sem voz: ' + t[:60])
 async def todos(L): S = asyncio.Semaphore(5); return await asyncio.gather(*[ms(S, v, t) for _, v, t, _ in L])
 from faster_whisper import WhisperModel
-M = WhisperModel('small', device='cpu', compute_type='int8')
+M = WhisperModel('large-v3-turbo', device='cpu', compute_type='int8')
 def ouve(f, l):
     a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
     return ' '.join(s.text.strip() for s in M.transcribe(a, language=l, beam_size=1, condition_on_previous_text=False)[0])

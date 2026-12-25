@@ -20,13 +20,13 @@
 "en"
 ],
 [
-"3f8d461f830a",
+"5f7b39ad11dd",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"A hug.",
+"A hug!",
 "en"
 ],
 [
@@ -120,13 +120,13 @@
 "en"
 ],
 [
-"fb6a96e8f202",
+"0edb45267649",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Look! A hug.",
+"Look! A hug!",
 "en"
 ],
 [
@@ -150,10 +150,10 @@
 "en"
 ],
 [
-"2af04cae6eb0",
+"913aea92a971",
 [
 "dora",
-"-8%",
+"-10%",
 "+22Hz"
 ],
 "Um abraço!",
@@ -180,10 +180,10 @@
 "en"
 ],
 [
-"dacc86e262d4",
+"9c4cb3a52a75",
 [
 "dora",
-"-8%",
+"-10%",
 "+22Hz"
 ],
 "Abraço!",
@@ -210,33 +210,33 @@
 "en"
 ],
 [
-"e99b67585d2e",
+"c7c32bd80073",
 [
 "dora",
-"-8%",
+"-10%",
 "+22Hz"
 ],
 "Caixa.",
 "pt"
 ],
 [
-"627857368be5",
+"0054681d6db4",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Shhh! You'll wake him up!",
+"Shush! You'll wake him up!",
 "en"
 ],
 [
-"80e3519ab98e",
+"1241fafd415c",
 [
 "en-US-AnaNeural",
 "-6%",
 "+0Hz"
 ],
-"Wait. He loves that word! Say it like me.",
+"Wait! He likes that word! Say it like me.",
 "en"
 ],
 [
@@ -260,13 +260,13 @@
 "en"
 ],
 [
-"6a75d6d4f30e",
+"0d6c77c19bdb",
 [
 "en-US-AnaNeural",
 "-4%",
 "-25Hz"
 ],
-"I'll write hug on it!",
+"I'll write the word hug!",
 "en"
 ],
 [
@@ -360,10 +360,10 @@
 "en"
 ],
 [
-"4b38031bd064",
+"86b757ba7ea7",
 [
 "dora",
-"-8%",
+"-10%",
 "+22Hz"
 ],
 "Caixa!",
@@ -377,16 +377,6 @@
 "+0Hz"
 ],
 "It's from Grandma! What did she send us? Look!",
-"en"
-],
-[
-"5f7b39ad11dd",
-[
-"en-US-AnaNeural",
-"-6%",
-"+0Hz"
-],
-"A hug!",
 "en"
 ],
 [
