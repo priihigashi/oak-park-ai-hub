@@ -1,0 +1,618 @@
+[
+[
+"d0.mp3",
+"dora margem 0.1 +0Hz",
+"Mão!",
+"pt",
+"Mão."
+],
+[
+"d1.mp3",
+"dora margem 0.1 +22Hz",
+"Mão!",
+"pt",
+"Mão."
+],
+[
+"d2.mp3",
+"dora margem 0.1 +48Hz",
+"Mão!",
+"pt",
+"Não."
+],
+[
+"d3.mp3",
+"dora margem 0.2 +0Hz",
+"Mão!",
+"pt",
+"O irmão."
+],
+[
+"d4.mp3",
+"dora margem 0.2 +22Hz",
+"Mão!",
+"pt",
+"Boa mão."
+],
+[
+"d5.mp3",
+"dora margem 0.2 +48Hz",
+"Mão!",
+"pt",
+"O que não?"
+],
+[
+"d6.mp3",
+"dora margem 0.3 +0Hz",
+"Mão!",
+"pt",
+"Boa mão."
+],
+[
+"d7.mp3",
+"dora margem 0.3 +22Hz",
+"Mão!",
+"pt",
+"Boa mão."
+],
+[
+"d8.mp3",
+"dora margem 0.3 +48Hz",
+"Mão!",
+"pt",
+"ou a mão."
+],
+[
+"d9.mp3",
+"dora margem 0.1 +0Hz",
+"Mão.",
+"pt",
+"Mão."
+],
+[
+"d10.mp3",
+"dora margem 0.1 +22Hz",
+"Mão.",
+"pt",
+"Mão."
+],
+[
+"d11.mp3",
+"dora margem 0.1 +48Hz",
+"Mão.",
+"pt",
+"Não."
+],
+[
+"d12.mp3",
+"dora margem 0.2 +0Hz",
+"Mão.",
+"pt",
+"Ou a mão."
+],
+[
+"d13.mp3",
+"dora margem 0.2 +22Hz",
+"Mão.",
+"pt",
+"Ou a mão."
+],
+[
+"d14.mp3",
+"dora margem 0.2 +48Hz",
+"Mão.",
+"pt",
+"Boa mão."
+],
+[
+"d15.mp3",
+"dora margem 0.3 +0Hz",
+"Mão.",
+"pt",
+"Boa mão."
+],
+[
+"d16.mp3",
+"dora margem 0.3 +22Hz",
+"Mão.",
+"pt",
+"Boa mão!"
+],
+[
+"d17.mp3",
+"dora margem 0.3 +48Hz",
+"Mão.",
+"pt",
+"Boa mão!"
+],
+[
+"d18.mp3",
+"dora margem 0.1 +0Hz",
+"A mão!",
+"pt",
+"A mão."
+],
+[
+"d19.mp3",
+"dora margem 0.1 +22Hz",
+"A mão!",
+"pt",
+"A mão."
+],
+[
+"d20.mp3",
+"dora margem 0.1 +48Hz",
+"A mão!",
+"pt",
+"A mão."
+],
+[
+"d21.mp3",
+"dora margem 0.2 +0Hz",
+"A mão!",
+"pt",
+"A mão."
+],
+[
+"d22.mp3",
+"dora margem 0.2 +22Hz",
+"A mão!",
+"pt",
+"A mão."
+],
+[
+"d23.mp3",
+"dora margem 0.2 +48Hz",
+"A mão!",
+"pt",
+"A mão."
+],
+[
+"d24.mp3",
+"dora margem 0.3 +0Hz",
+"A mão!",
+"pt",
+"A mão."
+],
+[
+"d25.mp3",
+"dora margem 0.3 +22Hz",
+"A mão!",
+"pt",
+"A mão."
+],
+[
+"d26.mp3",
+"dora margem 0.3 +48Hz",
+"A mão!",
+"pt",
+"A mão."
+],
+[
+"e0.mp3",
+"pt-BR-FranciscaNeural -10% +0Hz",
+"Mão!",
+"pt",
+"Mão"
+],
+[
+"e1.mp3",
+"pt-BR-FranciscaNeural -8% +22Hz",
+"Mão!",
+"pt",
+"Não."
+],
+[
+"e2.mp3",
+"pt-BR-FranciscaNeural -8% +48Hz",
+"Mão!",
+"pt",
+"Não."
+],
+[
+"e3.mp3",
+"pt-BR-FranciscaNeural -10% +0Hz",
+"Mão? Ou pão?",
+"pt",
+"Mão ou pão."
+],
+[
+"e4.mp3",
+"pt-BR-FranciscaNeural -8% +22Hz",
+"Mão? Ou pão?",
+"pt",
+"Mão ou pão."
+],
+[
+"e5.mp3",
+"pt-BR-FranciscaNeural -8% +48Hz",
+"Mão? Ou pão?",
+"pt",
+"Não, ô pão!"
+],
+[
+"e6.mp3",
+"pt-BR-FranciscaNeural -10% +0Hz",
+"Pão na mão!",
+"pt",
+"Pão na mão."
+],
+[
+"e7.mp3",
+"pt-BR-FranciscaNeural -8% +22Hz",
+"Pão na mão!",
+"pt",
+"Pão na mão."
+],
+[
+"e8.mp3",
+"pt-BR-FranciscaNeural -8% +48Hz",
+"Pão na mão!",
+"pt",
+"Pão na mão."
+],
+[
+"e9.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"A hug.",
+"en",
+"Pahag"
+],
+[
+"e10.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"A hug!",
+"en",
+"A hug."
+],
+[
+"e11.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"It’s a hug.",
+"en",
+"It's a hug."
+],
+[
+"e12.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"I’ll write hug on it!",
+"en",
+"I'll write hug on it."
+],
+[
+"e13.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"I’ll write: hug! On it!",
+"en",
+"I'll write hub on it."
+],
+[
+"e14.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"I’ll write the word hug!",
+"en",
+"I'll write the word hug."
+],
+[
+"e15.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"Shhh! You’ll wake him up!",
+"en",
+"Sure. You'll wake him up."
+],
+[
+"e16.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"Shh! You’ll wake him up!",
+"en",
+"Sure, you'll wake him up."
+],
+[
+"e17.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"Shush! You’ll wake him up!",
+"en",
+"Shush! You'll wake him up."
+],
+[
+"e18.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"Bread! Oops. Shhh.",
+"en",
+"Bread. Boots. Sure."
+],
+[
+"e19.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"Bread! Oops! Shh!",
+"en",
+"Bread. Oops. Sure."
+],
+[
+"e20.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"Bread! Uh-oh. Shh!",
+"en",
+"Bread. Oh. Sure."
+],
+[
+"e21.mp3",
+"en-US-AnaNeural -6% +0Hz",
+"Wait. He loves that word! Say it like me.",
+"en",
+"Wait, he lost that word. Say it like me."
+],
+[
+"e22.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"A hug.",
+"en",
+"Pahag"
+],
+[
+"e23.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"A hug!",
+"en",
+"A hug."
+],
+[
+"e24.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"It’s a hug.",
+"en",
+"It's a hug."
+],
+[
+"e25.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"I’ll write hug on it!",
+"en",
+"Alright, how about it?"
+],
+[
+"e26.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"I’ll write: hug! On it!",
+"en",
+"I'll write hub on it."
+],
+[
+"e27.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"I’ll write the word hug!",
+"en",
+"I'll write the word hug."
+],
+[
+"e28.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"Shhh! You’ll wake him up!",
+"en",
+"Sure, you'll wake him up."
+],
+[
+"e29.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"Shh! You’ll wake him up!",
+"en",
+"Sure, you'll wake him up."
+],
+[
+"e30.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"Shush! You’ll wake him up!",
+"en",
+"Shush! You'll wake him up!"
+],
+[
+"e31.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"Bread! Oops. Shhh.",
+"en",
+"Bread. Boots. Sure."
+],
+[
+"e32.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"Bread! Oops! Shh!",
+"en",
+"Bread. Oops. Sure."
+],
+[
+"e33.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"Bread! Uh-oh. Shh!",
+"en",
+"Bread. Oh. Sure."
+],
+[
+"e34.mp3",
+"en-US-AnaNeural -14% +0Hz",
+"Wait. He loves that word! Say it like me.",
+"en",
+"Wait. He loves that word. Say it like me."
+],
+[
+"e35.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"A hug.",
+"en",
+"Pahag"
+],
+[
+"e36.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"A hug!",
+"en",
+"A hug."
+],
+[
+"e37.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"It’s a hug.",
+"en",
+"It's a hug."
+],
+[
+"e38.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"I’ll write hug on it!",
+"en",
+"Alright, hug on it."
+],
+[
+"e39.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"I’ll write: hug! On it!",
+"en",
+"Alright, hub. On it."
+],
+[
+"e40.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"I’ll write the word hug!",
+"en",
+"I'll write the word hug."
+],
+[
+"e41.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"Shhh! You’ll wake him up!",
+"en",
+"Sure, you'll wake him up."
+],
+[
+"e42.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"Shh! You’ll wake him up!",
+"en",
+"Sure. You'll wake him up."
+],
+[
+"e43.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"Shush! You’ll wake him up!",
+"en",
+"Shush! You'll wake him up!"
+],
+[
+"e44.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"Bread! Oops. Shhh.",
+"en",
+"bread boots sure"
+],
+[
+"e45.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"Bread! Oops! Shh!",
+"en",
+"bread oops sure"
+],
+[
+"e46.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"Bread! Uh-oh. Shh!",
+"en",
+"Bread. Oh. Sure."
+],
+[
+"e47.mp3",
+"en-US-AnaNeural -6% -25Hz",
+"Wait. He loves that word! Say it like me.",
+"en",
+"Wait. He lost that word. Say it like me."
+],
+[
+"e48.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"A hug.",
+"en",
+"A hug."
+],
+[
+"e49.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"A hug!",
+"en",
+"A hug."
+],
+[
+"e50.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"It’s a hug.",
+"en",
+"It's a hug."
+],
+[
+"e51.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"I’ll write hug on it!",
+"en",
+"Alright, hug on it."
+],
+[
+"e52.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"I’ll write: hug! On it!",
+"en",
+"Alright, hub. On it."
+],
+[
+"e53.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"I’ll write the word hug!",
+"en",
+"I'll write the word hug."
+],
+[
+"e54.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"Shhh! You’ll wake him up!",
+"en",
+"Sure, you'll wake him up."
+],
+[
+"e55.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"Shh! You’ll wake him up!",
+"en",
+"Sure, you'll wake him up."
+],
+[
+"e56.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"Shush! You’ll wake him up!",
+"en",
+"Shush! You'll wake him up!"
+],
+[
+"e57.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"Bread! Oops. Shhh.",
+"en",
+"bread boots sure"
+],
+[
+"e58.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"Bread! Oops! Shh!",
+"en",
+"bread oops sure"
+],
+[
+"e59.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"Bread! Uh-oh. Shh!",
+"en",
+"Bread. Oh. Sure."
+],
+[
+"e60.mp3",
+"en-US-AnaNeural -14% -25Hz",
+"Wait. He loves that word! Say it like me.",
+"en",
+"Wait. He lost that word. Say it like me."
+]
+]
