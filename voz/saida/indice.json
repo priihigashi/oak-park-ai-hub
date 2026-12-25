@@ -5634,5 +5634,272 @@
 ]
 ],
 "ouvido": "Amala."
+},
+"e2a6b5d1ff3c": {
+"voz": [
+"en-US-AvaNeural",
+"-8%",
+"+0Hz"
+],
+"texto": "Or...",
+"lingua": "en",
+"palavras": [
+[
+0.1,
+0.529875,
+"Or"
+]
+],
+"ouvido": "or"
+},
+"445bd9c6b9d2": {
+"voz": [
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"texto": "Call the sun! Say it with me!",
+"lingua": "en",
+"palavras": [
+[
+0.103208,
+0.332458,
+"Call"
+],
+[
+0.448916,
+0.132958,
+"the"
+],
+[
+0.595208,
+0.505333,
+"sun"
+],
+[
+2.021291,
+0.372333,
+"Say"
+],
+[
+2.406916,
+0.159583,
+"it"
+],
+[
+2.579791,
+0.252666,
+"with"
+],
+[
+2.84575,
+0.34575,
+"me"
+]
+],
+"ouvido": "Call the sun. Say it with me."
+},
+"fd693696aece": {
+"voz": [
+"en-US-AvaNeural",
+"-8%",
+"+0Hz"
+],
+"texto": "Maybe the sun speaks Portuguese! In Portuguese, the sun is...",
+"lingua": "en",
+"palavras": [
+[
+0.1,
+0.35325,
+"Maybe"
+],
+[
+0.466833,
+0.108708,
+"the"
+],
+[
+0.589125,
+0.285333,
+"sun"
+],
+[
+0.888041,
+0.35325,
+"speaks"
+],
+[
+1.254875,
+0.760875,
+"Portuguese"
+],
+[
+2.414125,
+0.230958,
+"In"
+],
+[
+2.658708,
+0.855958,
+"Portuguese"
+],
+[
+3.555416,
+0.108708,
+"the"
+],
+[
+3.677708,
+0.366833,
+"sun"
+],
+[
+4.058166,
+0.366833,
+"is"
+]
+],
+"ouvido": "Maybe the sun speaks Portuguese. In Portuguese, the sun is."
+},
+"24f1b9a7849e": {
+"voz": [
+"en-US-AvaNeural",
+"-8%",
+"+0Hz"
+],
+"texto": "Tomorrow, look outside with a grown-up. What do you see?",
+"lingua": "en",
+"palavras": [
+[
+0.1,
+0.720125,
+"Tomorrow"
+],
+[
+0.969583,
+0.190208,
+"look"
+],
+[
+1.173375,
+0.516291,
+"outside"
+],
+[
+1.70325,
+0.135875,
+"with"
+],
+[
+1.852708,
+0.054333,
+"a"
+],
+[
+1.920666,
+0.66575,
+"grown-up"
+],
+[
+2.984791,
+0.203791,
+"What"
+],
+[
+3.202166,
+0.04075,
+"do"
+],
+[
+3.256541,
+0.081541,
+"you"
+],
+[
+3.351625,
+0.394041,
+"see"
+]
+],
+"ouvido": "Tomorrow, look outside with a grown-up. What do you see?"
+},
+"5bc34da2e117": {
+"voz": [
+"en-US-AnaNeural",
+"-6%",
+"+0Hz"
+],
+"texto": "The sun won't stay? Fine. I'll make my own sun!",
+"lingua": "en",
+"palavras": [
+[
+0.103208,
+0.159583,
+"The"
+],
+[
+0.276083,
+0.359041,
+"sun"
+],
+[
+0.648416,
+0.27925,
+"won't"
+],
+[
+0.940958,
+0.438833,
+"stay"
+],
+[
+2.29975,
+0.571791,
+"Fine"
+],
+[
+3.775791,
+0.265958,
+"I'll"
+],
+[
+4.055041,
+0.27925,
+"make"
+],
+[
+4.347625,
+0.226083,
+"my"
+],
+[
+4.586958,
+0.292541,
+"own"
+],
+[
+4.892833,
+0.492041,
+"sun"
+]
+],
+"ouvido": "the sun won't stay? fine. I'll make my own sun."
+},
+"7c71f3b795e2": {
+"voz": [
+"dora",
+"-10%",
+"+0Hz"
+],
+"texto": "chuva?",
+"lingua": "pt",
+"palavras": [
+[
+0.206,
+0.456,
+"chuva?"
+]
+],
+"ouvido": "Chuva!"
 }
 }
