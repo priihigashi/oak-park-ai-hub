@@ -1,0 +1,30 @@
+name: tmp-url
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['tmp_dark/urls.json']
+permissions:
+  contents: write
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q faster-whisper numpy
+          python3 - <<'P'
+          import json,subprocess,urllib.request,os,numpy as np
+          from faster_whisper import WhisperModel
+          M=WhisperModel('small',device='cpu',compute_type='int8')
+          for t,u in json.load(open('tmp_dark/urls.json')).items():
+              if os.path.exists(f'lote_out/{t}_video.mp4') and os.path.exists(f'tmp_dark/voz/{t}.json'): continue
+              open(f'/tmp/{t}.mp4','wb').write(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=60).read())
+              subprocess.run(['ffmpeg','-v','error','-y','-i',f'/tmp/{t}.mp4','-vf','scale=-2:960,fps=24','-c:v','libx264','-preset','medium','-crf','29','-c:a','aac','-b:a','64k','-movflags','+faststart',f'lote_out/{t}_video.mp4'],check=True)
+              a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'/tmp/{t}.mp4','-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+              s,_=M.transcribe(a,language='en',word_timestamps=True)
+              json.dump([[round(w.start,2),round(w.end,2),w.word.strip()] for x in s for w in x.words],open(f'tmp_dark/voz/{t}.json','w'))
+          P
+          git config user.name github-actions; git config user.email actions@github.com
+          git add lote_out tmp_dark && git commit -q -m "referencias novas" && (git push || (git fetch -q --depth 5 origin $GITHUB_REF_NAME && git rebase -q origin/$GITHUB_REF_NAME && git push))
