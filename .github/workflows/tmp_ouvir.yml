@@ -1,0 +1,27 @@
+name: tmp-ouvir
+on:
+  push:
+    branches: [tmp/canal-dark-shorts]
+    paths: ['tmp_dark/voz/*.mp3', '.github/workflows/tmp_ouvir.yml']
+permissions: {contents: write}
+jobs:
+  ouvir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: tmp/canal-dark-shorts, fetch-depth: 1}
+      - run: pip install -q faster-whisper requests numpy && sudo apt-get install -y -q ffmpeg >/dev/null 2>&1 || true
+      - run: |
+          python3 - <<'P'
+          import glob, json, subprocess, numpy as np
+          from faster_whisper import WhisperModel
+          m = WhisperModel('small', device='cpu', compute_type='int8')
+          for f in glob.glob('tmp_dark/voz/*.mp3'):
+              a = np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout, np.float32)
+              s, _ = m.transcribe(a, language='pt', word_timestamps=True, condition_on_previous_text=False)
+              json.dump([[round(w.start,2), round(w.end,2), w.word.strip(), round(w.probability,2)] for x in s for w in x.words], open(f[:-4]+'.json','w'), ensure_ascii=False)
+          P
+      - run: |
+          git config user.name tmp-bot; git config user.email tmp-bot@users.noreply.github.com
+          git add tmp_dark/voz; git commit -q -m "ouvido"; git pull -q --rebase origin tmp/canal-dark-shorts; git push -q
