@@ -1,0 +1,17 @@
+name: tmp-quadros
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['tmp_dark/yt.txt']
+permissions:
+  contents: write
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q pillow && python3 tmp_dark/quadros.py
+          git config user.name github-actions; git config user.email actions@github.com
+          git add lote_out && git commit -q -m quadros && (git push || (git fetch -q --depth 5 origin $GITHUB_REF_NAME && git rebase -q origin/$GITHUB_REF_NAME && git push))
