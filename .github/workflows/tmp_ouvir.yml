@@ -2,7 +2,7 @@ name: tmp-ouvir
 on:
   push:
     branches: [tmp/canal-dark-shorts]
-    paths: ['tmp_dark/voz/*.mp3', '.github/workflows/tmp_ouvir.yml']
+    paths: ['tmp_dark/voz/*.mp3']
 permissions: {contents: write}
 jobs:
   ouvir:
@@ -18,8 +18,9 @@ jobs:
           from faster_whisper import WhisperModel
           m = WhisperModel('small', device='cpu', compute_type='int8')
           for f in glob.glob('tmp_dark/voz/*.mp3'):
+              if __import__('os').path.exists(f[:-4]+'.json'): continue
               a = np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout, np.float32)
-              s, _ = m.transcribe(a, language='pt', word_timestamps=True, condition_on_previous_text=False)
+              s, _ = m.transcribe(a, language='en' if '/R' in f else 'pt', word_timestamps=True, condition_on_previous_text=False)
               json.dump([[round(w.start,2), round(w.end,2), w.word.strip(), round(w.probability,2)] for x in s for w in x.words], open(f[:-4]+'.json','w'), ensure_ascii=False)
           P
       - run: |
