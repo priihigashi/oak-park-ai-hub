@@ -1,0 +1,60 @@
+name: OPC Blog automático
+
+# DESLIGADO. Este arquivo só passa a valer quando entrar na main, e o horário
+# abaixo está comentado de propósito. Ligar só depois do Sim da Priscila.
+#
+# O que faz: uma vez por dia lê a aba "🤖 Blog automático" da Oak Park Content Control.
+# Publica só em segunda, quarta e quinta, um post por dia, e só se passar nas travas.
+# Nos outros dias só atende pedido de VOLTAR. Não usa IA, Composio nem SiteGround.
+#
+# Precisa de: SHEETS_TOKEN (já existe) e OPC_SITE_DEPLOY_KEY (chave que só abre o
+# repositório opc-website-v1; criar na hora de ligar).
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: teste não publica nada
+        type: choice
+        options: [teste, publicar]
+        default: teste
+  # schedule:
+  #   - cron: '17 14 * * *'   # 9h17 em Miami no inverno, 10h17 no verão
+
+permissions:
+  contents: read
+
+concurrency:
+  group: opc-blog-auto
+  cancel-in-progress: false
+
+jobs:
+  blog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: priihigashi/opc-website-v1
+          ref: site-no-ar
+          ssh-key: ${{ secrets.OPC_SITE_DEPLOY_KEY }}
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Autor dos commits
+        run: |
+          git config user.name "priihigashi"
+          git config user.email "mcfollingproperties@gmail.com"
+      - name: Conferir as travas
+        run: node --test frontend/scripts/tests/blog-auto-queue.test.mjs
+      - name: Rodar
+        env:
+          SHEETS_TOKEN: ${{ secrets.SHEETS_TOKEN }}
+          PUBLICAR: ${{ github.event_name == 'schedule' || inputs.modo == 'publicar' }}
+        run: |
+          if [ "$PUBLICAR" = "true" ]; then
+            node frontend/scripts/blog-auto/run.mjs --execute
+          else
+            node frontend/scripts/blog-auto/run.mjs
+          fi
