@@ -1,0 +1,69 @@
+name: tmp-yt-trump
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_yt_trump.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      URL: "https://www.youtube.com/watch?v=S9MXdLYgYkE"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U "yt-dlp[default]" faster-whisper numpy
+      - name: baixar audio, achar a fala, marcar palavra por palavra
+        run: |
+          mkdir -p ig_out/trump /tmp/w
+          yt-dlp --js-runtimes node --write-info-json -f "ba/b" -o "/tmp/w/full.%(ext)s" "$URL" 2>&1 | tail -20 > ig_out/trump/log.txt || true
+          cat > /tmp/tx.py <<'PY'
+          import glob, json, os, subprocess, re
+          import numpy as np
+          from faster_whisper import WhisperModel
+          f=[x for x in glob.glob('/tmp/w/full.*') if not x.endswith('.json')]
+          if not f: raise SystemExit('sem audio')
+          m=json.load(open('/tmp/w/full.info.json'))
+          subprocess.run(['ffmpeg','-loglevel','error','-y','-i',f[0],'-ac','1','-ar','16000','-f','s16le','/tmp/w/a.raw'],check=True)
+          a=np.fromfile('/tmp/w/a.raw',np.int16).astype(np.float32)/32768.0
+          s,_=WhisperModel('base.en',compute_type='int8').transcribe(a,language='en',vad_filter=True)
+          segs=[(x.start,x.end,x.text.strip()) for x in s]
+          open('ig_out/trump/evento_cuba_linhas.txt','w').write('\n'.join(f'[{b:7.1f}-{e:7.1f}] {t}' for b,e,t in segs if re.search(r'cuba|havana',t,re.I)))
+          hit=[b for b,e,t in segs if re.search(r'taking cuba|honor of',t,re.I)]
+          out={'titulo':m.get('title'),'canal':m.get('uploader'),'data':m.get('upload_date'),'dur':m.get('duration'),'licenca':m.get('license'),'hits':hit}
+          json.dump(out,open('ig_out/trump/meta.json','w'),indent=1)
+          if hit:
+              c=[h for h in hit]
+              t0=max(0,c[0]-120); t1=c[-1]+45 if c[-1]-c[0]<120 else c[0]+60
+              w,_=WhisperModel('medium.en',compute_type='int8').transcribe(a[int(t0*16000):int(t1*16000)],language='en',word_timestamps=True)
+              with open('ig_out/trump/palavras.txt','w') as o:
+                  for x in w:
+                      o.write(f'\n[{x.start+t0:.2f}] {x.text.strip()}\n')
+                      o.write(' '.join(f'{y.word.strip()}<{y.start+t0:.2f}-{y.end+t0:.2f}>' for y in x.words)+'\n')
+              open('/tmp/w/range','w').write(f'{c[0]-12:.1f}-{c[0]+28:.1f}')
+          PY
+          python3 /tmp/tx.py >> ig_out/trump/log.txt 2>&1 || true
+          if [ -f /tmp/w/range ]; then
+            R=$(cat /tmp/w/range)
+            yt-dlp --js-runtimes node -f "bv*[height<=1080]+ba/b" --download-sections "*$R" --force-keyframes-at-cuts -o "/tmp/w/sec.%(ext)s" "$URL" 2>&1 | tail -8 >> ig_out/trump/log.txt || true
+            V=$(ls /tmp/w/sec.* | head -1)
+            echo "$R" > ig_out/trump/trecho_bruto_intervalo.txt
+            ffmpeg -loglevel error -y -i "$V" -vf "scale=-2:720" -c:v libx264 -crf 27 -preset slow -c:a aac -b:a 96k -movflags +faststart ig_out/trump/trecho_bruto_casa_branca_720p.mp4
+            for i in 10 13 16 19 22 26; do ffmpeg -loglevel error -y -ss $i -i "$V" -frames:v 1 -q:v 3 ig_out/trump/quadro_$i.jpg; done
+            ls -la ig_out/trump >> ig_out/trump/log.txt
+          fi
+      - name: gravar
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add ig_out/trump
+          git commit -m "out trump 16-03-2026"
+          git pull --rebase || true
+          git push
