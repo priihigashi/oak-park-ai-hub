@@ -6,53 +6,50 @@ on:
 permissions:
   contents: write
 jobs:
-  dl:
+  yt:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     env:
-      URL: "https://www.instagram.com/reel/DhbGQxVBQ-H/"
-      LANG_TX: "pt"
-      TAG: "r1"
+      IDS: "nOryA588TmM qkjylcKfaWQ"
     steps:
       - uses: actions/checkout@v4
-      - name: deps
+      - name: tentar caminhos gratis
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q -U yt-dlp faster-whisper
-      - name: baixar e transcrever
-        run: |
-          mkdir -p ig_out
-          yt-dlp --write-info-json -o "ig_out/$TAG.%(ext)s" "$URL"
+          pip install -q -U "yt-dlp[default]" youtube-transcript-api feedparser requests
+          mkdir -p yt_out
           python3 - <<'PY'
-          import os, glob, json, subprocess, numpy as np
-          from faster_whisper import WhisperModel
-          tag = os.environ["TAG"]; lang = os.environ.get("LANG_TX") or None
-          vid = [f for f in glob.glob(f"ig_out/{tag}.*") if not f.endswith(".json")][0]
-          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-ac","1","-ar","16000","-f","s16le","ig_out/a.raw"],check=True)
-          audio = np.fromfile("ig_out/a.raw", np.int16).astype(np.float32) / 32768.0; os.remove("ig_out/a.raw")
-          segs, info = WhisperModel("medium", compute_type="int8").transcribe(audio, language=lang, word_timestamps=True)
-          words=[]
-          with open(f"ig_out/{tag}_tx.txt", "w") as o:
-              for s in segs:
-                  o.write(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n")
-                  words += [[round(w.start,2),round(w.end,2),w.word] for w in s.words]
-          json.dump(words, open(f"ig_out/{tag}_words.json","w"), ensure_ascii=False)
-          meta = json.load(open(f"ig_out/{tag}.info.json"))
-          keep = {k: meta.get(k) for k in ("uploader","uploader_id","channel","upload_date","timestamp","duration","width","height","like_count","comment_count","description","title")}
-          json.dump(keep, open(f"ig_out/{tag}_meta.json","w"), ensure_ascii=False, indent=1)
-          os.makedirs(f"ig_out/{tag}_frames", exist_ok=True)
-          subprocess.run(["ffmpeg","-loglevel","error","-i",vid,"-vf","fps=1","-q:v","3",f"ig_out/{tag}_frames/%03d.jpg"],check=True)
-          os.remove(f"ig_out/{tag}.info.json")
-          if os.path.getsize(vid) > 90e6:
-              subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-c:v","libx264","-crf","20","-c:a","aac","-b:a","160k",f"ig_out/{tag}_video.mp4"],check=True); os.remove(vid)
-          else:
-              os.rename(vid, f"ig_out/{tag}_video.mp4")
+          import os, json, subprocess, re, requests
+          log=[]
+          for v in os.environ["IDS"].split():
+              ok=False
+              try:
+                  from youtube_transcript_api import YouTubeTranscriptApi
+                  t=YouTubeTranscriptApi().fetch(v,languages=["pt","pt-BR","pt-PT"])
+                  json.dump([[round(s.start,2),round(s.duration,2),s.text] for s in t],open(f"yt_out/{v}_cap.json","w"),ensure_ascii=False); ok=True; log.append((v,"api ok",len(t)))
+              except Exception as e: log.append((v,"api",str(e)[:300]))
+              for pc in ["default","tv","android_vr","web_safari","mweb","ios","web_embedded"]:
+                  if ok: break
+                  r=subprocess.run(["yt-dlp","--skip-download","--write-auto-subs","--write-subs","--sub-langs","pt.*","--sub-format","json3","--extractor-args",f"youtube:player_client={pc}","-o",f"yt_out/{v}.%(ext)s",f"https://www.youtube.com/watch?v={v}"],capture_output=True,text=True)
+                  log.append((v,pc,r.returncode,r.stderr[-300:]))
+                  ok=any(f.startswith(v) and f.endswith("json3") for f in os.listdir("yt_out"))
+          try:
+              r=requests.get("https://itunes.apple.com/search",params={"term":"opera mundi 20 minutos","media":"podcast","country":"BR","limit":20},timeout=30).json()
+              pods=[(x.get("collectionName"),x.get("feedUrl")) for x in r["results"]]; log.append(("itunes",pods))
+              import feedparser
+              for n,u in pods:
+                  if not u: continue
+                  d=feedparser.parse(requests.get(u,timeout=60,headers={"User-Agent":"Mozilla/5.0"}).content)
+                  hits=[(e.get("title"),e.get("published"),[l.get("href") for l in e.get("enclosures",[])]) for e in d.entries if re.search("pess[oô]a",e.get("title",""),re.I)]
+                  log.append(("feed",n,len(d.entries),d.entries[0].get("title") if d.entries else None,hits[:10]))
+          except Exception as e: log.append(("itunes",str(e)[:300]))
+          json.dump(log,open("yt_out/log.json","w"),ensure_ascii=False,indent=1)
           PY
-      - name: gravar resultado na branch
+      - name: gravar
         if: always()
         run: |
           git config user.name github-actions
           git config user.email actions@github.com
-          git add ig_out && git commit -m "out $TAG" || true
+          git add yt_out && git commit -m "yt" || true
           git pull --rebase || true
           git push
