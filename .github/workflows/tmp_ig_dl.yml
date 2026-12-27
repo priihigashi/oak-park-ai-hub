@@ -6,50 +6,55 @@ on:
 permissions:
   contents: write
 jobs:
-  yt:
+  tx:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        ep: [a2026, b2023]
+        part: [0, 1, 2, 3, 4, 5]
     env:
-      IDS: "nOryA588TmM qkjylcKfaWQ"
+      EP: ${{ matrix.ep }}
+      PART: ${{ matrix.part }}
+      U_a2026: "https://anchor.fm/s/10b4c1c7c/podcast/play/131440385/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439464770-44100-2-13092f0b223698.mp3"
+      U_b2023: "https://anchor.fm/s/10b4c1c7c/podcast/play/110731521/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-5%2F410649967-44100-2-5cabeb69d7dca304.mp3"
     steps:
-      - uses: actions/checkout@v4
-      - name: tentar caminhos gratis
+      - name: transcrever
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q -U "yt-dlp[default]" youtube-transcript-api feedparser requests
-          mkdir -p yt_out
+          pip install -q -U faster-whisper
+          mkdir -p out
           python3 - <<'PY'
-          import os, json, subprocess, re, requests
-          log=[]
-          for v in os.environ["IDS"].split():
-              ok=False
-              try:
-                  from youtube_transcript_api import YouTubeTranscriptApi
-                  t=YouTubeTranscriptApi().fetch(v,languages=["pt","pt-BR","pt-PT"])
-                  json.dump([[round(s.start,2),round(s.duration,2),s.text] for s in t],open(f"yt_out/{v}_cap.json","w"),ensure_ascii=False); ok=True; log.append((v,"api ok",len(t)))
-              except Exception as e: log.append((v,"api",str(e)[:300]))
-              for pc in ["default","tv","android_vr","web_safari","mweb","ios","web_embedded"]:
-                  if ok: break
-                  r=subprocess.run(["yt-dlp","--skip-download","--write-auto-subs","--write-subs","--sub-langs","pt.*","--sub-format","json3","--extractor-args",f"youtube:player_client={pc}","-o",f"yt_out/{v}.%(ext)s",f"https://www.youtube.com/watch?v={v}"],capture_output=True,text=True)
-                  log.append((v,pc,r.returncode,r.stderr[-300:]))
-                  ok=any(f.startswith(v) and f.endswith("json3") for f in os.listdir("yt_out"))
-          try:
-              r=requests.get("https://itunes.apple.com/search",params={"term":"opera mundi 20 minutos","media":"podcast","country":"BR","limit":20},timeout=30).json()
-              pods=[(x.get("collectionName"),x.get("feedUrl")) for x in r["results"]]; log.append(("itunes",pods))
-              import feedparser
-              for n,u in pods:
-                  if not u: continue
-                  d=feedparser.parse(requests.get(u,timeout=60,headers={"User-Agent":"Mozilla/5.0"}).content)
-                  hits=[(e.get("title"),e.get("published"),[l.get("href") for l in e.get("enclosures",[])]) for e in d.entries if re.search("pess[oô]a",e.get("title",""),re.I)]
-                  log.append(("feed",n,len(d.entries),d.entries[0].get("title") if d.entries else None,hits[:10]))
-          except Exception as e: log.append(("itunes",str(e)[:300]))
-          json.dump(log,open("yt_out/log.json","w"),ensure_ascii=False,indent=1)
+          import os, json, subprocess, numpy as np
+          ep=os.environ["EP"]; k=int(os.environ["PART"]); u=os.environ["U_"+ep]
+          subprocess.run(["curl","-sL","-A","Mozilla/5.0","-o","e.mp3",u],check=True)
+          d=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0","e.mp3"]))
+          n=6; a=max(0,d*k/n-4); b=min(d,d*(k+1)/n+4)
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-ss",str(a),"-t",str(b-a),"-i","e.mp3","-ac","1","-ar","16000","-f","s16le","a.raw"],check=True)
+          audio=np.fromfile("a.raw",np.int16).astype(np.float32)/32768.0
+          from faster_whisper import WhisperModel
+          segs,info=WhisperModel("medium",compute_type="int8").transcribe(audio,language="pt",word_timestamps=True,vad_filter=True,initial_prompt="Entrevista de Breno Altman com o economista Samuel Pessôa no Opera Mundi. Arcabouço fiscal, pisos constitucionais, PIB, Coreia, Previdência, Fundeb.")
+          rows=[[round(s.start+a,2),round(s.end+a,2),s.text.strip()] for s in segs]
+          json.dump({"dur":d,"rows":rows},open(f"out/{ep}_{k}.json","w"),ensure_ascii=False)
           PY
-      - name: gravar
-        if: always()
-        run: |
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.ep }}_${{ matrix.part }}
+          path: out
+  juntar:
+    needs: tx
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: pod_out
+          merge-multiple: true
+      - run: |
           git config user.name github-actions
           git config user.email actions@github.com
-          git add yt_out && git commit -m "yt" || true
+          git add pod_out && git commit -m "podcast transcrito" || true
           git pull --rebase || true
           git push
