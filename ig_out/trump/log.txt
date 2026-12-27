@@ -1,0 +1,13 @@
+[youtube] Extracting URL: https://www.youtube.com/watch?v=S9MXdLYgYkE
+[youtube] S9MXdLYgYkE: Downloading webpage
+WARNING: [youtube] S9MXdLYgYkE: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+[youtube] S9MXdLYgYkE: Downloading initial data API JSON
+WARNING: [youtube] S9MXdLYgYkE: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+[youtube] S9MXdLYgYkE: Downloading tv samsung client config
+[youtube] S9MXdLYgYkE: Downloading player e03ac44d-tv
+[youtube] S9MXdLYgYkE: Downloading tv samsung player API JSON
+WARNING: [youtube] S9MXdLYgYkE: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+[youtube] S9MXdLYgYkE: Downloading visionos player API JSON
+WARNING: [youtube] S9MXdLYgYkE: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+ERROR: [youtube] S9MXdLYgYkE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+sem audio
