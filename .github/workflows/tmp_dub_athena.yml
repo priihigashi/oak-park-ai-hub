@@ -5,51 +5,19 @@ on:
     paths: ['.github/workflows/tmp_dub_athena.yml']
 permissions: {contents: write}
 jobs:
-  dl:
+  tx:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with: {ref: tmp-dub-athena}
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U "yt-dlp[default,curl-cffi]" faster-whisper
-      - name: baixar
-        env: {CK: '${{ secrets.PRI_OP_IG_COOKIES }}'}
-        run: |
-          mkdir -p ig_out w
-          U="https://www.instagram.com/p/DhE65FgMg2G/"
-          yt-dlp --write-info-json -o "w/r1.%(ext)s" "$U" || yt-dlp --impersonate chrome --write-info-json -o "w/r1.%(ext)s" "$U" || {
-            python - <<'E'
-          import os,base64
-          c=os.environ.get('CK','')
-          if 'instagram' not in c:
-              try: c=base64.b64decode(c).decode()
-              except Exception: pass
-          open('/tmp/ck.txt','w').write(c)
-          E
-            yt-dlp --cookies /tmp/ck.txt --write-info-json -o "w/r1.%(ext)s" "$U"; rm -f /tmp/ck.txt; }
-          V=$(ls w/r1.* | grep -v json | head -1)
-          ffmpeg -v error -y -i "$V" -c:v libx264 -crf 21 -preset medium -vf "scale='min(1080,iw)':-2" -c:a aac -b:a 192k ig_out/r1_video.mp4
-          ffmpeg -v error -y -i "$V" -vn -ac 2 -ar 44100 w/a.wav
+      - run: |
+          pip install -q faster-whisper
           python - <<'E'
-          import json,glob,subprocess
-          i=json.load(open(glob.glob('w/*.json')[0]))
-          open('ig_out/r1_meta.txt','w').write('\n'.join(str(i.get(k)) for k in('uploader','channel','upload_date','duration','width','height'))+'\n'+str(i.get('description')))
           from faster_whisper import WhisperModel
-          s,n=WhisperModel('medium',compute_type='int8').transcribe('w/a.wav',word_timestamps=True)
-          L=[{'s':x.start,'e':x.end,'t':x.text,'w':[[w.start,w.end,w.word] for w in x.words]} for x in s]
-          json.dump({'lang':n.language,'seg':L},open('ig_out/r1_tx.json','w'),ensure_ascii=False)
+          s,n=WhisperModel('medium',compute_type='int8').transcribe('ig_out/athena.mp3',language='pt')
+          open('ig_out/athena_tx.txt','w').write('\n'.join(f'{x.start:.1f} {x.end:.1f} {x.text}' for x in s))
           E
-          ffmpeg -v error -y -i ig_out/r1_video.mp4 -vf "fps=1/4,scale=240:-1,tile=8x4" -frames:v 1 ig_out/r1_folha.jpg
-      - name: salvar
-        run: |
-          git config user.name bot; git config user.email bot@x; git add ig_out; git commit -qm "[out] video"; git push -q
-      - name: separar voz do fundo
-        run: |
-          pip install -q demucs soundfile "torchaudio<2.9" "torch<2.9" --extra-index-url https://download.pytorch.org/whl/cpu
-          ffmpeg -v error -y -t 150 -i w/a.wav w/a150.wav
-          python -m demucs --two-stems vocals -n htdemucs -o w/d w/a150.wav
-          ffmpeg -v error -y -i w/d/htdemucs/a150/no_vocals.wav -b:a 192k ig_out/r1_fundo.mp3
-          ffmpeg -v error -y -i w/d/htdemucs/a150/vocals.wav -b:a 192k ig_out/r1_voz.mp3
-          git add ig_out; git commit -qm "[out] fundo"; git push -q
+          git config user.name bot; git config user.email bot@x; git add ig_out; git commit -qm "[out] tx"; git push -q
