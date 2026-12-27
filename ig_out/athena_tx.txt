@@ -1,0 +1,10 @@
+0.0 2.0  Quanto custou esse vídeo aqui?
+2.0 4.0  R$ 75,00.
+4.0 7.0  Mas R$ 75,00 porque eu não fiz um, fiz 20 de uma vez.
+7.0 10.0  Editor cobra R$ 800 por vídeo, agência cobra R$ 3000 pelo pacote.
+10.0 14.0  Vai ter uns 5 comentários dizendo que dá pra ver que é inteligência artificial.
+14.0 17.0  Mas beleza, meus clientes me pagam exatamente porque é inteligência artificial
+17.0 20.0  e porque eu entrego 20 de uma vez, não um por vez.
+20.0 23.0  Tenho uma aula gratuita mostrando como produzir vídeos em massa assim,
+23.0 25.0  do pronto até o vídeo pronto.
+25.0 29.0  O botão aí embaixo vai te levar pra aula, se ainda estiver disponível.
