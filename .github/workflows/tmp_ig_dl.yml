@@ -1,0 +1,83 @@
+name: tmp-ig-dl
+on:
+  push:
+    branches: ['tmp/ugc-c']
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U yt-dlp faster-whisper gallery-dl
+      - name: baixar e transcrever
+        run: |
+          mkdir -p ig_out
+          cat > /tmp/tx.py <<'PY'
+          import os, glob, json, subprocess, sys
+          import numpy as np
+          from faster_whisper import WhisperModel
+          tag, url = sys.argv[1], sys.argv[2]
+          vid = [f for f in glob.glob(f"ig_out/{tag}.*") if not f.endswith(".json")][0]
+          meta = json.load(open(f"ig_out/{tag}.info.json"))
+          lang = "?"
+          try:
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-ac","1","-ar","16000","-f","s16le","/tmp/a.raw"],check=True)
+              audio = np.fromfile("/tmp/a.raw", np.int16).astype(np.float32) / 32768.0
+              segs, info = WhisperModel("small", compute_type="int8").transcribe(audio)
+              lang = info.language
+              with open(f"ig_out/{tag}_tx.txt", "w") as o:
+                  for s in segs: o.write(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n")
+          except Exception as e:
+              open(f"ig_out/{tag}_tx.txt","w").write("sem audio: "+str(e)[:200])
+          with open(f"ig_out/{tag}_meta.txt", "w") as o:
+              o.write(f"link: {url}\nautor: {meta.get('uploader')} / {meta.get('channel')}\ndata_postagem: {meta.get('upload_date')}\nduracao: {meta.get('duration')}\nlikes: {meta.get('like_count')}\ntam: {meta.get('width')}x{meta.get('height')}\nidioma: {lang}\nlegenda: {meta.get('description')}\n")
+              for c in (meta.get('comments') or [])[:20]: o.write(f"comentario: {c.get('author')}: {c.get('text')}\n")
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-vf","scale='if(gt(iw,ih),-2,720)':'if(gt(iw,ih),720,-2)'","-c:v","libx264","-crf","25","-preset","veryfast","-c:a","aac","-b:a","96k","-movflags","+faststart",f"ig_out/{tag}_video.mp4"])
+          os.makedirs(f"ig_out/{tag}_frames", exist_ok=True)
+          d = float(meta.get('duration') or 30)
+          for i in range(24):
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-ss",str(d*(i+0.5)/24),"-i",vid,"-frames:v","1","-vf","scale=540:-2","-q:v","4",f"ig_out/{tag}_frames/f{i:02d}.jpg"])
+          os.remove(f"ig_out/{tag}.info.json"); os.remove(vid)
+          PY
+          cat > /tmp/emb.py <<'PY'
+          import re, sys, html, urllib.request
+          tag, code, kind = sys.argv[1:4]
+          UA = {"User-Agent": "Mozilla/5.0"}
+          log = open(f"ig_out/{tag}_embed.txt", "w")
+          try:
+              h = urllib.request.urlopen(urllib.request.Request(f"https://www.instagram.com/{kind}/{code}/embed/captioned/", headers=UA), timeout=30).read().decode("utf8", "ignore")
+              m = re.search(r'class="Caption"(.*?)</div>', h, re.S)
+              log.write("tamanho %d\nlegenda: %s\n" % (len(h), html.unescape(re.sub(r"<[^>]+>", " ", m.group(1))) if m else "nao achei"))
+              u = html.unescape(h).replace("\\\\/", "/").replace("\\/", "/").replace("\\u0026", "&").replace("\\", "")
+              seen = []
+              for x in re.findall(r'https://[^"\s<>]+?\.(?:jpg|webp)[^"\s<>]*', u):
+                  k = x.split("?")[0].split("/")[-1]
+                  if k not in seen and "s150x150" not in x and len(seen) < 25:
+                      seen.append(k)
+                      try:
+                          b = urllib.request.urlopen(urllib.request.Request(x, headers=UA), timeout=30).read()
+                          open(f"ig_out/{tag}_img{len(seen):02d}.jpg", "wb").write(b)
+                          log.write(f"img{len(seen):02d} {k} {len(b)}\n")
+                      except Exception as e: log.write(f"erro {k} {e}\n")
+          except Exception as e: log.write("erro: "+str(e))
+          PY
+          URL="https://www.instagram.com/reel/DfVj75MK_uX/"
+          (yt-dlp --no-playlist --write-info-json -o "ig_out/c.%(ext)s" "$URL" 2>&1 | tail -15) > ig_out/c_ytdlp.log
+          if ls ig_out/c.mp4 >/dev/null 2>&1 || ls ig_out/c.webm >/dev/null 2>&1; then python3 /tmp/tx.py c "$URL" || echo "falhou tx" >> ig_out/falhas.txt; else echo "yt-dlp nao baixou video" >> ig_out/falhas.txt; fi
+          python3 /tmp/emb.py c DfVj75MK_uX reel || true
+          true
+          ls -R ig_out
+      - name: gravar resultado na branch
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add ig_out
+          git commit -m "out ugc-c"
+          git pull --rebase || true
+          git push
