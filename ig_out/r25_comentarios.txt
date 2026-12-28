@@ -1,0 +1,25 @@
+campos: ['_type', '_version', 'audio_ext', 'channel', 'comment_count', 'comments', 'description', 'display_id', 'dynamic_range', 'epoch', 'ext', 'extractor', 'extractor_key', 'format', 'format_id', 'formats', 'fulltitle', 'http_headers', 'id', 'like_count', 'protocol', 'thumbnail', 'thumbnails', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'video_ext', 'webpage_url', 'webpage_url_basename', 'webpage_url_domain']
+comment_count: 166
+like_count: 5764
+view_count: None
+comments no json: 12
+- Palestra du krai
+- Parte 2
+- Parte 2
+- Parte 2
+- Parte 2
+- Parte2
+- Continuação
+- Parte 2
+- Par2
+- 2
+- Parte 2
+- Continua
+LOG:
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/DhS_DtWR4cV/
+[Instagram] DhS_DtWR4cV: Checking post accessibility
+[Instagram] DhS_DtWR4cV: Downloading webpage
+WARNING: ffmpeg not found. The downloaded format may not be the best available. Installing ffmpeg is strongly recommended: https://github.com/yt-dlp/yt-dlp#dependencies
+[info] DhS_DtWR4cV: Downloading 1 format(s): 3
+[info] Writing video metadata as JSON to: /tmp/r25.info.json
