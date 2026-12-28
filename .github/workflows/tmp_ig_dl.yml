@@ -13,12 +13,9 @@ jobs:
       - run: |
           mkdir -p ig_out; sudo apt-get install -y -q ffmpeg >/dev/null 2>&1 || true
           UA="CubaReel/1.0 (projeto jornalistico; ffmpeg)"
-          B="https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/President_Trump_Holds_a_Press_Conference%2C_January_3%2C_2026.webm/President_Trump_Holds_a_Press_Conference%2C_January_3%2C_2026.webm.1080p.vp9.webm"
-          for k in 1 2 3; do ffmpeg -y -v warning -user_agent "$UA" -ss 3242 -t 14 -i "$B" -c:v libx264 -crf 19 -preset veryfast -c:a aac ig_out/ven.mp4 && [ $(stat -c%s ig_out/ven.mp4) -gt 90000 ] && break; sleep 25; done
-          sleep 5
-          curl -sL -A "$UA" -o ig_out/massie.jpg "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Massie_official_portrait.jpg?width=1200"
-          sleep 8
-          curl -sL -A "$UA" -o ig_out/capitol.jpg "https://commons.wikimedia.org/wiki/Special:FilePath/US_Capitol_west_side.JPG?width=1600"
+          curl -sL -A "$UA" --retry 5 --retry-delay 20 -o /tmp/v.webm "https://upload.wikimedia.org/wikipedia/commons/b/b9/President_Trump_Holds_a_Press_Conference%2C_January_3%2C_2026.webm"
+          ls -la /tmp/v.webm > ig_out/tam.txt
+          ffmpeg -y -v warning -ss 3230 -i /tmp/v.webm -ss 10 -t 16 -c:v libx264 -crf 18 -preset veryfast -c:a aac ig_out/ven2.mp4 2>> ig_out/tam.txt
           ls -la ig_out > ig_out/lista.txt; file ig_out/* >> ig_out/lista.txt
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git add -f ig_out; git commit -m "tmp" ; git push
