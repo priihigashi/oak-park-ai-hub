@@ -1,11 +1,15 @@
-total 776
-drwxr-xr-x  2 runner runner   4096 Dec 28 18:50 .
-drwxr-xr-x 13 runner runner   4096 Dec 28 18:48 ..
--rw-r--r--  1 runner runner 441635 Dec 28 18:50 capitol.jpg
--rw-r--r--  1 runner runner      0 Dec 28 18:50 lista.txt
--rw-r--r--  1 runner runner 335922 Dec 28 18:50 massie.jpg
--rw-r--r--  1 runner runner    261 Dec 28 18:50 ven.mp4
+total 4664
+drwxr-xr-x  2 runner runner    4096 Dec 28 18:54 .
+drwxr-xr-x 13 runner runner    4096 Dec 28 18:53 ..
+-rw-r--r--  1 runner runner  441635 Dec 28 18:53 capitol.jpg
+-rw-r--r--  1 runner runner       0 Dec 28 18:54 lista.txt
+-rw-r--r--  1 runner runner  335922 Dec 28 18:53 massie.jpg
+-rw-r--r--  1 runner runner      62 Dec 28 18:54 tam.txt
+-rw-r--r--  1 runner runner     261 Dec 28 18:53 ven.mp4
+-rw-r--r--  1 runner runner 3973267 Dec 28 18:54 ven2.mp4
 ig_out/capitol.jpg: JPEG image data, Exif standard: [TIFF image data, big-endian, direntries=3], baseline, precision 8, 1920x994, components 3
 ig_out/lista.txt:   ASCII text
 ig_out/massie.jpg:  JPEG image data, baseline, precision 8, 1280x1812, components 3
+ig_out/tam.txt:     ASCII text
 ig_out/ven.mp4:     ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]
+ig_out/ven2.mp4:    ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]
