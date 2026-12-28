@@ -1,0 +1,52 @@
+name: tmp-ig-dl
+on:
+  push:
+    branches: ['tmp/**']
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U yt-dlp faster-whisper
+      - name: baixar e transcrever
+        run: |
+          mkdir -p ig_out
+          cat > /tmp/tx.py <<'PY'
+          import os, glob, json, subprocess, sys
+          import numpy as np
+          from faster_whisper import WhisperModel
+          tag, url = sys.argv[1], sys.argv[2]
+          vid = [f for f in glob.glob(f"ig_out/{tag}.*") if not f.endswith(".json")][0]
+          meta = json.load(open(f"ig_out/{tag}.info.json"))
+          lang = "?"
+          try:
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-ac","1","-ar","16000","-f","s16le","/tmp/a.raw"],check=True)
+              audio = np.fromfile("/tmp/a.raw", np.int16).astype(np.float32) / 32768.0
+              segs, info = WhisperModel("small", compute_type="int8").transcribe(audio)
+              lang = info.language
+              with open(f"ig_out/{tag}_tx.txt", "w") as o:
+                  for s in segs: o.write(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n")
+          except Exception as e:
+              open(f"ig_out/{tag}_tx.txt","w").write("sem audio: "+str(e)[:200])
+          with open(f"ig_out/{tag}_meta.txt", "w") as o:
+              o.write(f"link: {url}\nautor: {meta.get('uploader')}\ndata_postagem: {meta.get('upload_date')}\nduracao: {meta.get('duration')}\ntam: {meta.get('width')}x{meta.get('height')}\nidioma: {lang}\nlegenda: {meta.get('description')}\n")
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-vf","scale='if(gt(iw,ih),-2,720)':'if(gt(iw,ih),720,-2)'","-c:v","libx264","-crf","25","-preset","veryfast","-c:a","aac","-b:a","96k","-movflags","+faststart",f"ig_out/{tag}_video.mp4"])
+          os.remove(f"ig_out/{tag}.info.json"); os.remove(vid)
+          PY
+          get() { yt-dlp --no-playlist --write-info-json -o "ig_out/$1.%(ext)s" "$2" && python3 /tmp/tx.py "$1" "$2" || echo "falhou $1 $2" >> ig_out/falhas.txt; }
+          get d4 "https://www.instagram.com/reel/DhRDhOPyfQn/"
+      - name: gravar resultado na branch
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add ig_out
+          git commit -m "out d4"
+          git pull --rebase || true
+          git push
