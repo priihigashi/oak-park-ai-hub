@@ -1,0 +1,7 @@
+link: https://www.instagram.com/p/DgqD10EsVMU/
+autor: 
+data_postagem: 20261207
+duracao: None
+tam: 1080x1920
+idioma: en
+legenda: None

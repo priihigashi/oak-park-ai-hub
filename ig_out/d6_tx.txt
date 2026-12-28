@@ -1,0 +1,128 @@
+[   0.0-   2.8] Finland gives its kids gum after lunch.
+[   2.8-   6.6] America gives you a $2,800 dentist bill.
+[   6.6-   9.3] In Finland, gum isn't a treat.
+[   9.3-  12.8] It's a rule, and it has been that way for 50 years.
+[  12.8-  15.3] And the strange part is how it started.
+[  15.3-  17.2] It goes back to a war.
+[  17.2-  20.6] During World War II, Finland runs out of sugar.
+[  20.6-  23.7] So they learn to make sugar out of birch trees.
+[  23.7-  26.7] Then the war ends, real sugar comes back,
+[  26.7-  28.6] and the birch sugar is forgotten.
+[  28.6-  31.8] But 30 years later, in a city called Turku,
+[  31.8-  35.2] a sugar company asks two scientists to test it.
+[  35.2-  38.8] One of them is a dentist, and he wants to know one thing.
+[  38.8-  42.5] Does birch sugar rot your teeth the way real sugar does?
+[  42.5-  46.1] So for two years, a group of people eat birch sugar
+[  46.1-  49.3] in place of sugar, and the dentist checks their teeth.
+[  49.3-  51.5] And one day, he walks into the lab,
+[  51.5-  53.8] and he can't believe what he is seeing.
+[  53.8-  57.4] In some of these people, the cavities are not getting worse.
+[  57.4-  58.8] They are getting better.
+[  58.8-  61.0] So they look up who those people are.
+[  61.0-  64.2] Every one of them is eating the birch sugar.
+[  64.2-  67.7] And this is why teeth can repair themselves,
+[  67.7-  70.1] and the thing that repairs them is spit.
+[  70.1-  72.8] A tooth is made of a hard white mineral.
+[  72.8-  74.9] Acid eats that mineral away,
+[  74.9-  78.5] and spit washes the acid off and puts the mineral back.
+[  78.5-  81.9] The trouble is that almost every food has sugar in it,
+[  81.9-  83.4] even bread and fruit.
+[  83.4-  87.4] The bacteria that cause cavities eat that sugar and make acid.
+[  87.4-  89.5] Faster than spit can wash it off.
+[  89.5-  93.2] But they can't eat birch sugar, so the acid stops,
+[  93.2-  96.0] and the spit finally gets to repair the tooth.
+[  96.0-  98.8] And chewing makes 10 times more spit.
+[  98.8- 103.4] So in 1975, Finland puts birch sugar in a gum.
+[ 103.4- 105.4] It's the first one in the world.
+[ 105.4- 107.0] And the dentists tell the schools
+[ 107.0- 109.3] to give every kid a piece after lunch,
+[ 109.3- 112.4] because the acid hits in the 20 minutes after a meal,
+[ 112.5- 114.9] and no kid brushes their teeth at school.
+[ 114.9- 118.2] That is why a kid in Finland gets gum from the teacher.
+[ 118.2- 120.1] Now think about the American kid
+[ 120.1- 122.9] in the same year, in the same kind of classroom.
+[ 122.9- 126.6] American gum was made of sugar, so it fed the bacteria.
+[ 126.6- 128.2] So the teacher took it away,
+[ 128.2- 131.0] and the dentists said, gum rots your teeth,
+[ 131.0- 132.8] and they were right about that gum.
+[ 132.8- 134.7] So that kid got a toothbrush,
+[ 134.7- 137.4] and nothing at all for the 20 minutes after lunch.
+[ 137.4- 141.2] That kid was you, and you used that toothbrush.
+[ 141.2- 145.5] You brushed and you flossed every day for your whole life.
+[ 145.5- 147.6] But every time you sit in that chair,
+[ 147.6- 149.2] they find something new.
+[ 149.2- 152.1] First, it's a dark spot, then it's a filling.
+[ 152.1- 155.0] And this time they say, this one needs a crown.
+[ 155.0- 157.3] Then they slide the price across the desk,
+[ 157.3- 161.2] and it says $2,800 for one tooth.
+[ 161.2- 163.2] And that is not your fault.
+[ 163.2- 165.8] You are not lazy, and you are not dirty.
+[ 165.8- 167.3] And if you went home and waited
+[ 167.3- 170.3] because you couldn't pay it, that is not a failure either.
+[ 170.3- 174.3] $2,800 is a lot of money for one tooth.
+[ 174.3- 177.1] This is just how America does teeth.
+[ 177.1- 179.6] They watch a spot until it's big enough to drill,
+[ 179.6- 181.4] and then they send you the bill.
+[ 181.4- 184.2] Nobody ever showed you how to stop the spot.
+[ 184.2- 187.1] A kid in Finland had it handed to them after lunch.
+[ 187.1- 189.6] A few years ago, a small American company
+[ 189.6- 192.6] asked why we can't have the gum Finland has,
+[ 192.6- 194.6] and then they asked one more thing.
+[ 194.6- 198.0] If your spit repairs your teeth by putting mineral back,
+[ 198.0- 200.4] why not put more of the mineral in the gum?
+[ 200.4- 204.2] The mineral your teeth are made of is called hydroxyapatite.
+[ 204.2- 205.8] NASA made it in a lab
+[ 205.8- 208.8] to put back the mineral astronauts lose in space.
+[ 208.8- 211.9] So they made a gum with the burnt sugar from Finland
+[ 211.9- 214.1] and the hydroxyapatite from NASA.
+[ 214.1- 215.9] It's called laryneko.
+[ 215.9- 218.3] You chew one piece after you eat.
+[ 218.3- 220.3] Your mouth fills up with spit.
+[ 220.3- 222.3] The burnt sugar stops the acid,
+[ 222.3- 224.8] and your spit carries the hydroxyapatite
+[ 224.8- 227.2] into the weak spots and fills them in.
+[ 227.2- 229.6] You brush for two minutes twice a day.
+[ 229.6- 231.6] This works after every meal.
+[ 231.6- 234.8] The first day, your teeth feel smooth and clean,
+[ 234.8- 236.4] like you just left the dentist.
+[ 236.4- 239.6] After about two weeks, cold drinks stop hurting.
+[ 239.6- 243.2] After a month or two, your teeth feel stronger when you bite,
+[ 243.2- 245.2] and then comes your next check-up.
+[ 245.2- 246.9] You sit in that same chair
+[ 246.9- 248.7] and you wait for the bad news.
+[ 248.7- 250.8] They poke around like they always do,
+[ 250.8- 252.2] and this time they say,
+[ 252.2- 254.7] no new cavities, see you in six months.
+[ 254.7- 258.1] And for once, there is no new price on the desk.
+[ 258.1- 259.6] Now, if you're thinking,
+[ 259.6- 262.4] if this worked, my dentist would have told me.
+[ 262.4- 265.0] In America, fluoride is the only thing
+[ 265.0- 268.0] allowed to say fights cavities on the box.
+[ 268.0- 271.0] So fluoride is the only thing anybody tells you about.
+[ 271.0- 273.7] It's part of how America does teeth.
+[ 273.7- 277.4] In Finland, the dentists are the ones who asked for the gum.
+[ 277.4- 281.2] The trouble is, a tooth doesn't stop while you save up.
+[ 281.2- 283.1] A spot turns into a filling.
+[ 283.1- 285.1] A filling turns into a crown.
+[ 285.1- 287.3] A crown turns into a root canal.
+[ 287.3- 289.6] And after that, they pull the tooth.
+[ 289.6- 292.6] One crown is $2,800.
+[ 292.6- 295.0] This gum is less than a dollar a day.
+[ 295.0- 299.3] Over 826,000 people chew laryneco now.
+[ 299.3- 302.5] It's the number one remineralizing gum in America.
+[ 302.5- 305.6] A lot of them came back for more because it worked.
+[ 305.6- 307.0] It was clinically studied
+[ 307.0- 310.1] and people said their teeth hurt less in 10 days.
+[ 310.1- 312.1] Right now, it's 50% off
+[ 312.1- 314.6] and you get up to five free gifts with it.
+[ 314.6- 316.4] You have 30 days to try it.
+[ 316.4- 319.7] If your teeth don't feel cleaner, smoother, and stronger,
+[ 319.7- 321.3] you get all your money back.
+[ 321.3- 323.2] If the button is still below this video,
+[ 323.2- 324.8] the sale is still on.
+[ 324.8- 328.2] A kid in Finland gets a piece of gum after every lunch.
+[ 328.2- 330.4] You got a toothbrush and a bill.
+[ 330.4- 332.6] So be the one who stops the next spot
+[ 332.6- 334.4] before it turns into a bill.
+[ 334.4- 335.8] Try laryneco.
+[ 335.8- 338.7] 50% off, 30 days, money back.
