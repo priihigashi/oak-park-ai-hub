@@ -9,10 +9,16 @@ jobs:
   dl:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {tag: r4, url: "https://www.instagram.com/reel/DhhHaWsszYy/"}
+          - {tag: r5, url: "https://www.instagram.com/reel/Dhf9OnjKGBx/"}
     env:
-      URL: "https://www.instagram.com/reel/DhixLvHBp5a/"
+      URL: ${{ matrix.url }}
       LANG_TX: ""
-      TAG: "r3"
+      TAG: ${{ matrix.tag }}
     steps:
       - uses: actions/checkout@v4
       - name: deps
@@ -53,5 +59,4 @@ jobs:
           git config user.email actions@github.com
           git add ig_out
           git commit -m "out $TAG"
-          git pull --rebase || true
-          git push
+          git push origin "HEAD:refs/heads/tmp/quintais-g28-66-$TAG"
