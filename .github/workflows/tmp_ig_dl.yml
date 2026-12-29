@@ -13,8 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {tag: r3, url: "https://www.instagram.com/reel/DhixLvHBp5a/"}
-          - {tag: r6, url: "https://www.instagram.com/reel/DhizyCLhjsr/"}
+          - {tag: r7, url: "https://www.instagram.com/reel/DhftKxZqSGO/"}
     env:
       URL: ${{ matrix.url }}
       LANG_TX: ""
