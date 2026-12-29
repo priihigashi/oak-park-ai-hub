@@ -4,7 +4,7 @@ on:
     branches: ['tmp/**']
     paths: ['.github/workflows/tmp_ig_dl.yml']
 permissions:
-  contents: write
+  contents: read
 jobs:
   dl:
     runs-on: ubuntu-latest
@@ -13,6 +13,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - {tag: r3, url: "https://www.instagram.com/reel/DhixLvHBp5a/"}
+          - {tag: r4, url: "https://www.instagram.com/reel/DhhHaWsszYy/"}
+          - {tag: r5, url: "https://www.instagram.com/reel/Dhf9OnjKGBx/"}
+          - {tag: r6, url: "https://www.instagram.com/reel/DhizyCLhjsr/"}
+          - {tag: r7, url: "https://www.instagram.com/reel/DhftKxZqSGO/"}
           - {tag: r8, url: "https://www.instagram.com/reel/Dg7skYxKtgO/"}
           - {tag: r9, url: "https://www.instagram.com/reel/DgyJjiuojdT/"}
     env:
@@ -53,10 +58,8 @@ jobs:
           subprocess.run(["ffmpeg","-loglevel","error","-y","-i",vid,"-vf","scale=-2:'min(1280,ih)'","-c:v","libx264","-crf","30","-preset","veryfast","-c:a","aac","-b:a","64k",f"ig_out/{tag}_video.mp4"])
           os.remove(f"ig_out/{tag}.info.json"); os.remove(vid)
           PY
-      - name: gravar resultado na branch
-        run: |
-          git config user.name github-actions
-          git config user.email actions@github.com
-          git add ig_out
-          git commit -m "out $TAG"
-          git push origin "HEAD:refs/heads/tmp/quintais-g28-66-$TAG"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.tag }}
+          path: ig_out/${{ matrix.tag }}_*
+          retention-days: 5
