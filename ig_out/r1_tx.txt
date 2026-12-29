@@ -1,0 +1,47 @@
+[   0.0-   3.6] Em 2026, o governo exenta imposto de renda da pessoa física que ganha até 5 mil reais
+[   3.6-   4.6] por mês.
+[   4.6-   9.5] Em 2027, vai tributar essa mesma pessoa física pelo IBS pela CBS em até 10,5%.
+[   9.5-  14.0] O CNPJ, a técnica e a tributação de IBS, CBS para profissionais liberais e autônomos
+[  14.0-  19.0] são um completo absurdo, por no mínimo violar a capacidade contributiva e a isonomia.
+[  19.0-  20.8] Vamos entender o que está acontecendo?
+[  20.8-  25.0] Pela lei da reforma tributária, a pessoa física que exerce atividade econômica
+[  25.0-  30.8] de forma habitual ou profissional, passam a ser contribuentes do IBS da CBS.
+[  30.8-  34.3] Não importa quanto fatura, é certo na situação do nano-empreendedor.
+[  34.3-  38.5] E nano-empreendedor é aquela pessoa física que fatura menos da metade do limite do MEI.
+[  38.5-  45.2] Em 2027, o limite do MEI será R$103 mil, então a faixa de até R$55 mil por ano não
+[  45.2-  47.0] paga a IBS e CBS.
+[  47.0-  48.0] Mas tem um detalhe.
+[  48.0-  53.0] A lei amarra essa exceção às regras do MEI, só fica de fora dos novos tributos
+[  53.0-  58.8] quem exerce atividade que pode ser MEI e fatura até R$55 mil por ano.
+[  58.8-  60.1] Aí olha o resultado.
+[  60.1-  63.5] Duas pessoas com o mesmo faturamento de R$1500 por mês.
+[  63.5-  67.8] A manicúria diarista podem ser MEI, entram na faixa do nano-empreendedor, não pagam
+[  67.8-  68.8] IBS e CBS.
+[  68.8-  73.0] A advogada, contadora, personal trainer, arquiteto, assistente social não podem
+[  73.0-  78.7] ser MEI, não entram nessa faixa, pagam o tributo novo desde o primeiro real.
+[  78.7-  84.3] E lembrem-se, no MEI, a contribuição fixa, a quase totalidade, é a aposentadoria, IBS
+[  84.3-  85.3] e CBS não.
+[  85.3-  90.4] E alguém vai dizer, ah, mas quem paga esse tributo é o cliente, no papel sim, mas na
+[  90.4-  95.7] prática quem fatura R$1500 por mês não consegue exigir, no preço, para repassar
+[  95.7-  96.7] esse tributo.
+[  96.7-  98.7] Imagina uma advogada associada chegar para o escritório e dizer assim, não quero
+[  98.7- 102.3] mais R$1500, quero o tributo acima mais.
+[ 102.3- 103.7] E não é só o tributo.
+[ 103.7- 107.6] Essa pessoa precisa do famigerado CNPJ técnico, cadastro municipal, emissão de nota
+[ 107.6- 109.3] fiscal e apuração mensal.
+[ 109.3- 112.2] É estrutura de empresa para quem não tem renda de empresa.
+[ 112.2- 116.9] E a Constituição proebe tratar de forma desigual quem está na mesma situação.
+[ 116.9- 120.0] E não posso distinguir em razão do tipo de atividade.
+[ 120.0- 124.0] Se a lei já reconheceu que quem fatura até R$55.000 por ano não tem capacidade
+[ 124.0- 127.0] de pagar IBS e CBS, deve valer para todo mundo.
+[ 127.0- 131.2] O governo não pode dar com a mão e tirar com a outra, isenta imposto de renda
+[ 131.2- 133.9] e cobra sobre o consumo e de quem ganha a mesma coisa.
+[ 133.9- 135.9] E o que deveria ser feito?
+[ 135.9- 141.3] A pior das hipóteses, isentar de IBS e CBS toda a pessoa física que fatura até R$55.000
+[ 141.3- 143.5] com ou sem profissão regulamentada.
+[ 143.5- 147.6] E ampliar para as profissões regulamentadas o direito de aderir é o regime simplificado
+[ 147.6- 153.8] do MEI, com os mesmos limites, R$110.000 para R$2.027, R$140.000 para R$2.028.
+[ 153.8- 159.6] Ou tratar a renda de R$240.000 por ano aplicável a pessoa física que explora
+[ 159.6- 163.4] a locação imobiliária como o piso da tributação da pessoa física de IBS e
+[ 164.2- 170.2] tratar de maneira igual quem ganha é o mínimo que a gente pode esperar dessa tributação.
+[ 170.2- 171.2] Você concorda com isso?
