@@ -10,9 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      URL: "https://www.instagram.com/reel/DhiW9fPzKU2/"
+      URL: "https://www.instagram.com/reel/Dhh0GgWvqHw/"
       LANG_TX: ""
-      TAG: "r1"
+      TAG: "r2"
     steps:
       - uses: actions/checkout@v4
       - name: deps
@@ -38,6 +38,8 @@ jobs:
           meta = json.load(open(f"ig_out/{tag}.info.json"))
           with open(f"ig_out/{tag}_meta.txt", "w") as o:
               o.write(f"link: {os.environ['URL']}\nautor: {meta.get('uploader')}\ncanal: {meta.get('channel')}\ndata_postagem: {meta.get('upload_date')}\nduracao: {meta.get('duration')}\nidioma: {info.language}\nlegenda: {meta.get('description')}\n")
+              for c in (meta.get('comments') or []):
+                  o.write(f"comentario: {c.get('text')}\n")
           os.makedirs(f"ig_out/{tag}_frames", exist_ok=True)
           dur = float(meta.get("duration") or 30)
           for i in range(24):
