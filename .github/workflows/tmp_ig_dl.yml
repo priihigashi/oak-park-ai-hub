@@ -1,0 +1,32 @@
+name: tmp-ig-dl
+on:
+  push:
+    branches: ['tmp/react-r05-3012']
+    paths: ['.github/workflows/tmp_ig_dl.yml']
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      URL: "https://www.instagram.com/reel/DfGD872xyaT/"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - name: baixar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U yt-dlp
+          mkdir -p ig_out
+          yt-dlp -o "/tmp/r05.%(ext)s" "$URL"
+          ffmpeg -v error -y -i /tmp/r05.* -t 20 -c:v libx264 -crf 18 -preset fast -c:a aac -b:a 192k ig_out/r05_0a20s.mp4
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate,duration -of csv ig_out/r05_0a20s.mp4
+      - name: gravar
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add --sparse ig_out
+          git commit -m "out r05"
+          git push
