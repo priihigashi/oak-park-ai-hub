@@ -9,24 +9,35 @@ jobs:
   dl:
     runs-on: ubuntu-latest
     timeout-minutes: 12
-    env:
-      URL: "https://www.instagram.com/reel/DfGD872xyaT/"
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: .github
-      - name: baixar
+      - name: palavras
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q -U yt-dlp
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) &
+          pip install -q -U yt-dlp faster-whisper & wait
           mkdir -p ig_out
-          yt-dlp -o "/tmp/r05.%(ext)s" "$URL"
+          yt-dlp -o "/tmp/r05.%(ext)s" "https://www.instagram.com/reel/DfGD872xyaT/"
+          yt-dlp -o "/tmp/r03.%(ext)s" "https://www.instagram.com/reel/Dhf93tqxiBr/"
           ffmpeg -v error -y -i /tmp/r05.* -t 20 -c:v libx264 -crf 18 -preset fast -c:a aac -b:a 192k ig_out/r05_0a20s.mp4
-          ffprobe -v error -show_entries stream=width,height,r_frame_rate,duration -of csv ig_out/r05_0a20s.mp4
+          ffmpeg -v error -y -i /tmp/r05.* -t 20 -ac 1 -ar 16000 -f s16le /tmp/r05.raw
+          ffmpeg -v error -y -i /tmp/r03.* -t 26 -ac 1 -ar 16000 -f s16le /tmp/abr.raw
+          ffmpeg -v error -y -ss 140 -i /tmp/r03.* -t 24 -ac 1 -ar 16000 -f s16le /tmp/pas.raw
+          python3 - <<'PY'
+          import json, numpy as np
+          from faster_whisper import WhisperModel
+          m = WhisperModel("medium", compute_type="int8")
+          for k, o in (("r05", 0), ("abr", 0), ("pas", 140)):
+              a = np.fromfile(f"/tmp/{k}.raw", np.int16).astype(np.float32) / 32768
+              s, _ = m.transcribe(a, language="pt", word_timestamps=True, condition_on_previous_text=False)
+              json.dump([[round(w.start + o, 2), round(w.end + o, 2), w.word.strip()] for x in s for w in x.words], open(f"ig_out/{k}_w.json", "w"), ensure_ascii=False)
+          PY
       - name: gravar
         run: |
           git config user.name github-actions
           git config user.email actions@github.com
           git add --sparse ig_out
-          git commit -m "out r05"
-          git push
+          git commit -m "out r05 palavras"
+          git fetch origin tmp/react-r05-3012 && git rebase -X theirs origin/tmp/react-r05-3012
+          git push origin HEAD:tmp/react-r05-3012
