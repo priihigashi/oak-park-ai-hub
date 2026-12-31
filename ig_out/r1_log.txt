@@ -1,0 +1,13 @@
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/DgbK4WMRxl0/
+[Instagram] DgbK4WMRxl0: Checking post accessibility
+[Instagram] DgbK4WMRxl0: Downloading webpage
+[info] DgbK4WMRxl0: Downloading 1 format(s): dash-1710195540535130v+dash-1709756073912410a
+[info] Writing video metadata as JSON to: ig_out/r1.info.json
+[download] Destination: ig_out/r1.fdash-1710195540535130v.mp4
+[download]   0.0% of    7.39MiB at  Unknown B/s ETA Unknown[download]   0.0% of    7.39MiB at  Unknown B/s ETA Unknown[download]   0.1% of    7.39MiB at  Unknown B/s ETA Unknown[download]   0.2% of    7.39MiB at    3.36MiB/s ETA 00:02  [download]   0.4% of    7.39MiB at    1.41MiB/s ETA 00:05[download]   0.8% of    7.39MiB at    1.87MiB/s ETA 00:03[download]   1.7% of    7.39MiB at    2.51MiB/s ETA 00:02[download]   3.4% of    7.39MiB at    3.82MiB/s ETA 00:01[download]   6.8% of    7.39MiB at    6.22MiB/s ETA 00:01[download]  13.5% of    7.39MiB at   10.31MiB/s ETA 00:00[download]  27.1% of    7.39MiB at   17.80MiB/s ETA 00:00[download]  54.1% of    7.39MiB at   27.86MiB/s ETA 00:00[download] 100.0% of    7.39MiB at   46.48MiB/s ETA 00:00[download] 100% of    7.39MiB in 00:00:00 at 16.35MiB/s  
+[download] Destination: ig_out/r1.fdash-1709756073912410a.m4a
+[download]   0.2% of  422.04KiB at  Unknown B/s ETA Unknown[download]   0.7% of  422.04KiB at    2.31MiB/s ETA 00:00  [download]   1.7% of  422.04KiB at    4.69MiB/s ETA 00:00[download]   3.6% of  422.04KiB at    2.82MiB/s ETA 00:00[download]   7.3% of  422.04KiB at    1.49MiB/s ETA 00:00[download]  14.9% of  422.04KiB at    1.89MiB/s ETA 00:00[download]  30.1% of  422.04KiB at    2.58MiB/s ETA 00:00[download]  60.4% of  422.04KiB at    3.96MiB/s ETA 00:00[download] 100.0% of  422.04KiB at    5.53MiB/s ETA 00:00[download] 100% of  422.04KiB in 00:00:00 at 783.76KiB/s 
+[Merger] Merging formats into "ig_out/r1.mp4"
+Deleting original file ig_out/r1.fdash-1710195540535130v.mp4 (pass -k to keep)
+Deleting original file ig_out/r1.fdash-1709756073912410a.m4a (pass -k to keep)
