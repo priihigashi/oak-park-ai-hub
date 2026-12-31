@@ -19,7 +19,7 @@ from typing import Any
 
 
 DEFAULT_CUSTOMER_ID = "8945889168"
-DEFAULT_API_VERSION = "v22"
+DEFAULT_API_VERSION = "v26"
 OUTPUT_DIR = Path(os.environ.get("ADS_REPORT_OUTPUT_DIR", "artifacts/ads-report"))
 
 
