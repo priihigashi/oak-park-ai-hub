@@ -1,0 +1,56 @@
+# run 1
+name: tmp ig dl
+on:
+  push:
+    branches: [tmp/hipatia-dark]
+    paths: [".github/workflows/tmp_ig_dl.yml"]
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4.2.2
+        with: {ref: tmp/hipatia-dark}
+      - uses: actions/setup-python@v5.6.0
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: pip install -q -U yt-dlp faster-whisper
+      - name: dl
+        run: |
+          rm -rf ig_out; mkdir -p ig_out
+          yt-dlp --no-warnings --write-info-json --write-comments -o "ig_out/r1.%(ext)s" https://www.instagram.com/reel/DgbK4WMRxl0/ > ig_out/r1_log.txt 2>&1 || echo fail >> ig_out/r1_log.txt
+      - name: tx
+        run: |
+          python - <<'PY'
+          import os, subprocess, json, glob
+          from faster_whisper import WhisperModel
+          vids = [f for f in glob.glob('ig_out/r1.*') if not f.endswith(('.json','.txt'))]
+          if vids:
+              f = vids[0]; b = 'ig_out/r1'
+              m = WhisperModel('small', device='cpu', compute_type='int8')
+              segs, info = m.transcribe(f)
+              out = [f'[{s.start:.2f}-{s.end:.2f}] {s.text.strip()}' for s in segs]
+              open(b + '_tx.txt', 'w').write('lang=' + info.language + '\n' + '\n'.join(out))
+              dur = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]).decode().strip() or 0)
+              os.makedirs(b + '_frames', exist_ok=True)
+              for k in range(24):
+                  t = dur*(k+0.5)/24
+                  subprocess.run(['ffmpeg','-v','error','-y','-ss',str(t),'-i',f,'-frames:v','1','-vf','scale=360:-2',f'{b}_frames/f{k:02d}.jpg'])
+              subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-vf','scale=480:-2','-c:v','libx264','-crf','30','-preset','slow','-c:a','aac','-b:a','64k','ig_out/r1_video.mp4'])
+              os.remove(f)
+          if os.path.exists('ig_out/r1.info.json'):
+              d = json.load(open('ig_out/r1.info.json'))
+              L = [str(d.get(k)) for k in ('uploader','channel','upload_date','duration','like_count','comment_count')]
+              L.append(d.get('description') or '')
+              L.append('--- COMENTARIOS')
+              for c in (d.get('comments') or [])[:80]:
+                  L.append('- ' + str(c.get('like_count')) + ' | ' + (c.get('text') or ''))
+              open('ig_out/r1_meta.txt','w').write('\n'.join(L))
+              os.remove('ig_out/r1.info.json')
+          PY
+      - name: commit
+        run: |
+          git config user.name "tomate-bot"; git config user.email "bot@example.com"
+          git add -A ig_out && git commit -m "ig output" && (git push origin HEAD:tmp/hipatia-dark || (git pull --rebase -X theirs origin tmp/hipatia-dark && git push origin HEAD:tmp/hipatia-dark))
