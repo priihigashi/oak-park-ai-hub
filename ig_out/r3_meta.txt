@@ -1,0 +1,20 @@
+link: https://www.instagram.com/reel/DhBSwxHP1kT/
+autor: Erick Castilio | IA para negócios
+data_postagem: 20261216
+idioma: pt
+duracao_segundos: 66.222
+legenda: Comente “GUIA” e eu te mando o passo a passo dos cinco agentes de IA no seu direct.
+
+Eu coloquei cinco agentes de IA dentro do negócio de um cliente em menos de uma semana, e três departamentos passaram a rodar no automático.
+
+O primeiro é um assistente conectado no Gmail, no Slack e no Google Agenda: quando aparece algo importante, ele liga pro dono. O segundo puxa os leads do Apollo. O terceiro aborda essa lista por e-mail. O quarto pesquisa os assuntos e escreve os roteiros. O quinto edita os vídeos e publica depois que o cliente aprova.
+
+Era trabalho de cinco a seis funcionários, que agora podem cuidar de tarefas mais produtivas.
+
+No material eu te mando o prompt que cria os cinco agentes, as ferramentas pra conectar, como fazer a ligação funcionar e quanto custa cada parte.
+
+Comenta “GUIA” que eu te mando no seu direct. Se for a primeira vez, a mensagem chega nas solicitações de mensagem.
+
+Salva esse post e manda pro amigo que ainda faz tudo isso na mão.
+
+#AgentesDeIA #Negocios #Empresa #IA

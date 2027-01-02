@@ -1,0 +1,18 @@
+[   0.0-   4.8] Cinco agentes de EA que eu implementei dentro do negócio do meu cliente em menos de uma
+[   4.8-  11.2] semana e com a ajuda deles, três departamentos inteiros da empresa ficaram totalmente automatizados.
+[  11.2-  15.8] O primeiro agente foi um assistente pessoal de EA, no qual eu conectei o Gmail, as
+[  15.8-  18.1] mensagens do Slack e o Google Agenda.
+[  18.1-  22.8] A partir daí, sempre que surge uma reunião importante ou chega um e-mail importante,
+[  22.8-  24.5] ele liga direto para o dono.
+[  24.5-  28.9] O segundo é o agente gerador de leads, no qual eu conectei o Apollo.
+[  28.9-  33.7] Depois de puxar todos os e-mails de lá, eu também liguei a ele um agente de outreach por e-mail,
+[  33.7-  35.5] que começa a abordar todo mundo.
+[  35.5-  39.8] O terceiro departamento é o digestão de redes sociais, no qual eu coloquei os agentes
+[  39.8-  41.8] pesquisadores e roteiristas.
+[  41.8-  46.2] Eles produzem os vídeos e mandam para o agente editor de vídeo, que edita tudo de forma
+[  46.2-  50.5] profissional e depois que o cliente aprova, publica em todas as redes sociais.
+[  50.5-  54.8] Com esses agentes, o trabalho de cinco a seis funcionários da empresa foi totalmente
+[  54.8-  55.8] substituído.
+[  55.8-  59.4] E agora, essas pessoas podem se dedicar a tarefas mais produtivas.
+[  59.4-  64.4] Se você quer exatamente estes cinco agentes de AI no seu negócio, comenta guia e eu vou
+[  64.4-  65.8] te enviar como implementar.
