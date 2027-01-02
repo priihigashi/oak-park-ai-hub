@@ -1,11 +1,12 @@
-[   0.0-   4.2] Quer gerenciar um canal no YouTube utilizando o cloud? Aqui tá o passo a passo em sete etapas.
-[   4.2-   8.9] No passo um você vai conectar o cloud ao VJK. Você vai utilizar ele pra fazer pesquisa
-[   8.9-  13.0] e encontrar temas para os vídeos. No passo dois você vai conectar ao Eleven Labs pra
-[  13.0-  16.8] fazer a narração. No passo três você vai contar a ideia do seu canal pro cloud e
-[  16.8-  20.4] pedir pra ele gerar os roteiros pra você. No passo quatro você vai pedir pro cloud
+[   0.0-   4.1] Quer gerenciar um canal no YouTube utilizando o cloud? Aqui tá o passo a passo em sete etapas.
+[   4.1-   8.9] No passo um você vai conectar o cloud ao vj key. Você vai utilizar ele pra fazer pesquisa
+[   8.9-  13.3] e encontrar temas para os vídeos. No passo dois você vai conectar ao 11 Labs pra fazer
+[  13.3-  17.0] a narração. No passo três você vai contar a ideia do seu canal para o cloud e pedir
+[  17.0-  20.4] pra ele gerar os roteiros pra você. No passo quatro você vai pedir para o cloud
 [  20.4-  24.4] gerar motion graphics utilizando o código pra você. No passo cinco você vai pedir
-[  24.4-  28.2] pra ele gerar a descrição, os capítulos e as hashtags pro seu vídeo. No passo
-[  28.2-  32.5] seis você vai utilizar o conector do Higgsfield e pedir pra ele gerar tambi-nail pra você.
-[  32.5-  36.8] No passo sete você vai pedir pra ele montar o seu planejamento e o seu cronograma de postes.
-[  36.8-  41.8] E agendar cada vídeo dentro do YouTube Studio pra você. O cloud faz o trabalho pesado e você
-[  41.8-  46.1] só precisa revisar. Comenta canal aqui embaixo que eu vou te mandar o guia com o passo a passo.
+[  24.4-  28.0] pra ele gerar a descrição, os capítulos e as hashtags para o seu vídeo. No
+[  28.0-  31.5] passo seis você vai utilizar o conector do Higgsfield e pedir pra ele gerar tambi
+[  31.5-  35.2] nail pra você. No passo sete você vai pedir pra ele montar o seu planejamento e
+[  35.2-  39.7] o seu cronograma de postes e agendar cada vídeo dentro do YouTube Studio pra você.
+[  39.7-  44.1] O cloud faz o trabalho pesado e você só precisa revisar. Comenta canal aqui embaixo
+[  44.1-  47.8] que eu vou te mandar o guia com o passo a passo.

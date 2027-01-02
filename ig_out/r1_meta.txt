@@ -2,6 +2,7 @@ link: https://www.instagram.com/reel/DhN2mJtR_Za/
 autor: Erick Castilio | IA para negócios
 data_postagem: 20261221
 idioma: pt
+duracao_segundos: 46.114
 legenda: Comente “CANAL” e eu te mando
 
 Dá pra ter um canal no YouTube em que o Claude faz o trabalho pesado e você só revisa, e a maioria das pessoas não sabe disso.
