@@ -1,0 +1,13 @@
+link: https://www.instagram.com/reel/DhN2mJtR_Za/
+autor: Erick Castilio | IA para negócios
+data_postagem: 20261221
+idioma: pt
+legenda: Comente “CANAL” e eu te mando
+
+Dá pra ter um canal no YouTube em que o Claude faz o trabalho pesado e você só revisa, e a maioria das pessoas não sabe disso.
+
+Você conecta o Claude ao vidIQ pra ele pesquisar os temas que o público mais procura e ao ElevenLabs pra ele fazer a narração. Depois conta a ideia do seu canal e ele escreve os roteiros, gera os motion graphics em código, a descrição, os capítulos e as hashtags. Com o conector do Higgsfield ele cria a thumbnail, e no fim monta o planejamento, o cronograma de posts e agenda cada vídeo no YouTube Studio.
+
+São 7 etapas, e as três ferramentas têm conector oficial pro Claude.
+
+Salva esse post pra montar o seu canal com o Claude.
