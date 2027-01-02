@@ -10,9 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      URL: "https://www.instagram.com/reel/DhN2mJtR_Za/"
+      URL: "https://www.instagram.com/reel/DhECS53Pffr/"
       LANG_TX: ""
-      TAG: "r1"
+      TAG: "r2"
     steps:
       - uses: actions/checkout@v4
       - name: deps
